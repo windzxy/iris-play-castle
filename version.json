@@ -1,0 +1,29 @@
+{
+  "version": "1.1.0",
+  "buildNumber": 2,
+  "releasedAt": "2026-12-01",
+  "title": "v1.1.0 · 绘本水彩视觉焕新、全馆百题级题库与应用内一键更新",
+  "notes": [
+    "新增应用内「版本与检查更新」：自动检测公开仓库最新版、按手机/平板 CPU 架构直链流式下载安装包并调起系统一键安装。",
+    "豪华立体桌游飞行棋全面重塑：胡桃木斜角棋框 + Gemini AI 水彩云海航图底盘 + 四大立体航空基地 + 蓝玻璃座舱战机 + 可点击 3D 象牙骰子。",
+    "全应用接入 74 张 Gemini AI 水彩绘本插画：童话城堡首页横幅、五大主题馆封面插画、皇家蓝金记忆牌背、66 张识字/拼读/科普/口算/翻牌绘本配图卡。",
+    "全馆核心内容库跃升百题级：识汉字 120 字、英语自然拼读 120 词、古诗成语飞花令 120 题（60诗+60成语）、百科十万个为什么 108 题、音乐厅 108 项内容（60曲+36练耳+12节奏）、24 套七巧板、36 组 AI 记忆翻牌、21 套填色与 18 节步骤跟画。"
+  ],
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
+      "sha256": "9B468B08BBAF0C40EB829BA00EBAAC618E9406B5CD55C77C1103F7A03A200DB7",
+      "sizeBytes": 10286812
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
+      "sha256": "8E93061DA1D5F35406958618E60B43E80EE473B0F7669C0736E023E519B80680",
+      "sizeBytes": 9848926
+    },
+    "x86_64": {
+      "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
+      "sha256": "2506DA3C9318E93382D02AFB7AA0965AA21087A3EA7D6EEEA6B36AA3957C70EA",
+      "sizeBytes": 10437895
+    }
+  }
+}
