@@ -1,29 +1,29 @@
 {
-  "version": "1.1.0",
-  "buildNumber": 2,
-  "releasedAt": "2026-12-01",
-  "title": "v1.1.0 · 绘本水彩视觉焕新、全馆百题级题库与应用内一键更新",
+  "version": "1.1.1",
+  "buildNumber": 3,
+  "releasedAt": "2026-12-02",
+  "title": "v1.1.1 · 图文严审校准版：消除错位配图、新增宣纸米字格书法卡与萌宠规律小火车",
   "notes": [
-    "新增应用内「版本与检查更新」：自动检测公开仓库最新版、按手机/平板 CPU 架构直链流式下载安装包并调起系统一键安装。",
-    "豪华立体桌游飞行棋全面重塑：胡桃木斜角棋框 + Gemini AI 水彩云海航图底盘 + 四大立体航空基地 + 蓝玻璃座舱战机 + 可点击 3D 象牙骰子。",
-    "全应用接入 74 张 Gemini AI 水彩绘本插画：童话城堡首页横幅、五大主题馆封面插画、皇家蓝金记忆牌背、66 张识字/拼读/科普/口算/翻牌绘本配图卡。",
-    "全馆核心内容库跃升百题级：识汉字 120 字、英语自然拼读 120 词、古诗成语飞花令 120 题（60诗+60成语）、百科十万个为什么 108 题、音乐厅 108 项内容（60曲+36练耳+12节奏）、24 套七巧板、36 组 AI 记忆翻牌、21 套填色与 18 节步骤跟画。"
+    "全量图文质检零容忍修复：彻底移除模糊匹配与随机兜底配图，剔除 4 张有歧义裁图，建立经人工逐条核验的 100% 精确显式配图清单（LanguageArtManifest）。",
+    "识字馆全面升级宣纸红格「米字格」书法展示卡：具象词优先呈现「精确水彩绘本图 + 米字格」双联视图，抽象品格字专注展示标准米字格与语音朗读，绝不误导儿童。",
+    "趣味口算大冒险与彩色规律小火车图文校准：修复启蒙水果计数与图示不对应缺陷（全部改为精确红苹果/草莓/香蕉/西瓜/蛋糕水彩图），规律火车启蒙车厢升级为 6 种水彩萌宠与水果乘客。",
+    "新增自动化图文一致性 QA 测试守卫，确保后续扩库永不出现错位配图。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "9B468B08BBAF0C40EB829BA00EBAAC618E9406B5CD55C77C1103F7A03A200DB7",
-      "sizeBytes": 10286812
+      "sha256": "FF26FE8A231DF5B467B0F4D1CE80B359112CCA0BEACFFD8243937467B4112E18",
+      "sizeBytes": 10231387
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "8E93061DA1D5F35406958618E60B43E80EE473B0F7669C0736E023E519B80680",
-      "sizeBytes": 9848926
+      "sha256": "CB45E29011BD7FDA7C764AEE57FF2FE417998641578E75C5C4E2622B258DB3CB",
+      "sizeBytes": 9793097
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "2506DA3C9318E93382D02AFB7AA0965AA21087A3EA7D6EEEA6B36AA3957C70EA",
-      "sizeBytes": 10437895
+      "sha256": "84779BECAF27F26F7E14845273136D8C7E8C33888B53C81E4ADFDD9BBEC81076",
+      "sizeBytes": 10379750
     }
   }
 }

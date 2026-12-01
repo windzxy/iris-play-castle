@@ -5,15 +5,15 @@
 
 ---
 
-## ⬇️ 一键下载安装（Android · 最新版 `v1.1.0`）
+## ⬇️ 一键下载安装（Android · 最新版 `v1.1.1`）
 
-点击下方对应版本的 **立即下载** 链接即可直接下载正式签名 APK（内含 74 张水彩绘本插画与 600+ 项全离线题库，安装包仅 **9.8 MB**，零广告、零付费内购；安装后可直接在 App 内 **「我的与成长档案 → 版本与检查更新」** 一键检测并升级最新版）：
+点击下方对应版本的 **立即下载** 链接即可直接下载正式签名 APK（内含 70 张严格质检的水彩绘本插画与 600+ 项全离线题库，安装包仅 **9.76 MB**，零广告、零付费内购；安装后可直接在 App 内 **「我的与成长档案 → 版本与检查更新」** 一键检测并升级最新版）：
 
 | 推荐版本 | 适用设备 | 安装包体积 | 下载链接 |
 | :--- | :--- | ---: | :--- |
-| **64 位标准版（强烈推荐）** | 绝大多数现代 Android 手机与平板（`arm64-v8a`） | `9.81 MB` | [**⬇️ 点击直接下载**](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
-| **32 位兼容版** | 较早期的 32 位 Android 手机与平板（`armeabi-v7a`） | `9.39 MB` | [**⬇️ 点击直接下载**](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
-| **x86_64 模拟器版** | Android 模拟器或 x86 架构平板（`x86_64`） | `9.95 MB` | [**⬇️ 点击直接下载**](IrisPlayCastle-x86_64-release.apk?raw=true) |
+| **64 位标准版（强烈推荐）** | 绝大多数现代 Android 手机与平板（`arm64-v8a`） | `9.76 MB` | [**⬇️ 点击直接下载**](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
+| **32 位兼容版** | 较早期的 32 位 Android 手机与平板（`armeabi-v7a`） | `9.34 MB` | [**⬇️ 点击直接下载**](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
+| **x86_64 模拟器版** | Android 模拟器或 x86 架构平板（`x86_64`） | `9.90 MB` | [**⬇️ 点击直接下载**](IrisPlayCastle-x86_64-release.apk?raw=true) |
 
 > **安装与升级小贴士**：
 > - 应用包名为 `com.wind.study`，中文系统桌面显示 **`Iris 游艺城堡`**，英文系统显示 **`Iris Play Castle`**。
@@ -66,12 +66,12 @@
 
 ---
 
-## 🔐 安装包 SHA-256 校验值（`v1.1.0` Build `2`）
+## 🔐 安装包 SHA-256 校验值（`v1.1.1` Build `3`）
 
 | 文件名 | 体积 | SHA-256 |
 | :--- | ---: | :--- |
-| `IrisPlayCastle-arm64-v8a-release.apk` | `9.81 MB` | `9B468B08BBAF0C40EB829BA00EBAAC618E9406B5CD55C77C1103F7A03A200DB7` |
-| `IrisPlayCastle-armeabi-v7a-release.apk` | `9.39 MB` | `8E93061DA1D5F35406958618E60B43E80EE473B0F7669C0736E023E519B80680` |
-| `IrisPlayCastle-x86_64-release.apk` | `9.95 MB` | `2506DA3C9318E93382D02AFB7AA0965AA21087A3EA7D6EEEA6B36AA3957C70EA` |
+| `IrisPlayCastle-arm64-v8a-release.apk` | `9.76 MB` | `FF26FE8A231DF5B467B0F4D1CE80B359112CCA0BEACFFD8243937467B4112E18` |
+| `IrisPlayCastle-armeabi-v7a-release.apk` | `9.34 MB` | `CB45E29011BD7FDA7C764AEE57FF2FE417998641578E75C5C4E2622B258DB3CB` |
+| `IrisPlayCastle-x86_64-release.apk` | `9.90 MB` | `84779BECAF27F26F7E14845273136D8C7E8C33888B53C81E4ADFDD9BBEC81076` |
 
 > 应用内更新元数据文件：[`version.json`](version.json)
