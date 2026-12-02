@@ -1,29 +1,29 @@
 {
-  "version": "1.2.0",
-  "buildNumber": 4,
+  "version": "1.2.1",
+  "buildNumber": 5,
   "releasedAt": "2026-12-02",
-  "title": "v1.2.0 · 全方位深度精修版：更新强校验、家长门禁、米字格手写描红、四子棋/音乐/画板全线升级",
+  "title": "童趣印章与互动体验升级",
   "notes": [
-    "应用内更新与安全守护全面加固：新增流式 SHA-256 与文件字节双重校验、多架构 ABI 优先级匹配、断点缓存复用与家长算术门禁（覆盖护眼锁修改、删档、恢复备份与下载更新）；修复 Android 11+ TTS 引擎发现、支持中英双语切换并将音频池收敛为 6 并发有界池。",
-    "语言与科普馆深度教研重构：清除 31 条汉字泄题提示并修正多音字/成语/科普事实误差，108 道科普题重构为均衡长度零剧透选项；识字馆新增「米字格手写描红」三模闭环，英语拼拼乐升级「拼词积木 + 听音选词」双模，古诗/成语/科普支持 8 题轻量回合与跨重启错题本复习。",
-    "棋类与逻辑馆交互精修：修复执后手悔棋卡死与 AI 胜局误放彩带，四子棋迁移至独立 Isolate AI、新增局内难度/提示/胡桃木棋盘与整列重力回弹动画；七巧板升级纯几何旋转对称与双槽互换，二阶口算新增可视化「十格阵」，记忆翻牌升级 3D 翻面动画。",
-    "画画馆与音乐厅专业度跃升：画板升级按图层 saveLayer 真正橡皮擦、分辨率自适应笔宽与照片线稿撤销/画廊持久化；音乐厅新增 PCM 缓存、跟弹「先听示范」、防刷分节奏判定窗、无剧透视唱练耳与运行中实时调速节拍器。"
+    "画画馆新增 10 款童趣彩绘印章，并放大手机画板按钮更好点。",
+    "音乐厅新增「唱名 / 简谱 / 音名」琴键切换，示范演奏时乐谱同步高亮。",
+    "古诗闯关支持点哪句读哪句，方便宝贝跟读背诵。",
+    "棋类馆新增四子棋自动续盘、国际象棋落子动效与更聪明的五子棋对手。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "DDE5FCCBE6A3766D5DBD923B8B5C00CAE0B8E7023D66404DF077703C6432E669",
-      "sizeBytes": 10796063
+      "sha256": "A38C698DB53E30DD5F8A8297E036216777D517A3105B1333200FED70848F97BE",
+      "sizeBytes": 10808411
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "FA274D6369466A05E8A7DEC0CBC72E56525153EC6366C22E06639DE267B50E27",
-      "sizeBytes": 10449001
+      "sha256": "010B7F860D4B4FF5308E2C3120FC90CDF37A04D345E7B083A70EE966AD4C451D",
+      "sizeBytes": 10463293
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "765B0C79FC5935B20E4615DAFF187724807413C3C56D14340450F974E7084F1D",
-      "sizeBytes": 10962482
+      "sha256": "D134E90FC78EA12D25339D3ADE4B6C1A7A95C0B44A2293386BA4B34F04F336E2",
+      "sizeBytes": 10980878
     }
   }
 }
