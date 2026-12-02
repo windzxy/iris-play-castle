@@ -1,29 +1,28 @@
 {
-  "version": "2.0.0",
-  "buildNumber": 10,
+  "version": "2.1.0",
+  "buildNumber": 11,
   "releasedAt": "2026-12-02",
-  "title": "编程迷宫、180° 亲子擂台与童声故事录音棚重磅登场",
+  "title": "童年声音馆、编程迷宫自创关卡与家庭冒险护照上线",
   "notes": [
-    "逻辑馆重磅新增「趣味编程迷宫」，12 关可视化指令积木带小探险家边玩边学逻辑思考。",
-    "新增亲子 180° 面对面双人同屏「知识大冒险擂台」，让爸妈和宝贝同桌开心抢答。",
-    "古诗详情页新增离线童声「故事录音棚」，一键录下宝贝朗诵并安全保存在本机。",
-    "画画馆「动画小剧场」支持自动保存作品草稿，并一键导出多帧连环漫画长图。"
+    "「我的」新增「我的童年声音馆」，集中珍藏宝贝录下的全部古诗朗诵，支持一键合集连播。",
+    "逻辑馆编程迷宫新增「自定义关卡编辑器」，家长和孩子都能自己出题，系统自动校验必可通关。",
+    "首页重磅新增跨馆「周末家庭冒险护照」，每周 3 项趣味亲子任务自动盖章，集齐领取限定金印章。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "04EFC2B55090B3C500B7A527DB49612D42950C488D10FEC995A529D10C10B1C2",
-      "sizeBytes": 11215490
+      "sha256": "A6CCF1AACBFB5EC3E831524E0955ACD78AD4A05D3D4B26C5460D5DCE9DC195B9",
+      "sizeBytes": 11261502
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "EE266AE1858FB5A5AEC8B6429AC0E78A916492917A3215203B82722F8A235DF4",
-      "sizeBytes": 10895756
+      "sha256": "0EDA61610C767B031EAD590CC0055FD22F34C644D76B35D72C1FE31D0E6398DF",
+      "sizeBytes": 10941024
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "BEC7F416867949CF2D835759FA68DBADF69CB2C882AE02A3AA6677774423E66C",
-      "sizeBytes": 11390273
+      "sha256": "4B1E7B93664F40065EA37697C36A05396703F864B444BF6231A78EF1D31FD687",
+      "sizeBytes": 11431677
     }
   }
 }
