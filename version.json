@@ -1,29 +1,29 @@
 {
-  "version": "1.5.0",
-  "buildNumber": 8,
+  "version": "1.6.0",
+  "buildNumber": 9,
   "releasedAt": "2026-12-02",
-  "title": "绘本飞行棋焕新、四季皮肤与识钟积木上线",
+  "title": "小小商店、定格小动画与飞行棋主题皮肤上线",
   "notes": [
-    "飞行棋全面精绘升级：黄铜铆钉空港、3D 涂装小飞机与呼吸金环提示；棋类新增 18 道残局与自动动画复盘。",
-    "新增「绘本四季皮肤」（春樱/夏海/秋枫/冬雪）与一键生成高清「一周成长奖状」保存到相册。",
-    "逻辑馆新增「魔法小时钟」与「立体积木数一数」；语言馆新增「偏旁拼字工坊」、65 字动态笔顺与英语词族。",
-    "升级自动检测更新体验：启动发现新版本自动弹窗提醒，点击更新并安装完成后自动重启。"
+    "逻辑馆新增「小小商店」，用仿真纸币硬币轻松学会凑钱付款与收银找零。",
+    "画画馆新增「动画小剧场」，支持 4–8 帧手绘定格动画与洋葱皮一键循环放映。",
+    "音乐厅新增左手和弦伴奏与自编曲导出音频；飞行棋新增云端/星际/海底 3 套盘面皮肤与棋谱。",
+    "首页新增「每日 3 分钟闪卡快刷」，并进一步优化升级安装与新版欢迎体验。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "9D5E2C48C32E974B457CF73A634693B2209360CCE6561ADEC3E968B17397F601",
-      "sizeBytes": 11102722
+      "sha256": "C5E12392649FFC552397DD4CE493AB5C20E5DC2DD0465F4006A666C6F0CBD0D0",
+      "sizeBytes": 11166650
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "F1DD92CF41F04659F8C047A317506D6EE649989CCBFCC57F91640546C7A1F8BC",
-      "sizeBytes": 10771312
+      "sha256": "4CDB1360282206D734D42EE004C76A64AF9247DEC0169A9081DA6F7D01E5BE35",
+      "sizeBytes": 10843644
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "2B8020325D2BE277AC18895DE1B7D523BED89E552ABCC33FDD5B687FFF4AA2FC",
-      "sizeBytes": 11277521
+      "sha256": "0C5BDF2D865E50CC239E3D8D115C607A661A65E3D2AB41E19F6BE1994DF8DC85",
+      "sizeBytes": 11340085
     }
   }
 }
