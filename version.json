@@ -1,28 +1,28 @@
 {
-  "version": "2.2.1",
-  "buildNumber": 13,
+  "version": "2.3.0",
+  "buildNumber": 14,
   "releasedAt": "2026-12-02",
-  "title": "地理馆全面升级真实高清地球地形图与双指缩放",
+  "title": "首页焕新与地图/影院体验升级",
   "notes": [
-    "中国地图全面升级为真实实景地形与标准 34 省市边界底图，清晰呈现青藏高原、山川海岸与长江黄河走向。",
-    "世界地图全面升级为真实地球地形与海洋深浅底图，七大洲四大洋按真实经纬度精准定位。",
-    "中国与世界地图均新增双指自由缩放与拖拽漫游，放大看清每个省市与海湾细节。"
+    "首页焕新为水彩绘本画廊卡片，7 馆直达更清爽。",
+    "中国与世界地图新增一键缩放按钮与点亮足迹记忆。",
+    "常识影院新增 4 套专属动画、慢速朗读与观看进度记忆。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "78008D7A61385DC0460D3A054AD2C5EA5579685160187FC4EBA34A5F3675C0EF",
-      "sizeBytes": 11906076
+      "sha256": "48AF31EF1C1BB4222915F8800A38E55CF16DA50A861F8A0BC2EF2CC8A8C06AAD",
+      "sizeBytes": 11921592
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "EF829B2D67D4F683573BD1D5830B80B83FCDA7D5B618C2619E0DAEB4A460D813",
-      "sizeBytes": 11605442
+      "sha256": "03B635858C64C439FD4DA5E980D1F8516CD03CC024DA847DED6E627904B8D73D",
+      "sizeBytes": 11623866
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "447FCC2AA8CC18C13D24711CF9B9B9F36BF570D28B5C39A7DF749CFC511A7A51",
-      "sizeBytes": 12077163
+      "sha256": "9E9DE84D48B4C33C06515F7CA06FED8C41338882F6DACB136AC44FC359D92BB6",
+      "sizeBytes": 12096339
     }
   }
 }
