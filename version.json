@@ -1,28 +1,28 @@
 {
-  "version": "2.3.0",
-  "buildNumber": 14,
+  "version": "2.4.0",
+  "buildNumber": 15,
   "releasedAt": "2026-12-02",
-  "title": "首页焕新与地图/影院体验升级",
+  "title": "地图平滑聚焦、常识 18 集专属动画满配与最快纪录墙",
   "notes": [
-    "首页焕新为水彩绘本画廊卡片，7 馆直达更清爽。",
-    "中国与世界地图新增一键缩放按钮与点亮足迹记忆。",
-    "常识影院新增 4 套专属动画、慢速朗读与观看进度记忆。"
+    "中国地图选片区自动平滑放大聚焦，港澳台与华东更好点。",
+    "常识小影院 18 集实现一集一专属手绘动画满配。",
+    "180° 亲子擂台加入地理与常识，我的页面新增最快纪录墙。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "48AF31EF1C1BB4222915F8800A38E55CF16DA50A861F8A0BC2EF2CC8A8C06AAD",
-      "sizeBytes": 11921592
+      "sha256": "82744ACF8E566D83E4AA46F6BD653EDC75A04E54F0D98FDE492BC405B546819F",
+      "sizeBytes": 11933456
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "03B635858C64C439FD4DA5E980D1F8516CD03CC024DA847DED6E627904B8D73D",
-      "sizeBytes": 11623866
+      "sha256": "9D941B26E8AB34AF5D5299E57EB12AAC3C449F56E37BD967F632BEBB7AAC89D5",
+      "sizeBytes": 11637106
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "9E9DE84D48B4C33C06515F7CA06FED8C41338882F6DACB136AC44FC359D92BB6",
-      "sizeBytes": 12096339
+      "sha256": "CC09817110B0D18751E8E244533F0D68344F0C869A240A59F0AFBF0CE64648B7",
+      "sizeBytes": 12108007
     }
   }
 }

@@ -7,15 +7,15 @@
 **一座装进口袋的水彩绘本游艺城堡，陪 3–10 岁孩子与全家安心玩中学**
 
 <p>
-  <img src="https://img.shields.io/badge/Version-v2.3.0-EA580C?style=for-the-badge" alt="Version v2.3.0" />
-  <img src="https://img.shields.io/badge/APK-11.37%20MB-0284C7?style=for-the-badge" alt="11.37 MB" />
+  <img src="https://img.shields.io/badge/Version-v2.4.0-EA580C?style=for-the-badge" alt="Version v2.4.0" />
+  <img src="https://img.shields.io/badge/APK-11.38%20MB-0284C7?style=for-the-badge" alt="11.38 MB" />
   <img src="https://img.shields.io/badge/100%25%20离线畅玩-059669?style=for-the-badge" alt="100% 离线" />
   <img src="https://img.shields.io/badge/0%20广告%20·%200%20内购-7C3AED?style=for-the-badge" alt="0 广告 0 内购" />
 </p>
 
 <p>
   <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true">
-    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E7%AB%8B%E5%8D%B3%E4%B8%8B%E8%BD%BD%20Android%20%E6%A0%87%E5%87%86%E7%89%88%20(v2.3.0)-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="立即下载 Android 标准版" />
+    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E7%AB%8B%E5%8D%B3%E4%B8%8B%E8%BD%BD%20Android%20%E6%A0%87%E5%87%86%E7%89%88%20(v2.4.0)-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="立即下载 Android 标准版" />
   </a>
 </p>
 
@@ -25,11 +25,11 @@
 
 ---
 
-## ✨ `v2.3.0` 更新速览
+## ✨ `v2.4.0` 更新速览
 
-- **首页绘本画廊焕新**：双列水彩卡片 + 7 馆每日灯塔，一眼直达想玩的主题馆。
-- **真实地图更好点**：中国 34 省市与世界地形图新增单手 `+ / - / 复位` 缩放按钮，永久记住点亮足迹。
-- **常识小影院升级**：新增 4 套专属生活安全/营养/环保/财商动画，支持 `0.8x` 慢速朗读与观看进度记忆。
+- **地图选片区平滑聚焦**：轻点「港澳台」「华东」等片区自动飞入放大，小省市轻松点中零误触。
+- **常识小影院 18/18 专属动画满配**：补齐护眼、免疫、净水与传统节日 4 套手绘动画，集集独一无二。
+- **180° 亲子擂台扩容 + 最快纪录墙**：亲子对战新增地理与常识题，「我的」页珍藏全馆足迹与最快用时。
 
 > 💡 **已装旧版无需重下**：打开 App 自动弹出新版提醒，一键更新后自动重启，全部画作、录音、自创关卡与成长足迹完好保留。
 
@@ -83,7 +83,7 @@
           </td>
           <td width="62%" valign="middle">
             <b>🎬 常识与通识馆 · 18 集离线科普动画影院</b><br/><br/>
-            <sub>参考香港小学常识科与少儿百科，涵盖<b>健康安全、生活社会、自然生命、科技太空</b>四大主题。内置 14 套 60fps 离线手绘动画、有感情的自然语音与 0.8x 慢速朗读，每集播完即答 3 道趣味巩固题（共 54 题），边看边记不走过场。</sub>
+            <sub>参考香港小学常识科与少儿百科，涵盖<b>健康安全、生活社会、自然生命、科技太空</b>四大主题。内置 18 套 60fps 离线手绘动画（18/18 集满配）、有感情的自然语音与 0.8x 慢速朗读，每集播完即答 3 道趣味巩固题（共 54 题），边看边记不走过场。</sub>
           </td>
         </tr>
       </table>
@@ -101,24 +101,24 @@
 
 ---
 
-## ⬇️ 全架构安装包下载（`v2.3.0`）
+## ⬇️ 全架构安装包下载（`v2.4.0`）
 
 > 绝大多数现代安卓手机和平板直接下载第一行 **通用标准版** 即可：
 
 | 版本选择 | 适用设备 | 体积 | 下载 |
 | :--- | :--- | ---: | :--- |
-| **⭐ 通用标准版（推荐）** | 绝大多数 64 位 Android 手机 / 平板 | `11.37 MB` | [**点击下载**](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
-| **老旧设备兼容版** | 较早期 32 位 Android 设备 | `11.09 MB` | [**点击下载**](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
-| **电脑模拟器版** | x86_64 模拟器 / 平板 | `11.54 MB` | [**点击下载**](IrisPlayCastle-x86_64-release.apk?raw=true) |
+| **⭐ 通用标准版（推荐）** | 绝大多数 64 位 Android 手机 / 平板 | `11.38 MB` | [**点击下载**](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
+| **老旧设备兼容版** | 较早期 32 位 Android 设备 | `11.10 MB` | [**点击下载**](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
+| **电脑模拟器版** | x86_64 模拟器 / 平板 | `11.55 MB` | [**点击下载**](IrisPlayCastle-x86_64-release.apk?raw=true) |
 
 <details>
 <summary>🔐 安装包 SHA-256 校验信息（供安全核验）</summary>
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `IrisPlayCastle-arm64-v8a-release.apk` | `48AF31EF1C1BB4222915F8800A38E55CF16DA50A861F8A0BC2EF2CC8A8C06AAD` |
-| `IrisPlayCastle-armeabi-v7a-release.apk` | `03B635858C64C439FD4DA5E980D1F8516CD03CC024DA847DED6E627904B8D73D` |
-| `IrisPlayCastle-x86_64-release.apk` | `9E9DE84D48B4C33C06515F7CA06FED8C41338882F6DACB136AC44FC359D92BB6` |
+| `IrisPlayCastle-arm64-v8a-release.apk` | `82744ACF8E566D83E4AA46F6BD653EDC75A04E54F0D98FDE492BC405B546819F` |
+| `IrisPlayCastle-armeabi-v7a-release.apk` | `9D941B26E8AB34AF5D5299E57EB12AAC3C449F56E37BD967F632BEBB7AAC89D5` |
+| `IrisPlayCastle-x86_64-release.apk` | `CC09817110B0D18751E8E244533F0D68344F0C869A240A59F0AFBF0CE64648B7` |
 
 版本更新清单：[`version.json`](version.json)
 
