@@ -1,28 +1,29 @@
 {
-  "version": "2.1.0",
-  "buildNumber": 11,
+  "version": "2.2.0",
+  "buildNumber": 12,
   "releasedAt": "2026-12-02",
-  "title": "童年声音馆、编程迷宫自创关卡与家庭冒险护照上线",
+  "title": "全新「地理与人文馆」「常识与通识馆」及有感情自然语音上线",
   "notes": [
-    "「我的」新增「我的童年声音馆」，集中珍藏宝贝录下的全部古诗朗诵，支持一键合集连播。",
-    "逻辑馆编程迷宫新增「自定义关卡编辑器」，家长和孩子都能自己出题，系统自动校验必可通关。",
-    "首页重磅新增跨馆「周末家庭冒险护照」，每周 3 项趣味亲子任务自动盖章，集齐领取限定金印章。"
+    "重磅新增「地理与人文馆」：手绘中国 34 省市互动地图探索与寻宝，轻松认识简称、省会与特色地标。",
+    "新增长江黄河、长城故宫、丝绸之路等 16 大中华山河人文奇观，以及世界七大洲四大洋互动地图。",
+    "重磅新增「常识与通识馆」：内置 18 集 100% 离线配音动态科普小短片剧场，每集播完即答 3 道趣味巩固题。",
+    "全部游戏新增实时用时计时显示，并全面升级有感情的自然语调语音讲解，告别机械感。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "A6CCF1AACBFB5EC3E831524E0955ACD78AD4A05D3D4B26C5460D5DCE9DC195B9",
-      "sizeBytes": 11261502
+      "sha256": "97026B5A756168B5B79A4E0E51EFE97B90C596862A85ABEFF46C4727AF173AF9",
+      "sizeBytes": 11456766
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "0EDA61610C767B031EAD590CC0055FD22F34C644D76B35D72C1FE31D0E6398DF",
-      "sizeBytes": 10941024
+      "sha256": "F1E1911FADCB869B451839E59E651742ED70666AA939F8A3C7E5BDC29254B19A",
+      "sizeBytes": 11157028
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "4B1E7B93664F40065EA37697C36A05396703F864B444BF6231A78EF1D31FD687",
-      "sizeBytes": 11431677
+      "sha256": "D9BE8772ABC60DA343767810F9058EAB4999334BE9981335A26B7614737C13AF",
+      "sizeBytes": 11632201
     }
   }
 }
