@@ -1,28 +1,28 @@
 {
-  "version": "2.4.0",
-  "buildNumber": 15,
+  "version": "2.5.0",
+  "buildNumber": 16,
   "releasedAt": "2026-12-02",
-  "title": "地图平滑聚焦、常识 18 集专属动画满配与最快纪录墙",
+  "title": "国家同步课堂直达、七馆横竖屏精修与随机答题",
   "notes": [
-    "中国地图选片区自动平滑放大聚焦，港澳台与华东更好点。",
-    "常识小影院 18 集实现一集一专属手绘动画满配。",
-    "180° 亲子擂台加入地理与常识，我的页面新增最快纪录墙。"
+    "新增国家中小学智慧教育平台同步课堂导航，覆盖小学至高中全年级，并记住最近打开课程。",
+    "七大主题馆统一水彩绘本视觉，手机与平板横竖屏排版全部精修，文字完整不截断。",
+    "地理、常识与亲子擂台全部问答改为随机选项，并扩充了地图寻宝谜面与科普题库。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "82744ACF8E566D83E4AA46F6BD653EDC75A04E54F0D98FDE492BC405B546819F",
-      "sizeBytes": 11933456
+      "sha256": "9A3D3BAE04934D4A3CE97E19FDED119A99F482A46D5D5EE66960F1B1E9391232",
+      "sizeBytes": 11962168
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "9D941B26E8AB34AF5D5299E57EB12AAC3C449F56E37BD967F632BEBB7AAC89D5",
-      "sizeBytes": 11637106
+      "sha256": "8005B46F2AFE067C34D436FE2501418E4EA4CFB073122CB4DB6C9365E00BD03C",
+      "sizeBytes": 11671942
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "CC09817110B0D18751E8E244533F0D68344F0C869A240A59F0AFBF0CE64648B7",
-      "sizeBytes": 12108007
+      "sha256": "CD43CE5BBA782E93371780450CF8E56D5996F805B00A1380C30F7F038617F995",
+      "sizeBytes": 12134507
     }
   }
 }

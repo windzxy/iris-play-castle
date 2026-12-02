@@ -7,18 +7,18 @@
 <p align="center">一座装进口袋的水彩绘本游艺城堡，陪 3–10 岁孩子与全家安心玩中学。</p>
 
 <p align="center">
-  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（11.38 MB）</strong></a>
+  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（11.41 MB）</strong></a>
   · <a href="#android-安装包">其他安装包</a>
   · <a href="#主题馆">浏览主题馆</a>
 </p>
 
-<p align="center">v2.4.0 · 完全离线 · 无广告 · 无内购</p>
+<p align="center">v2.5.0 · 完全离线 · 无广告 · 无内购</p>
 
 ## 本次更新
 
-- **地图平滑聚焦**　选择港澳台、华东、华北等片区时，镜头自动平滑飞入放大，小省市更容易点准。
-- **常识小影院**　补齐护眼、免疫、净水与传统节日专属手绘动画，全系列实现一集一专属动态画面。
-- **亲子擂台与纪录墙**　180° 亲子擂台加入地理与生活常识题，「我的」页面新增探索足迹与个人最快纪录墙。
+- **国家同步课堂直达**　新增覆盖小学至高中全年级的官方同步课堂导航，根据孩子年龄段自动定位推荐年级并记住最近打开的同步课，一键前往国家中小学智慧教育平台观看公益名师课程。
+- **七馆绘本视觉与横竖屏精修**　七大主题馆全面统一水彩绘本头图与通透卡片，深度打磨手机与平板的横屏、竖屏排版，地图、影院、数独、编程迷宫与百科舞台横屏双栏同屏展示，文字完整不截断。
+- **随机出题与题库扩充**　地理人文、常识影院与亲子擂台全部问答选项升级为随机打乱，并丰富了中国地图寻宝谜面与亲子擂台题库。
 
 > **已安装旧版？** 打开 App 后，按新版提醒一键更新。更新完成会自动重启，并保留画作、录音、自创关卡和成长足迹。
 
@@ -40,24 +40,28 @@
 - **周末冒险护照**　每周完成跨馆亲子任务即可自动收集印章。周末可一键生成鎏金成长奖状，存入相册。
 - **隐私与备份**　无需注册登录，断网照常使用。不收集儿童隐私，无弹窗广告和诱导充值，多个孩子的档案都可通过本地文件离线备份。
 
+## 公益资源引用致谢
+
+- 应用内「国家同步课堂」导航引用并跳转至中华人民共和国教育部主办的[**国家中小学智慧教育平台**](https://basic.smartedu.cn)免费公益课程页面。平台所有课程视频、电子教材与课件版权均归官方平台及对应出版单位所有，本应用仅提供官方正版直达导航，不缓存或二次分发平台音视频文件。
+
 ## Android 安装包
 
 支持 Android 手机、平板双栏与折叠屏。大多数现代手机或平板可直接选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v2.4.0 |
+| 版本 | 适用设备 | 大小 | 下载 v2.5.0 |
 | --- | --- | ---: | --- |
-| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 11.38 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
-| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 11.10 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
-| 电脑模拟器版 | x86_64 模拟器、平板 | 11.55 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
+| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 11.41 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
+| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 11.13 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
+| 电脑模拟器版 | x86_64 模拟器、平板 | 11.57 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
 
 <details>
 <summary>查看安装包 SHA-256 校验值</summary>
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `IrisPlayCastle-arm64-v8a-release.apk` | `82744ACF8E566D83E4AA46F6BD653EDC75A04E54F0D98FDE492BC405B546819F` |
-| `IrisPlayCastle-armeabi-v7a-release.apk` | `9D941B26E8AB34AF5D5299E57EB12AAC3C449F56E37BD967F632BEBB7AAC89D5` |
-| `IrisPlayCastle-x86_64-release.apk` | `CC09817110B0D18751E8E244533F0D68344F0C869A240A59F0AFBF0CE64648B7` |
+| `IrisPlayCastle-arm64-v8a-release.apk` | `9A3D3BAE04934D4A3CE97E19FDED119A99F482A46D5D5EE66960F1B1E9391232` |
+| `IrisPlayCastle-armeabi-v7a-release.apk` | `8005B46F2AFE067C34D436FE2501418E4EA4CFB073122CB4DB6C9365E00BD03C` |
+| `IrisPlayCastle-x86_64-release.apk` | `CD43CE5BBA782E93371780450CF8E56D5996F805B00A1380C30F7F038617F995` |
 
 </details>
 
