@@ -1,29 +1,29 @@
 {
-  "version": "1.2.1",
-  "buildNumber": 5,
+  "version": "1.3.0",
+  "buildNumber": 6,
   "releasedAt": "2026-12-02",
-  "title": "童趣印章与互动体验升级",
+  "title": "绘本图库扩容、汉字动态笔顺与勋章庆贺",
   "notes": [
-    "画画馆新增 10 款童趣彩绘印章，并放大手机画板按钮更好点。",
-    "音乐厅新增「唱名 / 简谱 / 音名」琴键切换，示范演奏时乐谱同步高亮。",
-    "古诗闯关支持点哪句读哪句，方便宝贝跟读背诵。",
-    "棋类馆新增四子棋自动续盘、国际象棋落子动效与更聪明的五子棋对手。"
+    "新增 36 张水彩绘本插画，启蒙高频汉字与英语词卡更生动直观。",
+    "米字格识字新增「动态笔顺演示」，手把手教宝贝规范写好每一笔。",
+    "解锁成长勋章弹出专属礼花庆贺，首页新增「温故知新」错题快捷复习。",
+    "画画馆新增 3 款精美相册装裱框，音乐编曲可保存个人小曲，围棋支持终局标死子点目。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "A38C698DB53E30DD5F8A8297E036216777D517A3105B1333200FED70848F97BE",
-      "sizeBytes": 10808411
+      "sha256": "9C845B135477AF11EFE7E4C6BF31BB6977DAEFE6007925FB80FCF276439D4FC2",
+      "sizeBytes": 11020678
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "010B7F860D4B4FF5308E2C3120FC90CDF37A04D345E7B083A70EE966AD4C451D",
-      "sizeBytes": 10463293
+      "sha256": "DDB8D28DDBCA15F9D32D7ABA8E25BFD53A579345BD69EBFB5E8D7C84660CC7B1",
+      "sizeBytes": 10675460
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "D134E90FC78EA12D25339D3ADE4B6C1A7A95C0B44A2293386BA4B34F04F336E2",
-      "sizeBytes": 10980878
+      "sha256": "08E59C21B01689D0D66E40357E6C90F801DC633274DD635143CEBE9F684F2E3B",
+      "sizeBytes": 11187797
     }
   }
 }
