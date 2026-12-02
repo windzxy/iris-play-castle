@@ -1,29 +1,28 @@
 {
-  "version": "2.2.0",
-  "buildNumber": 12,
+  "version": "2.2.1",
+  "buildNumber": 13,
   "releasedAt": "2026-12-02",
-  "title": "全新「地理与人文馆」「常识与通识馆」及有感情自然语音上线",
+  "title": "地理馆全面升级真实高清地球地形图与双指缩放",
   "notes": [
-    "重磅新增「地理与人文馆」：手绘中国 34 省市互动地图探索与寻宝，轻松认识简称、省会与特色地标。",
-    "新增长江黄河、长城故宫、丝绸之路等 16 大中华山河人文奇观，以及世界七大洲四大洋互动地图。",
-    "重磅新增「常识与通识馆」：内置 18 集 100% 离线配音动态科普小短片剧场，每集播完即答 3 道趣味巩固题。",
-    "全部游戏新增实时用时计时显示，并全面升级有感情的自然语调语音讲解，告别机械感。"
+    "中国地图全面升级为真实实景地形与标准 34 省市边界底图，清晰呈现青藏高原、山川海岸与长江黄河走向。",
+    "世界地图全面升级为真实地球地形与海洋深浅底图，七大洲四大洋按真实经纬度精准定位。",
+    "中国与世界地图均新增双指自由缩放与拖拽漫游，放大看清每个省市与海湾细节。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "97026B5A756168B5B79A4E0E51EFE97B90C596862A85ABEFF46C4727AF173AF9",
-      "sizeBytes": 11456766
+      "sha256": "78008D7A61385DC0460D3A054AD2C5EA5579685160187FC4EBA34A5F3675C0EF",
+      "sizeBytes": 11906076
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "F1E1911FADCB869B451839E59E651742ED70666AA939F8A3C7E5BDC29254B19A",
-      "sizeBytes": 11157028
+      "sha256": "EF829B2D67D4F683573BD1D5830B80B83FCDA7D5B618C2619E0DAEB4A460D813",
+      "sizeBytes": 11605442
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "D9BE8772ABC60DA343767810F9058EAB4999334BE9981335A26B7614737C13AF",
-      "sizeBytes": 11632201
+      "sha256": "447FCC2AA8CC18C13D24711CF9B9B9F36BF570D28B5C39A7DF749CFC511A7A51",
+      "sizeBytes": 12077163
     }
   }
 }
