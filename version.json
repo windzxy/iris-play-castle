@@ -1,28 +1,28 @@
 {
-  "version": "2.6.0",
-  "buildNumber": 17,
-  "releasedAt": "2026-12-02",
-  "title": "国家同步课堂 App 内小窗播放与沉浸全屏",
+  "version": "2.7.0",
+  "buildNumber": 18,
+  "releasedAt": "2026-12-03",
+  "title": "全新「今天 / 探索 / 作品」首页与画稿备份双重守护",
   "notes": [
-    "国家同步课堂升级为 App 内直接小窗播放，无需再跳出外部浏览器。",
-    "支持一键切换可拖拽悬浮迷你窗、沉浸全屏与横屏观看，切换不断播。",
-    "内置同步课堂全程接入护眼定时守护，到点自动暂停视频保护视力。"
+    "底部导航精简为「今天 / 探索 / 作品」，顶部常驻「家长」入口；打开首页即可一键接着玩或马上开一局。",
+    "新增专属「作品」馆，把孩子的画稿与童声朗读收在一起；画廊满 24 幅时不再覆盖旧作，家庭备份恢复更稳妥。",
+    "成长周报、趋势图与奖状完整计入七大主题馆，常识短片支持逐题重练错题，练耳和编程迷宫也更好上手。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "98D00A4C1F64EC44BB27B946A97832B2D4841E19464F0154DB895D79005B57D7",
-      "sizeBytes": 12004836
+      "sha256": "58475C1F5B69BB015C93C8DB4B0FBACA6A764074FE78A4E695A430FC3BFBCCAC",
+      "sizeBytes": 12039628
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "756482CF1359D1DEAC30FA102515646B66AC3FD65F4DA4F30F665A621F275A13",
-      "sizeBytes": 11712226
+      "sha256": "9433166D101728FAB87A79E23F517B06D9A9D3A3CCC11080316CEAE520AD534B",
+      "sizeBytes": 11754846
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "F1B0CF2D224B5C8D5D8FE15AE912779511994A004191D255B5912D493D37F24C",
-      "sizeBytes": 12174295
+      "sha256": "A37B2C7CDB5A4A7A045F05B9021D42D5DEDFE8125249C63E134D559375C57E2B",
+      "sizeBytes": 12215939
     }
   }
 }
