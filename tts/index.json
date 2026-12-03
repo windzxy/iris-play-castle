@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "appVersion": "2.8.0",
+  "buildNumber": 19,
+  "updatedAt": "2026-12-03T19:04:16.413932",
+  "voices": {
+    "female-shaonv": {
+      "name": "少女音色",
+      "previews": {
+        "32": "https://github.com/windzxy/iris-play-castle/releases/download/tts-v2.8.0/tts-preview-female-shaonv-32.mp3",
+        "48": "https://github.com/windzxy/iris-play-castle/releases/download/tts-v2.8.0/tts-preview-female-shaonv-48.mp3",
+        "64": "https://github.com/windzxy/iris-play-castle/releases/download/tts-v2.8.0/tts-preview-female-shaonv-64.mp3",
+        "128": "https://github.com/windzxy/iris-play-castle/releases/download/tts-v2.8.0/tts-preview-female-shaonv-128.mp3"
+      },
+      "qualities": {
+        "32": {
+          "version": "2.8.0",
+          "buildNumber": 19,
+          "baseVersion": "",
+          "clipCount": 1699,
+          "full": {
+            "url": "https://github.com/windzxy/iris-play-castle/releases/download/tts-v2.8.0/tts-female-shaonv-32-full-2.8.0.zip",
+            "sha256": "E8F07047CA7F5860E3C444AC2C510E2AC2768094F247E9BBEB0270133A7E2A47",
+            "sizeBytes": 35070957
+          }
+        },
+        "48": {
+          "version": "2.8.0",
+          "buildNumber": 19,
+          "baseVersion": "",
+          "clipCount": 1699,
+          "full": {
+            "url": "https://github.com/windzxy/iris-play-castle/releases/download/tts-v2.8.0/tts-female-shaonv-48-full-2.8.0.zip",
+            "sha256": "B27587A09E832BA0C0C16304C11B97F6C117A6CF782D8AA0D5A693BF9613024B",
+            "sizeBytes": 51930737
+          }
+        },
+        "64": {
+          "version": "2.8.0",
+          "buildNumber": 19,
+          "baseVersion": "",
+          "clipCount": 1699,
+          "full": {
+            "url": "https://github.com/windzxy/iris-play-castle/releases/download/tts-v2.8.0/tts-female-shaonv-64-full-2.8.0.zip",
+            "sha256": "6484BE4586FBD34FE7E365255BE3C0A128652959828E40FEFE8679E775A19280",
+            "sizeBytes": 68851020
+          }
+        },
+        "128": {
+          "version": "2.8.0",
+          "buildNumber": 19,
+          "baseVersion": "",
+          "clipCount": 1699,
+          "full": {
+            "url": "https://github.com/windzxy/iris-play-castle/releases/download/tts-v2.8.0/tts-female-shaonv-128-full-2.8.0.zip",
+            "sha256": "850B5EB5556042137456113AEE1758BF3B95CC87F2E02746576B3519D07F9720",
+            "sizeBytes": 136507091
+          }
+        }
+      }
+    }
+  }
+}
