@@ -1,28 +1,28 @@
 {
-  "version": "2.8.0",
-  "buildNumber": 19,
+  "version": "2.9.0",
+  "buildNumber": 20,
   "releasedAt": "2026-12-07",
-  "title": "科普绘本小影院、棋类真人鼓励与极速更新",
+  "title": "家长护眼密码、作品馆画作预览与完整文件备份",
   "notes": [
-    "常识科普 18 集小短片全面升级为绘本影院，新增三幕镜头切换、动态光效与 16:9 实景封面，轻点画面即可暂停或继续。",
-    "人机下棋新增每手落子鼓励与被吃暖心安慰，搭配离线自然真人语音包，彻底告别机械提示音。",
-    "大幅提速国内网络下的版本检查与更新下载，支持多线路自动择优与断点续传，升级更省心。"
+    "新增 4 位家长密码、每日累计用眼时长上限与 20 秒语音护眼操，守护孩子规律学习与休息更安心。",
+    "我的作品馆可直接查看画作缩略图，画室涂鸦更顺滑跟手，还支持一键导出和恢复包含童声录音的完整备份文件。",
+    "每日闪卡复习升级为图文并茂模式，人机下棋落败与和棋也会收到温暖鼓励，棋路更丰富耐玩。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "FA115AE6CC4078622CA3529BA762C040504DCA974A7505758DBDA9605F73E961",
-      "sizeBytes": 12445033
+      "sha256": "C11018E882DBEE8FC3E670AFFF45C34D69D23358CF89C4F68D0BAECA2CBFB547",
+      "sizeBytes": 11725489
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "0D304EC68673F6EE118C671BDA6F43F7D1708E091920FB76306654912BA0C5E9",
-      "sizeBytes": 12185807
+      "sha256": "0AC2E5D8680D15B25BE612A6C16057C280ABC2790732169FB824B733803E69E7",
+      "sizeBytes": 11375743
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "0A2CAF40A2AE9EE38146D4C6D6AD4DDECECFC6AE25B2D963BF487CE89B5C7B7A",
-      "sizeBytes": 12623224
+      "sha256": "AB705A0887984B426F757F1684BECB9FC30A2234F96656D59314D6E5E9955192",
+      "sizeBytes": 11883084
     }
   }
 }
