@@ -1,28 +1,28 @@
 {
-  "version": "2.9.0",
-  "buildNumber": 20,
+  "version": "2.9.1",
+  "buildNumber": 21,
   "releasedAt": "2026-12-07",
-  "title": "家长护眼密码、作品馆画作预览与完整文件备份",
+  "title": "地理馆趣味地图大升级：神州专列、冷热雷达与环球小机长",
   "notes": [
-    "新增 4 位家长密码、每日累计用眼时长上限与 20 秒语音护眼操，守护孩子规律学习与休息更安心。",
-    "我的作品馆可直接查看画作缩略图，画室涂鸦更顺滑跟手，还支持一键导出和恢复包含童声录音的完整备份文件。",
-    "每日闪卡复习升级为图文并茂模式，人机下棋落败与和棋也会收到温暖鼓励，棋路更丰富耐玩。"
+    "中国 34 省市地图新增 5 条神州主题专列、神秘盲盒飞一飞、邻居跳一跳与冷热指南针雷达寻宝，边玩边记版图与方位。",
+    "中华 16 大山河人文新增实景奇观分布地图，轻点地标徽章乘热气球听故事、答对赢金色奖杯。",
+    "世界七大洲四大洋新增动画小飞机与小机长环球寻宝航线，大厅同步升级探险家护照与 4 阶成长头衔。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "C11018E882DBEE8FC3E670AFFF45C34D69D23358CF89C4F68D0BAECA2CBFB547",
-      "sizeBytes": 11725489
+      "sha256": "A87755587C894091C1CE7A25C94A253C834551277C73E92953696FC518A42C86",
+      "sizeBytes": 11761117
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "0AC2E5D8680D15B25BE612A6C16057C280ABC2790732169FB824B733803E69E7",
-      "sizeBytes": 11375743
+      "sha256": "09841FEF650FF78BD06B38F5B757C4EBCFC5C2D26B04EC530FC7DFF4F9EDDD67",
+      "sizeBytes": 11414303
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "AB705A0887984B426F757F1684BECB9FC30A2234F96656D59314D6E5E9955192",
-      "sizeBytes": 11883084
+      "sha256": "F11A8E087F58EA24575B6B62763A8CC30DFA380586066A6C94379B734B18C055",
+      "sizeBytes": 11917460
     }
   }
 }
