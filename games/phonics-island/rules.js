@@ -163,6 +163,7 @@
       const decoys = shuffle(pool.filter((o) => o.zh !== item.zh && o.word !== item.word), rand).slice(0, 2);
       const opts = shuffle([item.zh, decoys[0].zh, decoys[1].zh], rand);
       return {
+        word: item.word,
         themeZh: `${GRADE_LABELS[grade]} · ${item.topic}`,
         themeEn: `G${grade} · ${item.topic}`,
         emoji: item.emoji,

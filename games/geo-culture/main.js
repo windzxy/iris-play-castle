@@ -41,6 +41,7 @@
     if (!ok) return;
     const S = kernel.S;
     if (S.lastEvent === 'case-solved' || S.lastEvent === 'city-built') {
+      window.IrisStopSpeak?.();
       window.GeoSound.success();
       spawnSparks(0.55, 0.52, 34);
     } else if (S.lastEvent === 'trade-sell') {
@@ -53,6 +54,7 @@
       window.GeoSound.click();
     }
     if (prevS.tier === 3 && S.caravan.cityId !== prevS.caravan.cityId && S.ok) {
+      window.IrisStopSpeak?.();
       const dest = CAT.cityById(S.caravan.cityId);
       spawnSparks(dest.mx, dest.my, 16);
     }
@@ -63,6 +65,7 @@
   function checkEnd() {
     const st = kernel.api.status();
     if (st !== 'playing' && uiState === 'playing') {
+      window.IrisStopSpeak?.();
       uiState = 'ended';
       document.documentElement.dataset.gaState = 'ended';
       if (st === 'won') {
@@ -86,6 +89,7 @@
   }
 
   function startRun(tier) {
+    window.IrisStopSpeak?.();
     selectedStartTier = tier || selectedStartTier;
     reportedEnd = false;
     kernel.api.reset(Math.floor(Date.now() % 99991) + 1);
@@ -98,6 +102,7 @@
 
   function setPaused(flag) {
     if (uiState !== 'playing' && uiState !== 'paused') return;
+    if (flag) window.IrisStopSpeak?.();
     uiState = flag ? 'paused' : 'playing';
     document.documentElement.dataset.gaState = uiState;
     renderModals();
@@ -105,6 +110,7 @@
 
   let hostMutedBeforePause = false;
   window.IrisHostPause = () => {
+    window.IrisStopSpeak?.();
     hostMutedBeforePause = window.GeoSound.muted;
     window.GeoSound.setMuted(true);
     if (uiState === 'playing') setPaused(true);
@@ -147,6 +153,24 @@
     }
   }
 
+  function speakCurrentGeo() {
+    if (window.GeoSound.muted) return;
+    const S = kernel.S;
+    let txt = '';
+    if (S.tier === 1) {
+      const cur = CAT.HERITAGE_CASES[S.caseIndex % CAT.HERITAGE_CASES.length];
+      const activeClue = cur.cluesZh[Math.min(S.revealedClues, cur.cluesZh.length) - 1] || '';
+      txt = `待寻宝物：${cur.artifactZh}。${activeClue}`;
+    } else if (S.tier === 2) {
+      const reg = CAT.PLANNER_REGIONS[S.regionIndex % CAT.PLANNER_REGIONS.length];
+      txt = `规划区域：${reg.zh}。气候地貌：${reg.climateZh}`;
+    } else {
+      const city = CAT.cityById(S.caravan.cityId);
+      txt = `当前驻地：${city.zh}。${city.terrainZh}。${city.tipZh}`;
+    }
+    if (txt) window.IrisSpeak?.(txt, 'zh-CN', 0.86);
+  }
+
   function renderHudAndBanner() {
     const S = kernel.S;
     if (S.tier === 1) {
@@ -157,8 +181,13 @@
       `;
       const cur = CAT.HERITAGE_CASES[S.caseIndex % CAT.HERITAGE_CASES.length];
       $('missionBanner').innerHTML = `
-        <div class="banner-title">${cur.emoji} ${T(`待寻宝物：${cur.artifactZh}`, `Artifact: ${cur.artifactEn}`)}</div>
-        <div class="banner-sub">${T('根据地理气候与人文线索，在神州地图上找出它的真正故乡！', 'Use climate & heritage clues to find its hometown on the map!')}</div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+          <div style="min-width:0">
+            <div class="banner-title">${cur.emoji} ${T(`待寻宝物：${cur.artifactZh}`, `Artifact: ${cur.artifactEn}`)}</div>
+            <div class="banner-sub">${T('根据地理气候与人文线索，在神州地图上找出它的真正故乡！', 'Use climate & heritage clues to find its hometown on the map!')}</div>
+          </div>
+          <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读线索">🔊 朗读</button>
+        </div>
       `;
       $('mapHint').textContent = T('👆 可直接点击地图上的城市指认故乡', '👆 Tap a city pin on the map to guess');
     } else if (S.tier === 2) {
@@ -169,8 +198,13 @@
       `;
       const reg = CAT.PLANNER_REGIONS[S.regionIndex % CAT.PLANNER_REGIONS.length];
       $('missionBanner').innerHTML = `
-        <div class="banner-title">${reg.emoji} ${T(`规划区域：${reg.zh}`, `Region: ${reg.en}`)}</div>
-        <div class="banner-sub">${T(`气候地貌：${reg.climateZh}`, `Climate: ${reg.climateEn}`)}</div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+          <div style="min-width:0">
+            <div class="banner-title">${reg.emoji} ${T(`规划区域：${reg.zh}`, `Region: ${reg.en}`)}</div>
+            <div class="banner-sub">${T(`气候地貌：${reg.climateZh}`, `Climate: ${reg.climateEn}`)}</div>
+          </div>
+          <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读任务">🔊 朗读</button>
+        </div>
       `;
       $('mapHint').textContent = T('🗺️ 地图已标出当前规划地貌坐标', '🗺️ Active planning region highlighted');
     } else {
@@ -184,11 +218,17 @@
         <span class="stat-chip">⏳ ${c.daysLeft}${T('天', 'd')}</span>
       `;
       $('missionBanner').innerHTML = `
-        <div class="banner-title">${city.emoji} ${T(`当前驻地：${city.zh}`, `Current: ${city.en}`)}</div>
-        <div class="banner-sub">${T(`${city.terrainZh} · ${city.tipZh}`, `${city.terrainEn} · ${city.tipEn}`)}</div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+          <div style="min-width:0">
+            <div class="banner-title">${city.emoji} ${T(`当前驻地：${city.zh}`, `Current: ${city.en}`)}</div>
+            <div class="banner-sub">${T(`${city.terrainZh} · ${city.tipZh}`, `${city.terrainEn} · ${city.tipEn}`)}</div>
+          </div>
+          <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读行情">🔊 朗读</button>
+        </div>
       `;
       $('mapHint').textContent = T('🐪 可点击地图相连名城直接出发', '🐪 Tap a connected Silk Road city to travel');
     }
+    $('btnSpeakQ')?.addEventListener('click', () => speakCurrentGeo());
   }
 
   function renderPanel() {
@@ -382,6 +422,10 @@
       ctx.fillStyle = 'rgba(255, 250, 240, 0.08)';
       ctx.fillRect(r.mapX, r.mapY, r.mapW, r.mapH);
     }
+    if (document.documentElement.dataset.theme === 'dark') {
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.28)';
+      ctx.fillRect(0, 0, W, H);
+    }
 
     // Subtle compass rose & attribution badge
     ctx.fillStyle = 'rgba(255, 253, 248, 0.86)';
@@ -567,7 +611,17 @@
   $('btnResetPause').addEventListener('click', () => startRun(kernel.S.tier));
   $('btnRestart').addEventListener('click', () => startRun(kernel.S.tier));
   $('btnNextTier').addEventListener('click', () => startRun(Math.min(3, kernel.S.tier + 1)));
-  $('btnSound').addEventListener('click', () => { window.GeoSound.toggle(); renderAll(); });
+  function syncReadySelectionUi() {
+    document.querySelectorAll('#readyTierCards [data-pick-tier]').forEach((c) => {
+      c.classList.toggle('active', Number(c.dataset.pickTier) === selectedStartTier);
+    });
+  }
+
+  $('btnSound').addEventListener('click', () => {
+    const nowMuted = window.GeoSound.toggle();
+    if (nowMuted) window.IrisStopSpeak?.();
+    renderAll();
+  });
   $('btnLang').addEventListener('click', () => {
     lang = lang === 'zh-CN' ? 'en' : 'zh-CN';
     document.documentElement.lang = lang;
@@ -576,6 +630,7 @@
 
   kernel.api.reset(1);
   if (selectedStartTier !== 1) kernel.api.step(`tier-${selectedStartTier}`);
+  syncReadySelectionUi();
   document.documentElement.dataset.gaState = 'ready';
   renderAll();
   requestAnimationFrame(drawFrame);

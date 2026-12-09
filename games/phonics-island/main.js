@@ -36,6 +36,7 @@
     if (!ok) return;
     const S = kernel.S;
     if (S.completed > prev) {
+      window.IrisStopSpeak?.();
       window.PhonicsSound.sail();
       setTimeout(() => window.PhonicsSound.success(), 110);
       spawnSparks(32);
@@ -51,6 +52,7 @@
   function checkEnd() {
     const st = kernel.api.status();
     if (st !== 'playing' && uiState === 'playing') {
+      window.IrisStopSpeak?.();
       uiState = 'ended';
       document.documentElement.dataset.gaState = 'ended';
       if (st === 'won') { window.PhonicsSound.win(); spawnSparks(60); }
@@ -68,6 +70,7 @@
   }
 
   function startRun(tier, grade) {
+    window.IrisStopSpeak?.();
     selectedStartTier = tier || selectedStartTier;
     if (typeof grade === 'number') selectedGrade = grade;
     reportedEnd = false;
@@ -83,12 +86,14 @@
 
   function setPaused(flag) {
     if (uiState !== 'playing' && uiState !== 'paused') return;
+    if (flag) window.IrisStopSpeak?.();
     uiState = flag ? 'paused' : 'playing';
     document.documentElement.dataset.gaState = uiState;
     renderModals();
   }
 
   window.IrisHostPause = () => {
+    window.IrisStopSpeak?.();
     hostMutedBeforePause = window.PhonicsSound.muted;
     window.PhonicsSound.setMuted(true);
     if (uiState === 'playing') setPaused(true);
@@ -125,7 +130,7 @@
       ? q.word
       : S.tier === 2
         ? (q.options?.[q.answerIdx] || q.en || '')
-        : (q.promptEn || q.options?.[q.answerIdx] || '');
+        : (q.word || q.options?.[q.answerIdx] || '');
     if (txt) window.IrisSpeak?.(txt, 'en-US', 0.85);
   }
 
@@ -154,7 +159,7 @@
             <small>${T(`词族 / 组合灯塔：${q.family}`, `Phonics family: ${q.family}`)}</small>
           </div>
         </div>
-        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读英文">🔊 ${q.family}</button>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读英文">🔊 听发音</button>
       `;
     } else {
       box.innerHTML = `
@@ -265,6 +270,10 @@
       sky.addColorStop(0.5, '#38bdf8');
       sky.addColorStop(1, '#0284c7');
       ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, w, h);
+    }
+    if (document.documentElement.dataset.theme === 'dark') {
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.28)';
       ctx.fillRect(0, 0, w, h);
     }
 
@@ -385,11 +394,28 @@
   $('btnResetPause').addEventListener('click', () => startRun(kernel.S.tier));
   $('btnRestart').addEventListener('click', () => startRun(kernel.S.tier));
   $('btnNextTier').addEventListener('click', () => startRun(Math.min(3, kernel.S.tier + 1)));
-  $('btnSound').addEventListener('click', () => { window.PhonicsSound.toggle(); renderAll(); });
+  function syncReadySelectionUi() {
+    document.querySelectorAll('#readyTierCards [data-pick-tier]').forEach((c) => {
+      c.classList.toggle('active', Number(c.dataset.pickTier) === selectedStartTier);
+    });
+    document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((b) => {
+      b.classList.toggle('active', Number(b.dataset.pickGrade) === selectedGrade);
+    });
+    const gSel = $('gradeSelect');
+    if (gSel) gSel.value = String(selectedGrade);
+  }
+
+  $('btnSound').addEventListener('click', () => {
+    const nowMuted = window.PhonicsSound.toggle();
+    if (nowMuted) window.IrisStopSpeak?.();
+    renderAll();
+  });
   $('btnLang').addEventListener('click', () => { lang = lang === 'zh-CN' ? 'en' : 'zh-CN'; document.documentElement.lang = lang; renderAll(); });
 
   kernel.api.reset(1);
+  if (selectedGrade !== 1) kernel.api.step(`grade-${selectedGrade}`);
   if (selectedStartTier !== 1) kernel.api.step(`tier-${selectedStartTier}`);
+  syncReadySelectionUi();
   document.documentElement.dataset.gaState = 'ready';
   renderAll();
   requestAnimationFrame(drawFrame);

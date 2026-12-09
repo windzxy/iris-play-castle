@@ -37,6 +37,7 @@
     if (!ok) return;
     const S = kernel.S;
     if (S.completed > prev) {
+      window.IrisStopSpeak?.();
       warpFlash = 1.0;
       window.CosmosSound.boost();
       setTimeout(() => window.CosmosSound.success(), 120);
@@ -53,6 +54,7 @@
   function checkEnd() {
     const st = kernel.api.status();
     if (st !== 'playing' && uiState === 'playing') {
+      window.IrisStopSpeak?.();
       uiState = 'ended';
       document.documentElement.dataset.gaState = 'ended';
       if (st === 'won') { window.CosmosSound.win(); spawnSparks(60); }
@@ -70,6 +72,7 @@
   }
 
   function startRun(tier, grade) {
+    window.IrisStopSpeak?.();
     if (grade != null) selectedGrade = grade;
     if (tier != null) {
       selectedStartTier = tier;
@@ -91,12 +94,14 @@
 
   function setPaused(flag) {
     if (uiState !== 'playing' && uiState !== 'paused') return;
+    if (flag) window.IrisStopSpeak?.();
     uiState = flag ? 'paused' : 'playing';
     document.documentElement.dataset.gaState = uiState;
     renderModals();
   }
 
   window.IrisHostPause = () => {
+    window.IrisStopSpeak?.();
     hostMutedBeforePause = window.CosmosSound.muted;
     window.CosmosSound.setMuted(true);
     if (uiState === 'playing') setPaused(true);
@@ -124,6 +129,24 @@
     }
   }
 
+  function speakCurrentMath() {
+    if (window.CosmosSound.muted) return;
+    const S = kernel.S;
+    const q = S.question;
+    if (!q) return;
+    let txt = '';
+    if (q.isWordMode) {
+      txt = q.zh || '';
+    } else if (S.tier === 1) {
+      txt = `${q.a}${q.op === '-' ? '减' : '加'}${q.b}等于几？`;
+    } else {
+      txt = q.missing === 'b'
+        ? `${q.a}乘以几等于${q.product}？`
+        : `${q.a}乘以${q.b}等于几？`;
+    }
+    if (txt) window.IrisSpeak?.(txt, 'zh-CN', 0.86);
+  }
+
   function renderMissionCard() {
     const S = kernel.S;
     const q = S.question;
@@ -136,7 +159,10 @@
           <div class="eq-box" style="font-size:19px">${q.emoji} ${T(q.tagZh, q.tagEn)}</div>
           <div class="mission-sub">${T('审清条件、巧算推理，选出精确答案！', 'Think step-by-step and pick the exact answer!')}</div>
         </div>
-        <span class="pill-tag">${T(gradeTag, `Stage ${S.completed + 1}/6`)}</span>
+        <div style="display:flex;align-items:center;gap:6px;flex-shrink:0">
+          <span class="pill-tag">${T(gradeTag, `Stage ${S.completed + 1}/6`)}</span>
+          <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读题目">🔊 读题</button>
+        </div>
       `;
     } else if (S.tier === 1) {
       box.innerHTML = `
@@ -144,7 +170,10 @@
           <div class="eq-box">${q.a} ${q.op === '-' ? '−' : '+'} ${q.b} = ?</div>
           <div class="mission-sub">${T('观察下方十格燃料舱，用凑十法 / 破十法秒算！', 'Use the Make-Ten fuel frames below!')}</div>
         </div>
-        <span class="pill-tag">${T(q.op === '+' ? '凑十加法' : '破十减法', q.op === '+' ? 'Make-Ten' : 'Take-Ten')}</span>
+        <div style="display:flex;align-items:center;gap:6px;flex-shrink:0">
+          <span class="pill-tag">${T(q.op === '+' ? '凑十加法' : '破十减法', q.op === '+' ? 'Make-Ten' : 'Take-Ten')}</span>
+          <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读题目">🔊 读题</button>
+        </div>
       `;
     } else {
       const eq = q.missing === 'b' ? `${q.a} × ( ? ) = ${q.product}` : `${q.a} × ${q.b} = ?`;
@@ -153,9 +182,13 @@
           <div class="eq-box">${eq}</div>
           <div class="mission-sub">${T(`${q.a} 行 × ${q.missing === 'b' ? '?' : q.b} 列彩色星球方阵`, `${q.a} rows × ${q.missing === 'b' ? '?' : q.b} cols planet array`)}</div>
         </div>
-        <span class="pill-tag">${T(q.missing === 'b' ? '逆向乘数' : '乘法口诀', q.missing === 'b' ? 'Find Factor' : 'Times Table')}</span>
+        <div style="display:flex;align-items:center;gap:6px;flex-shrink:0">
+          <span class="pill-tag">${T(q.missing === 'b' ? '逆向乘数' : '乘法口诀', q.missing === 'b' ? 'Find Factor' : 'Times Table')}</span>
+          <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读题目">🔊 读题</button>
+        </div>
       `;
     }
+    $('btnSpeakQ')?.addEventListener('click', () => speakCurrentMath());
   }
 
   function renderWorkbench() {
@@ -377,12 +410,22 @@
     }
   }
 
+  function syncReadySelectionUi() {
+    document.querySelectorAll('#readyTierCards [data-pick-tier]').forEach((c) => {
+      c.classList.toggle('active', Number(c.dataset.pickTier) === selectedStartTier);
+    });
+    document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((b) => {
+      b.classList.toggle('active', Number(b.dataset.pickGrade) === selectedGrade);
+    });
+    const gs = $('gradeSelect');
+    if (gs) gs.value = String(selectedGrade);
+  }
+
   document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((btn) => {
     btn.addEventListener('click', () => {
       selectedGrade = Number(btn.dataset.pickGrade);
       selectedStartTier = selectedGrade === 1 ? 1 : selectedGrade === 2 ? 2 : 3;
-      document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((b) => b.classList.toggle('active', b === btn));
-      document.querySelectorAll('#readyTierCards .tier-card').forEach((c) => c.classList.toggle('active', Number(c.dataset.pickTier) === selectedStartTier));
+      syncReadySelectionUi();
       syncMathReadyCards();
       window.CosmosSound.pop();
     });
@@ -390,9 +433,12 @@
   document.querySelectorAll('#readyTierCards .tier-card').forEach((card) => {
     card.addEventListener('click', () => {
       selectedStartTier = Number(card.dataset.pickTier);
-      selectedGrade = selectedStartTier === 1 ? 1 : 2;
-      document.querySelectorAll('#readyTierCards .tier-card').forEach((c) => c.classList.toggle('active', c === card));
-      document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((b) => b.classList.toggle('active', Number(b.dataset.pickGrade) === selectedGrade));
+      if (selectedStartTier === 3) {
+        selectedGrade = selectedGrade >= 3 ? selectedGrade : 2;
+      } else {
+        selectedGrade = selectedStartTier === 1 ? 1 : 2;
+      }
+      syncReadySelectionUi();
       syncMathReadyCards();
       window.CosmosSound.pop();
     });
@@ -400,13 +446,13 @@
   document.querySelectorAll('.tier-pill[data-tier]').forEach((pill) => {
     pill.addEventListener('click', () => {
       const t = Number(pill.dataset.tier);
-      const g = t === 1 ? 1 : 2;
+      const g = t === 3 && selectedGrade >= 3 ? selectedGrade : (t === 1 ? 1 : 2);
       if (uiState === 'ready') {
         selectedStartTier = t;
         selectedGrade = g;
-        document.querySelectorAll('#readyTierCards .tier-card').forEach((c) => c.classList.toggle('active', Number(c.dataset.pickTier) === t));
-        document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((b) => b.classList.toggle('active', Number(b.dataset.pickGrade) === g));
-      } else startRun(t, g);
+        syncReadySelectionUi();
+        syncMathReadyCards();
+      } else startRun(t, t === 1 ? 1 : 2);
     });
   });
   $('gradeSelect')?.addEventListener('change', (e) => {
@@ -415,8 +461,8 @@
     if (uiState === 'ready') {
       selectedGrade = g;
       selectedStartTier = t;
-      document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((b) => b.classList.toggle('active', Number(b.dataset.pickGrade) === g));
-      document.querySelectorAll('#readyTierCards .tier-card').forEach((c) => c.classList.toggle('active', Number(c.dataset.pickTier) === t));
+      syncReadySelectionUi();
+      syncMathReadyCards();
     } else startRun(t, g);
   });
   $('btnStart').addEventListener('click', () => startRun(selectedStartTier, selectedGrade));
@@ -424,12 +470,32 @@
   $('btnResume').addEventListener('click', () => setPaused(false));
   $('btnResetPause').addEventListener('click', () => startRun(kernel.S.tier, kernel.S.grade));
   $('btnRestart').addEventListener('click', () => startRun(kernel.S.tier, kernel.S.grade));
-  $('btnNextTier').addEventListener('click', () => startRun(Math.min(3, kernel.S.tier + 1), kernel.S.grade < 4 ? Math.min(4, kernel.S.grade + 1) : 4));
-  $('btnSound').addEventListener('click', () => { window.CosmosSound.toggle(); renderAll(); });
+  $('btnNextTier').addEventListener('click', () => {
+    const S = kernel.S;
+    if (S.tier < 3) {
+      const nextTier = S.tier + 1;
+      startRun(nextTier, nextTier === 1 ? 1 : 2);
+    } else if (S.grade < 4) {
+      startRun(3, Math.max(3, S.grade + 1));
+    }
+  });
+  $('btnSound').addEventListener('click', () => {
+    const nowMuted = window.CosmosSound.toggle();
+    if (nowMuted) window.IrisStopSpeak?.();
+    renderAll();
+  });
   $('btnLang').addEventListener('click', () => { lang = lang === 'zh-CN' ? 'en' : 'zh-CN'; document.documentElement.lang = lang; renderAll(); });
 
   kernel.api.reset(1);
-  if (selectedStartTier !== 1) kernel.api.step(`tier-${selectedStartTier}`);
+  if (selectedGrade >= 3) {
+    selectedStartTier = 3;
+    kernel.api.step(`grade-${selectedGrade}`);
+  } else {
+    if (selectedGrade !== 1) kernel.api.step(`grade-${selectedGrade}`);
+    if (selectedStartTier !== kernel.S.tier) kernel.api.step(`tier-${selectedStartTier}`);
+  }
+  syncReadySelectionUi();
+  syncMathReadyCards();
   document.documentElement.dataset.gaState = 'ready';
   renderAll();
   requestAnimationFrame(drawFrame);

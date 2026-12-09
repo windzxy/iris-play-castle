@@ -29,6 +29,7 @@
     if (!ok) return;
     const S = kernel.S;
     if (S.completed > prev) {
+      window.IrisStopSpeak?.();
       sealFlash = 1.0;
       window.PoetrySound.success();
     } else if (S.lastFeedbackKind === 'bad') {
@@ -43,6 +44,7 @@
   function checkEnd() {
     const st = kernel.api.status();
     if (st !== 'playing' && uiState === 'playing') {
+      window.IrisStopSpeak?.();
       uiState = 'ended';
       document.documentElement.dataset.gaState = 'ended';
       if (st === 'won') window.PoetrySound.win();
@@ -60,6 +62,7 @@
   }
 
   function startRun(tier, grade) {
+    window.IrisStopSpeak?.();
     selectedStartTier = tier || selectedStartTier;
     if (typeof grade === 'number') selectedGrade = grade;
     reportedEnd = false;
@@ -75,12 +78,14 @@
 
   function setPaused(flag) {
     if (uiState !== 'playing' && uiState !== 'paused') return;
+    if (flag) window.IrisStopSpeak?.();
     uiState = flag ? 'paused' : 'playing';
     document.documentElement.dataset.gaState = uiState;
     renderModals();
   }
 
   window.IrisHostPause = () => {
+    window.IrisStopSpeak?.();
     hostMutedBeforePause = window.PoetrySound.muted;
     window.PoetrySound.setMuted(true);
     if (uiState === 'playing') setPaused(true);
@@ -114,7 +119,7 @@
     const q = S.question;
     if (!q) return;
     const txt = S.tier === 1
-      ? `${q.poem}，${q.poet}。${q.line1}`
+      ? `${q.poem}，${q.poet}。${q.up}`
       : S.tier === 2
         ? `飞花令，${q.flower}字令。${q.hintZh || ''}`
         : (q.promptZh || '');
@@ -228,6 +233,8 @@
     const q = S.question;
     const w = canvas.width, h = canvas.height;
 
+    const isDark = document.documentElement.dataset.theme === 'dark';
+
     if (scrollBgReady) {
       drawCoverImg(scrollBgImg, w, h);
     } else {
@@ -238,10 +245,14 @@
       ctx.fillStyle = bg;
       ctx.fillRect(0, 0, w, h);
     }
+    if (isDark) {
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.28)';
+      ctx.fillRect(0, 0, w, h);
+    }
 
     // Central scroll parchment
-    ctx.fillStyle = 'rgba(255, 253, 248, 0.92)';
-    ctx.strokeStyle = '#be185d';
+    ctx.fillStyle = isDark ? 'rgba(30, 41, 59, 0.92)' : 'rgba(255, 253, 248, 0.92)';
+    ctx.strokeStyle = isDark ? '#f472b6' : '#be185d';
     ctx.lineWidth = 2.5;
     ctx.beginPath(); ctx.roundRect(46, 38, w - 92, 198, 16); ctx.fill(); ctx.stroke();
 
@@ -249,13 +260,13 @@
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       if (S.tier === 1) {
-        ctx.fillStyle = '#9f1239';
+        ctx.fillStyle = isDark ? '#f9a8d4' : '#9f1239';
         ctx.font = 'bold 15px serif';
         ctx.fillText(`《${q.poem}》 · ${q.poet}`, w / 2, 72);
-        ctx.fillStyle = '#3f1d24';
+        ctx.fillStyle = isDark ? '#e2e8f0' : '#3f1d24';
         ctx.font = '900 30px "Kaiti SC", "PingFang SC", serif';
         ctx.fillText(q.up, w / 2, 126);
-        ctx.fillStyle = '#be185d';
+        ctx.fillStyle = isDark ? '#f472b6' : '#be185d';
         ctx.font = 'bold 22px serif';
         ctx.fillText('________________ ？', w / 2, 184);
       } else if (S.tier === 2) {
@@ -267,16 +278,16 @@
         ctx.fillStyle = '#fff';
         ctx.font = '900 46px "Kaiti SC", serif';
         ctx.fillText(q.flower, w / 2, 127);
-        ctx.fillStyle = '#7f4b54';
+        ctx.fillStyle = isDark ? '#cbd5e1' : '#7f4b54';
         ctx.font = 'bold 16px serif';
         ctx.fillText('飞花令 · 请从选项区挑出含此字的诗句', w / 2, 206);
       } else {
         ctx.font = '46px sans-serif';
         ctx.fillText(q.emoji, w / 2, 108);
-        ctx.fillStyle = '#881337';
+        ctx.fillStyle = isDark ? '#fbcfe8' : '#881337';
         ctx.font = '900 22px serif';
         ctx.fillText(q.badgeZh, w / 2, 164);
-        ctx.fillStyle = '#7f4b54';
+        ctx.fillStyle = isDark ? '#cbd5e1' : '#7f4b54';
         ctx.font = 'bold 14px serif';
         ctx.fillText('细读选项区雅问，选出诗坛正解', w / 2, 202);
       }
@@ -285,9 +296,9 @@
     // Bottom 6 scroll seal indicators
     for (let i = 0; i < S.targetScrolls; i++) {
       const sx = 110 + i * 68;
-      ctx.fillStyle = i < S.completed ? '#be185d' : 'rgba(190, 24, 93, 0.16)';
+      ctx.fillStyle = i < S.completed ? '#be185d' : (isDark ? 'rgba(244, 114, 182, 0.24)' : 'rgba(190, 24, 93, 0.16)');
       ctx.beginPath(); ctx.arc(sx, h - 32, 14, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = i < S.completed ? '#fff' : '#9f1239';
+      ctx.fillStyle = i < S.completed ? '#fff' : (isDark ? '#f9a8d4' : '#9f1239');
       ctx.font = 'bold 12px serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.fillText(i < S.completed ? '诗' : String(i + 1), sx, h - 31);
     }
@@ -355,11 +366,28 @@
   $('btnResetPause').addEventListener('click', () => startRun(kernel.S.tier));
   $('btnRestart').addEventListener('click', () => startRun(kernel.S.tier));
   $('btnNextTier').addEventListener('click', () => startRun(Math.min(3, kernel.S.tier + 1)));
-  $('btnSound').addEventListener('click', () => { window.PoetrySound.toggle(); renderAll(); });
+  function syncReadySelectionUi() {
+    document.querySelectorAll('#readyTierCards [data-pick-tier]').forEach((c) => {
+      c.classList.toggle('active', Number(c.dataset.pickTier) === selectedStartTier);
+    });
+    document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((b) => {
+      b.classList.toggle('active', Number(b.dataset.pickGrade) === selectedGrade);
+    });
+    const gSel = $('gradeSelect');
+    if (gSel) gSel.value = String(selectedGrade);
+  }
+
+  $('btnSound').addEventListener('click', () => {
+    const nowMuted = window.PoetrySound.toggle();
+    if (nowMuted) window.IrisStopSpeak?.();
+    renderAll();
+  });
   $('btnLang').addEventListener('click', () => { lang = lang === 'zh-CN' ? 'en' : 'zh-CN'; document.documentElement.lang = lang; renderAll(); });
 
   kernel.api.reset(1);
+  if (selectedGrade !== 0) kernel.api.step(`grade-${selectedGrade}`);
   if (selectedStartTier !== 1) kernel.api.step(`tier-${selectedStartTier}`);
+  syncReadySelectionUi();
   document.documentElement.dataset.gaState = 'ready';
   renderAll();
   requestAnimationFrame(drawFrame);

@@ -1,5 +1,5 @@
 {
-    "catalogVersion":  4,
+    "catalogVersion":  5,
     "updatedAt":  "2026-12-09",
     "games":  [
                   {
@@ -19,7 +19,7 @@
                                                "5–6年级：18 套小学核心分数配料配方、金黄烤箱火候把控与收银找零心算"
                                            ],
                       "accentValue":  -1609903,
-                      "packVersion":  4,
+                      "packVersion":  5,
                       "questionCount":  46,
                       "gradeRange":  "1–6年级",
                       "countUnit":  "题",
@@ -46,8 +46,8 @@
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/main.js",
-                                        "sha256":  "39E4C032D335657CE9FBA0AD8752657F9596B2F4E5DB7BCCAAAD0447D45329F5",
-                                        "sizeBytes":  28626
+                                        "sha256":  "71134FE851190538D49CBA16ED7E930FA60DC35157491276876E6C6AF58316C0",
+                                        "sizeBytes":  30886
                                     },
                                     {
                                         "path":  "packs.js",
@@ -70,8 +70,8 @@
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/style.css",
-                                        "sha256":  "6555D782B050507AC5BB2AF9217A882321CF7752C39A3A308594F4ED17A6CD8A",
-                                        "sizeBytes":  16967
+                                        "sha256":  "0F4884AA9CFC25A1EE15FF166C05EE4C53E98AA3B97A6995A7517976B3E5E6EF",
+                                        "sizeBytes":  18294
                                     }
                                 ]
                   },
@@ -92,7 +92,7 @@
                                                "7–9年级：带丝路商队穿行长安、敦煌、成都、杭州，规划戈壁水资源与区域贸易"
                                            ],
                       "accentValue":  -13800881,
-                      "packVersion":  4,
+                      "packVersion":  5,
                       "questionCount":  38,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "题",
@@ -119,8 +119,8 @@
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/main.js",
-                                        "sha256":  "45FB551EA92AA0FA87A59FDDB9B91F840513569CD912C9B08F90BC5F5281D3E3",
-                                        "sizeBytes":  24534
+                                        "sha256":  "E4B18C730C67DDFEFEAD2B1BF22E4CBBFFDE01B79DC6CB583DBE451AD413723A",
+                                        "sizeBytes":  26914
                                     },
                                     {
                                         "path":  "packs.js",
@@ -131,8 +131,8 @@
                                     {
                                         "path":  "rules.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/rules.js",
-                                        "sha256":  "E4035A15AC035E3E490AE047384CE89C4DC9CA68CEC6CB79D4EB9979A55E94F0",
-                                        "sizeBytes":  28522
+                                        "sha256":  "1D968168832E0289B0F8C01620FAF59BFC42E923FFC49C38F8E563E5F5A26A26",
+                                        "sizeBytes":  29505
                                     },
                                     {
                                         "path":  "sound.js",
@@ -143,8 +143,8 @@
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/style.css",
-                                        "sha256":  "0B0D1C3DA8FC47450541329D0E9C7FE8BD11607C92A9AA8BD369ECE68FC54139",
-                                        "sizeBytes":  15949
+                                        "sha256":  "CCF4D120A793B7807DC991BACE925006369870A6C438702B2E8A339705A6F16E",
+                                        "sizeBytes":  17247
                                     }
                                 ]
                   },
@@ -165,7 +165,7 @@
                                                "二年级：40 题专项攻克平翘舌、鼻边音、前后鼻音与 16 个整体认读音节扳道岔"
                                            ],
                       "accentValue":  -16612153,
-                      "packVersion":  4,
+                      "packVersion":  5,
                       "questionCount":  116,
                       "gradeRange":  "1–2年级",
                       "countUnit":  "题",
@@ -192,8 +192,8 @@
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/main.js",
-                                        "sha256":  "108F57E6A63BBDCC41E7FA03573FCB120EA432AFF42981ADB327315411605125",
-                                        "sizeBytes":  24283
+                                        "sha256":  "5D93B72AAC603F167CAC307A677453AFD30C6AEA00097635208656B9ED8D4205",
+                                        "sizeBytes":  24929
                                     },
                                     {
                                         "path":  "packs.js",
@@ -216,8 +216,8 @@
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/style.css",
-                                        "sha256":  "C7F30866C6BA1F6B2475E612AE87AEF0381A75DCD17429AB6E5C4F3D500E21BB",
-                                        "sizeBytes":  15351
+                                        "sha256":  "F6B47A1856B2B15465430840CD0750E37FC2313338C8DA876876B351BF0747A2",
+                                        "sizeBytes":  16555
                                     }
                                 ]
                   },
@@ -238,7 +238,7 @@
                                                "5–9年级：52 题活字排字盘辨析高频易错同音形近字与中小学必考经典成语"
                                            ],
                       "accentValue":  -4645860,
-                      "packVersion":  4,
+                      "packVersion":  5,
                       "questionCount":  120,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "题",
@@ -265,8 +265,8 @@
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/main.js",
-                                        "sha256":  "73B074D60231AF351F4ACCF0B4EF7F08B486CD667874922C2BE08BAA8FDF0812",
-                                        "sizeBytes":  19036
+                                        "sha256":  "87CB7525EEF1A28E3EC7A4B2A66AA486BA9C54ACFBF4970DDEF6ECC5B55C288C",
+                                        "sizeBytes":  19682
                                     },
                                     {
                                         "path":  "packs.js",
@@ -289,8 +289,8 @@
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/style.css",
-                                        "sha256":  "DC61F43E1DE66FF0299B19ACE0729628751205EAAFD8267C6481485EAD8B8900",
-                                        "sizeBytes":  14686
+                                        "sha256":  "7AE43B0E3C1DA689D988564E385F8C8F4D603E4526051AFD12E86223B618F536",
+                                        "sizeBytes":  15805
                                     }
                                 ]
                   },
@@ -311,7 +311,7 @@
                                                "校园、家庭、天气、饮食、自然科普与礼貌表达等实用生活情景英语选词闯关"
                                            ],
                       "accentValue":  -8635667,
-                      "packVersion":  4,
+                      "packVersion":  5,
                       "questionCount":  1637,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "词",
@@ -338,8 +338,8 @@
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/main.js",
-                                        "sha256":  "7C4A14B8B8EC79E85A66FE5DD5EB8A08788A1EC317824B8EA1B7C1DF2DF5DB45",
-                                        "sizeBytes":  16851
+                                        "sha256":  "D588C8481E5D8574FDEB2C82A081B7DC09409F3DCE816E55300F35458866C09F",
+                                        "sizeBytes":  17826
                                     },
                                     {
                                         "path":  "packs.js",
@@ -350,8 +350,8 @@
                                     {
                                         "path":  "rules.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/rules.js",
-                                        "sha256":  "FD63ABBD3EB3DED4E5DF0D669B8B6868C8C243196F512E56C0799294AF051170",
-                                        "sizeBytes":  15356
+                                        "sha256":  "04DA3DE1F79D88F755659FC31E3F03B315F47FA5C1803E43D9BD5EEB960FE9CE",
+                                        "sizeBytes":  15758
                                     },
                                     {
                                         "path":  "sound.js",
@@ -362,8 +362,8 @@
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/style.css",
-                                        "sha256":  "71AF1941F9E95A1557AF65C9D9A025FDB2AA2B301BE898A06CFCB898EF565698",
-                                        "sizeBytes":  14180
+                                        "sha256":  "EB2EB93D1006EDDB70CBE14C21A48B5FC3211CD2A10896A3EB212241109C2768",
+                                        "sizeBytes":  14805
                                     }
                                 ]
                   },
@@ -384,7 +384,7 @@
                                                "3–9年级：内设 3–4 年级巧算、5–6 年级小数分数方程、7–9 年级初中勾股函数分档"
                                            ],
                       "accentValue":  -15763858,
-                      "packVersion":  4,
+                      "packVersion":  5,
                       "questionCount":  142,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "题",
@@ -411,14 +411,14 @@
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/main.js",
-                                        "sha256":  "7EDDF3D3BFB4B01467D637DC6209AEF75579D5E8FB40D57491793350939172CA",
-                                        "sizeBytes":  20411
+                                        "sha256":  "B0CF65A02A5406228B633FF76BC151E3776257AC89E648D3E94AA056EADF50E2",
+                                        "sizeBytes":  21960
                                     },
                                     {
                                         "path":  "packs.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/packs.js",
-                                        "sha256":  "FD4797A82E79AAF8A0AA2A5FCBD8E708C71C75C5F1DC0564F4327C7BB73D57FE",
-                                        "sizeBytes":  26822
+                                        "sha256":  "2228870664684378D7EFF687B81977210D2F7DA4AEB1796178A0A48FD94EEE22",
+                                        "sizeBytes":  26964
                                     },
                                     {
                                         "path":  "rules.js",
@@ -435,8 +435,8 @@
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/style.css",
-                                        "sha256":  "53784314CF67F9A541E0D23239F5F6F9058E713B40AFC55E81B9887BE23F076D",
-                                        "sizeBytes":  13200
+                                        "sha256":  "69FB35194816C3A106A088B0C6FCE161F6FC1746613B28FE819D5D71CA2588FC",
+                                        "sizeBytes":  13841
                                     }
                                 ]
                   },
@@ -457,7 +457,7 @@
                                                "品读诗仙李白、诗圣杜甫等名家朝代归属、四季节令与古诗背后的历史文化典故"
                                            ],
                       "accentValue":  -4319139,
-                      "packVersion":  4,
+                      "packVersion":  5,
                       "questionCount":  115,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "首",
@@ -484,8 +484,8 @@
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/main.js",
-                                        "sha256":  "B9E0D36A3FFAD521D066F7947DB8529C07AA95A8B6D8F5E2905897CD31A7B0B8",
-                                        "sizeBytes":  15455
+                                        "sha256":  "5DE98898AF47C226FE33D813B8BE5541701B7C591C5D8EEFEE16CCA6F25FA9EF",
+                                        "sizeBytes":  16710
                                     },
                                     {
                                         "path":  "packs.js",
@@ -508,8 +508,8 @@
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/style.css",
-                                        "sha256":  "AF03E843525E18417F50202ED26086F2B558982046101F0D312C306AF66010C4",
-                                        "sizeBytes":  13529
+                                        "sha256":  "4F2791CC654A1B4E7E4389004A4C5FC0F33F5735C0387DC4871B77DE194F8C58",
+                                        "sizeBytes":  14188
                                     }
                                 ]
                   }

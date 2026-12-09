@@ -444,8 +444,13 @@
           S.ok = false;
           S.mistakes += 1;
           const wrongCity = CITIES.find((c) => c.id === a.val);
-          S.lastFeedbackZh = `不是「${wrongCity ? wrongCity.shortZh : a.val}」哦，试着再翻开一条地理线索吧！`;
-          S.lastFeedbackEn = `Not ${wrongCity ? wrongCity.en : a.val}. Reveal another geography clue!`;
+          const pick = wrongCity ? wrongCity.shortZh : a.val;
+          S.lastFeedbackZh = S.revealedClues >= 3
+            ? `不是「${pick}」哦，再仔细对比三条气候与风物线索，看看哪座城市最吻合！`
+            : `不是「${pick}」哦，试着再翻开一条地理线索吧！`;
+          S.lastFeedbackEn = S.revealedClues >= 3
+            ? `Not ${wrongCity ? wrongCity.en : a.val}. Compare all 3 climate & culture clues to find the best match!`
+            : `Not ${wrongCity ? wrongCity.en : a.val}. Reveal another geography clue!`;
           S.lastFeedbackKind = 'bad';
           S.lastEvent = 'case-wrong';
         }

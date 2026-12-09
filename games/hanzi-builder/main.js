@@ -45,6 +45,7 @@
     if (!ok) return;
     const S = kernel.S;
     if (S.completed > prevDone) {
+      window.IrisStopSpeak?.();
       stampFlash = 1.0;
       stampChar = S.lastStampedChar || '好';
       window.HanziSound.stamp();
@@ -62,6 +63,7 @@
   function checkEnd() {
     const st = kernel.api.status();
     if (st !== 'playing' && uiState === 'playing') {
+      window.IrisStopSpeak?.();
       uiState = 'ended';
       document.documentElement.dataset.gaState = 'ended';
       if (st === 'won') {
@@ -86,6 +88,7 @@
   }
 
   function startRun(tier) {
+    window.IrisStopSpeak?.();
     selectedStartTier = tier || selectedStartTier;
     reportedEnd = false;
     const seed = Math.floor(Date.now() % 99991) + 1;
@@ -101,12 +104,14 @@
 
   function setPaused(flag) {
     if (uiState !== 'playing' && uiState !== 'paused') return;
+    if (flag) window.IrisStopSpeak?.();
     uiState = flag ? 'paused' : 'playing';
     document.documentElement.dataset.gaState = uiState;
     renderModals();
   }
 
   window.IrisHostPause = () => {
+    window.IrisStopSpeak?.();
     hostMutedBeforePause = window.HanziSound.muted;
     window.HanziSound.setMuted(true);
     if (uiState === 'playing') setPaused(true);
@@ -374,6 +379,10 @@
       ctx.lineWidth = 10;
       ctx.strokeRect(5, 5, w - 10, h - 10);
     }
+    if (document.documentElement.dataset.theme === 'dark') {
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.28)';
+      ctx.fillRect(0, 0, w, h);
+    }
 
     // Stamp collection shelf at bottom
     for (let i = 0; i < S.targetPuzzles; i++) {
@@ -496,7 +505,17 @@
   $('btnResetPause').addEventListener('click', () => startRun(kernel.S.tier));
   $('btnRestart').addEventListener('click', () => startRun(kernel.S.tier));
   $('btnNextTier').addEventListener('click', () => startRun(Math.min(3, kernel.S.tier + 1)));
-  $('btnSound').addEventListener('click', () => { window.HanziSound.toggle(); renderAll(); });
+  function syncReadySelectionUi() {
+    document.querySelectorAll('#readyTierCards [data-pick-tier]').forEach((c) => {
+      c.classList.toggle('active', Number(c.dataset.pickTier) === selectedStartTier);
+    });
+  }
+
+  $('btnSound').addEventListener('click', () => {
+    const nowMuted = window.HanziSound.toggle();
+    if (nowMuted) window.IrisStopSpeak?.();
+    renderAll();
+  });
   $('btnLang').addEventListener('click', () => {
     lang = lang === 'zh-CN' ? 'en' : 'zh-CN';
     document.documentElement.lang = lang;
@@ -505,6 +524,7 @@
 
   kernel.api.reset(1);
   if (selectedStartTier !== 1) kernel.api.step(`tier-${selectedStartTier}`);
+  syncReadySelectionUi();
   document.documentElement.dataset.gaState = 'ready';
   renderAll();
   requestAnimationFrame(drawFrame);

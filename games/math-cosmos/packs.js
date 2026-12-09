@@ -156,7 +156,7 @@ window.GA_PACK = {
     { tagZh: '7–9年级·平方差', tagEn: 'Identities', emoji: '✨', zh: '巧算：29 × 31 = ?（提示：(30−1)(30+1)）', en: '29 × 31 = ?', ans: 899, decoys: [901, 889], tipZh: '30² − 1² = 900 − 1 = 899！', tipEn: '30² - 1 = 899!' },
     { tagZh: '7–9年级·几何角度', tagEn: 'Angles', emoji: '🔷', zh: '五边形太空站的内角和是多少度？（(n−2)×180°）', en: 'Sum of interior angles of a pentagon?', ans: 540, decoys: [360, 720], tipZh: '(5 − 2) × 180° = 540°！', tipEn: '(5-2)×180° = 540°!' },
     { tagZh: '7–9年级·几何角度', tagEn: 'Angles', emoji: '🔷', zh: '正六边形每个内角是多少度？', en: 'Each interior angle of regular hexagon?', ans: 120, decoys: [108, 135], tipZh: '720° ÷ 6 = 120°！', tipEn: '720° ÷ 6 = 120°!' },
-    { tagZh: '7–9年级·概率', tagEn: 'Probability', emoji: '🎲', zh: '掷一枚均匀六面骰子，点数大于 4 的概率是几分之几？（用百分比表示，四舍五入取整）', en: 'From 12 cards (3 gold), pick gold — percent %?', ans: 25, decoys: [33, 20], tipZh: '等可能事件中 3/12 = 1/4 = 25%！', tipEn: '3/12 = 25%!' },
+    { tagZh: '7–9年级·概率', tagEn: 'Probability', emoji: '🎲', zh: '12 张星卡中有 3 张金卡，随机抽到金卡的概率是多少？（用百分比表示）', en: 'From 12 cards (3 gold), pick gold — percent %?', ans: 25, decoys: [33, 20], tipZh: '等可能事件中 3/12 = 1/4 = 25%！', tipEn: '3/12 = 25%!' },
     { tagZh: '7–9年级·二次方程', tagEn: 'Quadratics', emoji: '🚀', zh: '方程 x² − 5x + 6 = 0 的两根之和（韦达定理）等于？', en: 'Sum of roots of x² - 5x + 6 = 0?', ans: 5, decoys: [6, -5], tipZh: '两根为 2 和 3，由韦达定理 x₁ + x₂ = −b/a = 5！', tipEn: 'x₁ + x₂ = 5 (roots 2 & 3)!' },
     { tagZh: '7–9年级·等差数列', tagEn: 'Series', emoji: '🌠', zh: '高斯巧算：1 + 2 + 3 + … + 20 = ?', en: 'Sum 1 + 2 + ... + 20 = ?', ans: 210, decoys: [200, 190], tipZh: '首尾配对：(1 + 20) × 20 ÷ 2 = 210！', tipEn: '(1+20)×20÷2 = 210!' },
   ],

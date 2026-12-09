@@ -42,9 +42,13 @@
   function stepAction(id) {
     if (uiState !== 'playing') return;
     const prevCompleted = kernel.S.completed;
+    const prevStage = kernel.S.masterStage;
     const ok = kernel.api.step(id);
     if (!ok) return;
     const S = kernel.S;
+    if (S.completed > prevCompleted || S.masterStage !== prevStage) {
+      window.IrisStopSpeak?.();
+    }
     if (S.lastEvent === 'serve-perfect' || S.completed > prevCompleted) {
       window.CakeSound.success();
       spawnConfetti(32);
@@ -66,6 +70,7 @@
   function checkEnd() {
     const st = kernel.api.status();
     if (st !== 'playing' && uiState === 'playing') {
+      window.IrisStopSpeak?.();
       uiState = 'ended';
       document.documentElement.dataset.gaState = 'ended';
       if (st === 'won') {
@@ -90,6 +95,7 @@
   }
 
   function startRun(tier) {
+    window.IrisStopSpeak?.();
     selectedStartTier = tier || selectedStartTier;
     reportedEnd = false;
     const seed = Math.floor(Date.now() % 99991) + 1;
@@ -107,6 +113,7 @@
 
   function setPaused(flag) {
     if (uiState !== 'playing' && uiState !== 'paused') return;
+    if (flag) window.IrisStopSpeak?.();
     uiState = flag ? 'paused' : 'playing';
     document.documentElement.dataset.gaState = uiState;
     renderModals();
@@ -115,6 +122,7 @@
   // Expose host pause/resume for Android ScreenTimeGuard
   let hostMutedBeforePause = false;
   window.IrisHostPause = () => {
+    window.IrisStopSpeak?.();
     hostMutedBeforePause = window.CakeSound.muted;
     window.CakeSound.setMuted(true);
     if (uiState === 'playing') setPaused(true);
@@ -151,6 +159,27 @@
     }
   }
 
+  function speakCurrentOrder() {
+    if (window.CakeSound.muted) return;
+    const S = kernel.S;
+    const o = S.order;
+    if (!o) return;
+    let txt = '';
+    if (S.tier === 1) {
+      const b = CAT.BASES[o.base];
+      const c = CAT.CREAMS[o.cream];
+      const t = CAT.TOPPINGS[o.topping];
+      txt = `${o.customerZh}点单：${b.zh}，抹${c.zh}，放${t.zh}`;
+    } else if (S.tier === 2) {
+      txt = `${o.customerZh}想要${o.tiers}层${o.zh}。${o.hintZh}`;
+    } else if (S.masterStage === 'cash') {
+      txt = `收银找零：顾客实付${o.paid}元，蛋糕售价${o.price}元，应找多少元？`;
+    } else {
+      txt = `${o.zh}，总量${o.totalParts}份，面粉占${o.flourFrac}，牛奶占${o.milkFrac}，${o.flavorZh}占${o.flavorFrac}`;
+    }
+    if (txt) window.IrisSpeak?.(txt, 'zh-CN', 0.86);
+  }
+
   function renderTicket() {
     const S = kernel.S;
     const o = S.order;
@@ -161,7 +190,11 @@
       const c = CAT.CREAMS[o.cream];
       const t = CAT.TOPPINGS[o.topping];
       $('ticketCard').innerHTML = `
-        <div class="ticket-top"><span class="ticket-avatar">${o.avatar}</span> ${cust} · ${T('点单', 'Order')} #${S.completed + 1}</div>
+        <div class="ticket-top">
+          <span class="ticket-avatar">${o.avatar}</span>
+          <span style="flex:1;min-width:0">${cust} · ${T('点单', 'Order')} #${S.completed + 1}</span>
+          <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读订单">🔊 读单</button>
+        </div>
         <div class="ticket-reqs">
           <span class="req-pill ${S.trayBase === o.base ? 'done' : ''}">1. ${b.emoji} ${T(b.zh, b.en)}</span>
           <span class="req-pill ${S.trayCream === o.cream ? 'done' : ''}">2. ${c.emoji} ${T(c.zh, c.en)}</span>
@@ -172,7 +205,11 @@
     } else if (S.tier === 2) {
       const liveEval = CAT.evaluateLv2(o, S.studioLayers, S.studioDeco);
       $('ticketCard').innerHTML = `
-        <div class="ticket-top"><span class="ticket-avatar">${o.avatar}</span> ${cust}：${o.emoji} ${T(o.zh, o.en)}</div>
+        <div class="ticket-top">
+          <span class="ticket-avatar">${o.avatar}</span>
+          <span style="flex:1;min-width:0">${cust}：${o.emoji} ${T(o.zh, o.en)}</span>
+          <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读订单">🔊 读单</button>
+        </div>
         <div class="ticket-reqs">
           <span class="req-pill ${S.studioLayers.length === o.tiers ? 'done' : ''}">🎂 ${T(`需 ${o.tiers} 层`, `${o.tiers} Tiers`)} (${S.studioLayers.length}/${o.tiers})</span>
           <span class="req-pill">${T(o.hintZh, o.hintEn)}</span>
@@ -188,7 +225,11 @@
         cash: T('步骤 3/3：收银找零', 'Step 3/3: Cash Change'),
       };
       $('ticketCard').innerHTML = `
-        <div class="ticket-top"><span class="ticket-avatar">${o.avatar}</span> ${cust}：${o.emoji} ${T(o.zh, o.en)}（¥${o.price}）</div>
+        <div class="ticket-top">
+          <span class="ticket-avatar">${o.avatar}</span>
+          <span style="flex:1;min-width:0">${cust}：${o.emoji} ${T(o.zh, o.en)}（¥${o.price}）</span>
+          <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读配方">🔊 读单</button>
+        </div>
         <div class="ticket-reqs">
           <span class="req-pill done">${stageLabels[S.masterStage]}</span>
           <span class="req-pill">${T(`总量 ${o.totalParts} 份：面粉 ${o.flourFrac} · 牛奶 ${o.milkFrac} · ${o.flavorZh} ${o.flavorFrac}`, `${o.totalParts} parts: Flour ${o.flourFrac}, Milk ${o.milkFrac}, ${o.flavorEn} ${o.flavorFrac}`)}</span>
@@ -196,6 +237,7 @@
       `;
       $('harmonyBadge').hidden = true;
     }
+    $('btnSpeakQ')?.addEventListener('click', () => speakCurrentOrder());
   }
 
   function renderWorkbench() {
@@ -495,6 +537,10 @@
       ctx.fillStyle = '#F5DCC4';
       ctx.fillRect(0, 290, canvas.width, 70);
     }
+    if (document.documentElement.dataset.theme === 'dark') {
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.28)';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+    }
 
     const cx = canvas.width / 2;
     const baseY = 278;
@@ -656,7 +702,17 @@
   $('btnResetPause').addEventListener('click', () => startRun(kernel.S.tier));
   $('btnRestart').addEventListener('click', () => startRun(kernel.S.tier));
   $('btnNextTier').addEventListener('click', () => startRun(Math.min(3, kernel.S.tier + 1)));
-  $('btnSound').addEventListener('click', () => { window.CakeSound.toggle(); renderAll(); });
+  function syncReadySelectionUi() {
+    document.querySelectorAll('#readyTierCards [data-pick-tier]').forEach((c) => {
+      c.classList.toggle('active', Number(c.dataset.pickTier) === selectedStartTier);
+    });
+  }
+
+  $('btnSound').addEventListener('click', () => {
+    const nowMuted = window.CakeSound.toggle();
+    if (nowMuted) window.IrisStopSpeak?.();
+    renderAll();
+  });
   $('btnLang').addEventListener('click', () => {
     lang = lang === 'zh-CN' ? 'en' : 'zh-CN';
     document.documentElement.lang = lang;
@@ -666,6 +722,7 @@
   // Boot initial state cleanly on ready screen
   kernel.api.reset(1);
   if (selectedStartTier !== 1) kernel.api.step(`tier-${selectedStartTier}`);
+  syncReadySelectionUi();
   document.documentElement.dataset.gaState = 'ready';
   renderAll();
   requestAnimationFrame(drawFrame);
