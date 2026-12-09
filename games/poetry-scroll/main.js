@@ -4,6 +4,8 @@
   window.__GA__ = kernel.api;
 
   const params = new URLSearchParams(window.location.search);
+  if (params.get('embedded') === '1') document.documentElement.dataset.embedded = '1';
+  if (params.get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
   let lang = params.get('lang') === 'en' ? 'en' : 'zh-CN';
   let uiState = 'ready';
   let selectedStartTier = Math.max(1, Math.min(3, Number(params.get('tier') || 1)));
@@ -106,6 +108,19 @@
     }
   }
 
+  function speakCurrentPoem() {
+    if (window.PoetrySound.muted) return;
+    const S = kernel.S;
+    const q = S.question;
+    if (!q) return;
+    const txt = S.tier === 1
+      ? `${q.poem}，${q.poet}。${q.line1}`
+      : S.tier === 2
+        ? `飞花令，${q.flower}字令。${q.hintZh || ''}`
+        : (q.promptZh || '');
+    if (txt) window.IrisSpeak?.(txt, 'zh-CN', 0.84);
+  }
+
   function renderScrollCard() {
     const S = kernel.S;
     const q = S.question;
@@ -120,7 +135,7 @@
             <small>${T('读上句、接下句，点亮水墨古诗长卷', 'Match the closing line of this classic poem')}</small>
           </div>
         </div>
-        <span class="pill-tag">${T(`第 ${S.completed + 1} 卷`, `Scroll ${S.completed + 1}`)}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗诵诗句">🔊 朗诵</button>
       `;
     } else if (S.tier === 2) {
       box.innerHTML = `
@@ -131,7 +146,7 @@
             <small>${q.hintZh}</small>
           </div>
         </div>
-        <span class="pill-tag">${q.emoji} 令牌</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读题目">🔊 听令</button>
       `;
     } else {
       box.innerHTML = `
@@ -142,9 +157,10 @@
             <small>${T('品读诗人、朝代、传统节日与千古典故', 'Poets, dynasties, festivals & lore')}</small>
           </div>
         </div>
-        <span class="pill-tag">${q.badgeZh}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读题目">🔊 读题</button>
       `;
     }
+    $('btnSpeakQ')?.addEventListener('click', () => speakCurrentPoem());
   }
 
   function renderWorkbench() {
@@ -253,7 +269,7 @@
         ctx.fillText(q.flower, w / 2, 127);
         ctx.fillStyle = '#7f4b54';
         ctx.font = 'bold 16px serif';
-        ctx.fillText('飞花令 · 请在右侧挑出含此字的诗句', w / 2, 206);
+        ctx.fillText('飞花令 · 请从选项区挑出含此字的诗句', w / 2, 206);
       } else {
         ctx.font = '46px sans-serif';
         ctx.fillText(q.emoji, w / 2, 108);
@@ -262,7 +278,7 @@
         ctx.fillText(q.badgeZh, w / 2, 164);
         ctx.fillStyle = '#7f4b54';
         ctx.font = 'bold 14px serif';
-        ctx.fillText('细读右侧雅问，选出诗坛正解', w / 2, 202);
+        ctx.fillText('细读选项区雅问，选出诗坛正解', w / 2, 202);
       }
     }
 

@@ -4,6 +4,8 @@
   window.__GA__ = kernel.api;
 
   const params = new URLSearchParams(window.location.search);
+  if (params.get('embedded') === '1') document.documentElement.dataset.embedded = '1';
+  if (params.get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
   let lang = params.get('lang') === 'en' ? 'en' : 'zh-CN';
   let uiState = 'ready';
   let selectedStartTier = Math.max(1, Math.min(3, Number(params.get('tier') || 1)));
@@ -142,6 +144,14 @@
     }
   }
 
+  function speakCurrentPinyin() {
+    if (window.PinyinSound.muted) return;
+    const q = kernel.S.question;
+    if (!q) return;
+    const spoken = (q.wordZh || q.phraseZh || q.hanzi || '').replace(/（.*?）/g, '');
+    if (spoken) window.IrisSpeak?.(`${q.hanzi}，${spoken}`, 'zh-CN', 0.85);
+  }
+
   function renderStationCard() {
     const S = kernel.S;
     const q = S.question;
@@ -156,7 +166,7 @@
             <small>${T('找出声母车头 + 韵母车厢，拼出这个字的拼音', 'Couple the Initial + Final for this word')}</small>
           </div>
         </div>
-        <span class="station-badge">${T(`第 ${S.completed + 1} 站`, `Stop ${S.completed + 1}`)}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读汉字">🔊 读一读</button>
       `;
     } else if (S.tier === 2) {
       box.innerHTML = `
@@ -167,7 +177,7 @@
             <small>${T(`无调拼音：${q.base} — 请选对 1/2/3/4 声调过山车轨道`, `Base: ${q.base} — Pick tone 1/2/3/4 track`)}</small>
           </div>
         </div>
-        <span class="station-badge">${q.base}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读声调">🔊 听读音</button>
       `;
     } else {
       box.innerHTML = `
@@ -178,9 +188,10 @@
             <small>${T('列车驶近岔道口，选出唯一准确的拼音轨道！', 'Switch the junction to the exact Pinyin track!')}</small>
           </div>
         </div>
-        <span class="station-badge">${T(q.categoryZh, q.categoryEn)}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读辨音">🔊 听读音</button>
       `;
     }
+    $('btnSpeakQ')?.addEventListener('click', () => speakCurrentPinyin());
   }
 
   function renderWorkbench() {

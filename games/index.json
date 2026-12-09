@@ -1,5 +1,5 @@
 {
-    "catalogVersion":  3,
+    "catalogVersion":  4,
     "updatedAt":  "2026-12-09",
     "games":  [
                   {
@@ -19,7 +19,7 @@
                                                "5–6年级：18 套小学核心分数配料配方、金黄烤箱火候把控与收银找零心算"
                                            ],
                       "accentValue":  -1609903,
-                      "packVersion":  3,
+                      "packVersion":  4,
                       "questionCount":  46,
                       "gradeRange":  "1–6年级",
                       "countUnit":  "题",
@@ -40,38 +40,38 @@
                                     {
                                         "path":  "index.html",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/index.html",
-                                        "sha256":  "943B59A17AE6AE3DA6222A8A865BA6AAAB8919248BF34BB744EDDC48C12F1B69",
-                                        "sizeBytes":  5838
+                                        "sha256":  "8602D2425501B350D5AF407CB78858CC8063D4CAC906F7E8F4AAFC138E1CB35B",
+                                        "sizeBytes":  5725
                                     },
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/main.js",
-                                        "sha256":  "B26A248704E8594B27AC8EE6EA99F9B7793CEE24077986F39CBA646304B11FCE",
-                                        "sizeBytes":  28280
+                                        "sha256":  "39E4C032D335657CE9FBA0AD8752657F9596B2F4E5DB7BCCAAAD0447D45329F5",
+                                        "sizeBytes":  28626
                                     },
                                     {
                                         "path":  "packs.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/packs.js",
-                                        "sha256":  "E16E35DCCA4C41B80190BE56D5BFFB5B2FA45E25054F4FE75CB169A1BD132F4D",
-                                        "sizeBytes":  9648
+                                        "sha256":  "41FCAB8793C7BF33CB34974020AE833CB7AEAD70F4405FBF9CAE6EEB6A8B132C",
+                                        "sizeBytes":  9608
                                     },
                                     {
                                         "path":  "rules.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/rules.js",
-                                        "sha256":  "5F6D59FD851F2267342DA4DB69C71AA2D128D71C6563C938FAE2AC27BB1C0DD3",
-                                        "sizeBytes":  27375
+                                        "sha256":  "E79CAEB18BE60BA5CC371FCC6B30716E262FA3A86C406BE64DDB696AA05CA0BC",
+                                        "sizeBytes":  26678
                                     },
                                     {
                                         "path":  "sound.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/sound.js",
-                                        "sha256":  "A9BF7D25F9921DD368CB9D89CA3165A2C68DC61783D762AFA609FA4822194B8A",
-                                        "sizeBytes":  1681
+                                        "sha256":  "DB5D5F5D46841DCBB27248919A1A603E9615CFD3C9278977C95E179DF20A115F",
+                                        "sizeBytes":  2700
                                     },
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/style.css",
-                                        "sha256":  "C806685B768E146AFEAC8120EB7DD42A72A902E23D8199DC7491F64777E4A361",
-                                        "sizeBytes":  9822
+                                        "sha256":  "6555D782B050507AC5BB2AF9217A882321CF7752C39A3A308594F4ED17A6CD8A",
+                                        "sizeBytes":  16967
                                     }
                                 ]
                   },
@@ -92,7 +92,7 @@
                                                "7–9年级：带丝路商队穿行长安、敦煌、成都、杭州，规划戈壁水资源与区域贸易"
                                            ],
                       "accentValue":  -13800881,
-                      "packVersion":  3,
+                      "packVersion":  4,
                       "questionCount":  38,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "题",
@@ -113,38 +113,38 @@
                                     {
                                         "path":  "index.html",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/index.html",
-                                        "sha256":  "81E0A5CC6C3F0F2EF02F8AFF0458DF25237E1CA75583050B43FA6BC175836212",
-                                        "sizeBytes":  5587
+                                        "sha256":  "59ED9E2B7BAA0216827A8C637000343037A2FC05325FF679242D03D8E1E01CA3",
+                                        "sizeBytes":  5481
                                     },
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/main.js",
-                                        "sha256":  "0538DB3CDCFC9986DF43DCA844CC101D925E005136BFD9DBD943632916172508",
-                                        "sizeBytes":  24092
+                                        "sha256":  "45FB551EA92AA0FA87A59FDDB9B91F840513569CD912C9B08F90BC5F5281D3E3",
+                                        "sizeBytes":  24534
                                     },
                                     {
                                         "path":  "packs.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/packs.js",
-                                        "sha256":  "98A873115C0DB2066E5D04E636A388061FE0E78851D3D63C0062E6A33127824F",
-                                        "sizeBytes":  12927
+                                        "sha256":  "35B5D4043A8E3FC7C926880C7A51D658F87B1843731CF921799DDBB02969E106",
+                                        "sizeBytes":  12829
                                     },
                                     {
                                         "path":  "rules.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/rules.js",
-                                        "sha256":  "2C8F775595B563FF54D91960AEE9D3C4EFE1ECF97C30070FB11A08FC4A7AA25D",
-                                        "sizeBytes":  29165
+                                        "sha256":  "E4035A15AC035E3E490AE047384CE89C4DC9CA68CEC6CB79D4EB9979A55E94F0",
+                                        "sizeBytes":  28522
                                     },
                                     {
                                         "path":  "sound.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/sound.js",
-                                        "sha256":  "36A93EDE4E8E6DD9DD8A74FEF4A7C2BC4543EA7DCAB4BB537FAE05A2EA723138",
-                                        "sizeBytes":  1668
+                                        "sha256":  "E63FD4E64ED836E67D023CC6A56EF40B17379FD6557F4C936BD636519F92BF45",
+                                        "sizeBytes":  2686
                                     },
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/style.css",
-                                        "sha256":  "6CC37771EBE77116F145C0D25700716A561931606F58105B25C1439AC0425853",
-                                        "sizeBytes":  8933
+                                        "sha256":  "0B0D1C3DA8FC47450541329D0E9C7FE8BD11607C92A9AA8BD369ECE68FC54139",
+                                        "sizeBytes":  15949
                                     }
                                 ]
                   },
@@ -165,7 +165,7 @@
                                                "二年级：40 题专项攻克平翘舌、鼻边音、前后鼻音与 16 个整体认读音节扳道岔"
                                            ],
                       "accentValue":  -16612153,
-                      "packVersion":  3,
+                      "packVersion":  4,
                       "questionCount":  116,
                       "gradeRange":  "1–2年级",
                       "countUnit":  "题",
@@ -180,44 +180,44 @@
                                     {
                                         "path":  "ga-kernel.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/ga-kernel.js",
-                                        "sha256":  "5B46AE13B9F3CD990D05BF98BD75EB8DE70297C827D13DB7D1100A0BBF9F47E0",
-                                        "sizeBytes":  15198
+                                        "sha256":  "21D9698F2EC36CF22CB66BBD271059781DBF01FB3917FD4058FB92879CE5574B",
+                                        "sizeBytes":  14869
                                     },
                                     {
                                         "path":  "index.html",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/index.html",
-                                        "sha256":  "8A5F67928A91E237FE806DE4B4182BDD0663A4A5057AC0F475F2B62FB7F71D8C",
-                                        "sizeBytes":  5624
+                                        "sha256":  "8B7FCBE783C2FB7AEE34A2843909615B0EF365EA057688A52A9D9CA83DF210B6",
+                                        "sizeBytes":  5517
                                     },
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/main.js",
-                                        "sha256":  "8C05737D1F1218B3044021B5200E913DC665BA866F83C0ED15443E42744DC671",
-                                        "sizeBytes":  23634
+                                        "sha256":  "108F57E6A63BBDCC41E7FA03573FCB120EA432AFF42981ADB327315411605125",
+                                        "sizeBytes":  24283
                                     },
                                     {
                                         "path":  "packs.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/packs.js",
-                                        "sha256":  "A7C671627092D4576478FF04A66F6425C4A6518A526663C858943883BA8FB26D",
-                                        "sizeBytes":  29861
+                                        "sha256":  "50DD84BC38D425185D9B0464A9E58A10B0F6EB35D9122CB9358C86C94EC01BB7",
+                                        "sizeBytes":  29721
                                     },
                                     {
                                         "path":  "rules.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/rules.js",
-                                        "sha256":  "AB747D1C30EE8D37FB3D37231CF9B250747D86AF7AE1E907B87451394A7E5CA0",
-                                        "sizeBytes":  19751
+                                        "sha256":  "9730A74B3A907E291440B1FDFC1F05B6688DA5B51F1248A6773B6806C59D23D9",
+                                        "sizeBytes":  19398
                                     },
                                     {
                                         "path":  "sound.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/sound.js",
-                                        "sha256":  "DE5B1BD1414A3E8F3FDC6590714E090E691E3E9380ABE8C9D6E93939742A650D",
-                                        "sizeBytes":  3322
+                                        "sha256":  "0BBBCA97191798D92985B8D5EBB3D0A13FB9FCFAB7D40B40B33BE54C791F1CAD",
+                                        "sizeBytes":  4292
                                     },
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/style.css",
-                                        "sha256":  "140069FFE310F0E615D99DC88C38777D30B1255D8AFBE1FBDC449BC7A8CDDABF",
-                                        "sizeBytes":  8715
+                                        "sha256":  "C7F30866C6BA1F6B2475E612AE87AEF0381A75DCD17429AB6E5C4F3D500E21BB",
+                                        "sizeBytes":  15351
                                     }
                                 ]
                   },
@@ -238,7 +238,7 @@
                                                "5–9年级：52 题活字排字盘辨析高频易错同音形近字与中小学必考经典成语"
                                            ],
                       "accentValue":  -4645860,
-                      "packVersion":  3,
+                      "packVersion":  4,
                       "questionCount":  120,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "题",
@@ -253,44 +253,44 @@
                                     {
                                         "path":  "ga-kernel.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/ga-kernel.js",
-                                        "sha256":  "5B46AE13B9F3CD990D05BF98BD75EB8DE70297C827D13DB7D1100A0BBF9F47E0",
-                                        "sizeBytes":  15198
+                                        "sha256":  "21D9698F2EC36CF22CB66BBD271059781DBF01FB3917FD4058FB92879CE5574B",
+                                        "sizeBytes":  14869
                                     },
                                     {
                                         "path":  "index.html",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/index.html",
-                                        "sha256":  "9283CF67B9C74FDC5A912C90A2AC14C27AFCDD7CBB1AF87C63472ABA165C29DF",
-                                        "sizeBytes":  5622
+                                        "sha256":  "D07B161EBCEDC7606F1755E848F280491574F7702D46631BA9A1BEF190AD663E",
+                                        "sizeBytes":  5515
                                     },
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/main.js",
-                                        "sha256":  "710A0E737B8791AC7760996882F0AD7E7D8ECD38CE611266FAAE24E83FC32EDE",
-                                        "sizeBytes":  18388
+                                        "sha256":  "73B074D60231AF351F4ACCF0B4EF7F08B486CD667874922C2BE08BAA8FDF0812",
+                                        "sizeBytes":  19036
                                     },
                                     {
                                         "path":  "packs.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/packs.js",
-                                        "sha256":  "328CD2089D743091AAC1261EE9C64EA45CA88D3126238EE8831B01FAEA6EBD4A",
-                                        "sizeBytes":  55984
+                                        "sha256":  "1BFC11E004C1720F9C1E005186787CD84EBFAF488A15623F8CD824D44BCC0F37",
+                                        "sizeBytes":  55842
                                     },
                                     {
                                         "path":  "rules.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/rules.js",
-                                        "sha256":  "5D7F335FCA95DF1C08D4021065925D404CC59E5F0DA15C58D363390EC295E040",
-                                        "sizeBytes":  22973
+                                        "sha256":  "33E35B04A5C03FCF2AFF9CEAFD63AD074A9AFDC5EC849CDB982C294BD4A3BFA7",
+                                        "sizeBytes":  22646
                                     },
                                     {
                                         "path":  "sound.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/sound.js",
-                                        "sha256":  "090939E67140B8BF2AFCD05F3627BCAE7B179E0A52C16EE706511EFF652D5E81",
-                                        "sizeBytes":  1783
+                                        "sha256":  "89224CA4D5DC4F0C64A96FD82013A5A5E64BF583AF05558DA2A568CD260F1A32",
+                                        "sizeBytes":  2753
                                     },
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/style.css",
-                                        "sha256":  "E19CCAFA346161D88337C6EA0658D8AB13426BDE728C1355965F53C7DD22F3BE",
-                                        "sizeBytes":  8050
+                                        "sha256":  "DC61F43E1DE66FF0299B19ACE0729628751205EAAFD8267C6481485EAD8B8900",
+                                        "sizeBytes":  14686
                                     }
                                 ]
                   },
@@ -311,7 +311,7 @@
                                                "校园、家庭、天气、饮食、自然科普与礼貌表达等实用生活情景英语选词闯关"
                                            ],
                       "accentValue":  -8635667,
-                      "packVersion":  3,
+                      "packVersion":  4,
                       "questionCount":  1637,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "词",
@@ -326,44 +326,44 @@
                                     {
                                         "path":  "ga-kernel.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/ga-kernel.js",
-                                        "sha256":  "5B46AE13B9F3CD990D05BF98BD75EB8DE70297C827D13DB7D1100A0BBF9F47E0",
-                                        "sizeBytes":  15198
+                                        "sha256":  "21D9698F2EC36CF22CB66BBD271059781DBF01FB3917FD4058FB92879CE5574B",
+                                        "sizeBytes":  14869
                                     },
                                     {
                                         "path":  "index.html",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/index.html",
-                                        "sha256":  "C98ED72285B03A1547B2CBF626FE11A3CFBFA7670E29B7D319EC7EAD69D63F29",
-                                        "sizeBytes":  6985
+                                        "sha256":  "73EA333EBD2410B0818D5BDE81BCDF771D3EA966614A8B21BC51FA009FBB87C4",
+                                        "sizeBytes":  6863
                                     },
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/main.js",
-                                        "sha256":  "5DB3DCB8D0CAC476B8B983FD67BE566F46A24A192524702D8ED4179F22590F44",
-                                        "sizeBytes":  16059
+                                        "sha256":  "7C4A14B8B8EC79E85A66FE5DD5EB8A08788A1EC317824B8EA1B7C1DF2DF5DB45",
+                                        "sizeBytes":  16851
                                     },
                                     {
                                         "path":  "packs.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/packs.js",
-                                        "sha256":  "B7052D07BC454BFC4E2DC7BB7EBF176818AA476A89165A4B6FB0CED7E5C7461B",
-                                        "sizeBytes":  82900
+                                        "sha256":  "C007CD5BD4D70A006F1BEE5EC6ECF1CF8CAA05E3DE8489AADC10675DD901CF21",
+                                        "sizeBytes":  82816
                                     },
                                     {
                                         "path":  "rules.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/rules.js",
-                                        "sha256":  "3F443817D501A2AC52F251CEE621AC92D14B0EC22373E5BD1DA4EE4AFE14BCA9",
-                                        "sizeBytes":  15732
+                                        "sha256":  "FD63ABBD3EB3DED4E5DF0D669B8B6868C8C243196F512E56C0799294AF051170",
+                                        "sizeBytes":  15356
                                     },
                                     {
                                         "path":  "sound.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/sound.js",
-                                        "sha256":  "2031AC7A377E859E15E7C92BEC8E72CA2143CA45D13B3DBCF334D3D8F5C530F0",
-                                        "sizeBytes":  1670
+                                        "sha256":  "6811E086459DD3C481508AD35ECA188D1E657650B258FBBCE2AC2E2EEA8C9BA2",
+                                        "sizeBytes":  2640
                                     },
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/style.css",
-                                        "sha256":  "19117CBD2980DD839A14B7D2531FBEBF1B3FE14392D90D89E3CF30F09E7F9D1A",
-                                        "sizeBytes":  7544
+                                        "sha256":  "71AF1941F9E95A1557AF65C9D9A025FDB2AA2B301BE898A06CFCB898EF565698",
+                                        "sizeBytes":  14180
                                     }
                                 ]
                   },
@@ -384,7 +384,7 @@
                                                "3–9年级：内设 3–4 年级巧算、5–6 年级小数分数方程、7–9 年级初中勾股函数分档"
                                            ],
                       "accentValue":  -15763858,
-                      "packVersion":  3,
+                      "packVersion":  4,
                       "questionCount":  142,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "题",
@@ -399,44 +399,44 @@
                                     {
                                         "path":  "ga-kernel.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/ga-kernel.js",
-                                        "sha256":  "5B46AE13B9F3CD990D05BF98BD75EB8DE70297C827D13DB7D1100A0BBF9F47E0",
-                                        "sizeBytes":  15198
+                                        "sha256":  "21D9698F2EC36CF22CB66BBD271059781DBF01FB3917FD4058FB92879CE5574B",
+                                        "sizeBytes":  14869
                                     },
                                     {
                                         "path":  "index.html",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/index.html",
-                                        "sha256":  "12F16A1CB071703B6710BAD2D58D8AA9427526F3E0FDFF81898CD31F246C2637",
-                                        "sizeBytes":  6618
+                                        "sha256":  "03A22B20BD2C251CF34EC311EFE6DDFF8214B24C4E2DDB8E83CC734831F70585",
+                                        "sizeBytes":  6500
                                     },
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/main.js",
-                                        "sha256":  "88BB413FB277F3F495C28A0F000E11314B3DC7E2686A48D5F5E2D56C9055BE0C",
-                                        "sizeBytes":  18904
+                                        "sha256":  "7EDDF3D3BFB4B01467D637DC6209AEF75579D5E8FB40D57491793350939172CA",
+                                        "sizeBytes":  20411
                                     },
                                     {
                                         "path":  "packs.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/packs.js",
-                                        "sha256":  "0754E6B8EE1ACAE889C5A6A569DE38C3B0474F7DFC5CAC6F19E18115E36DB26C",
-                                        "sizeBytes":  26985
+                                        "sha256":  "FD4797A82E79AAF8A0AA2A5FCBD8E708C71C75C5F1DC0564F4327C7BB73D57FE",
+                                        "sizeBytes":  26822
                                     },
                                     {
                                         "path":  "rules.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/rules.js",
-                                        "sha256":  "81429CA50DA0EC223D0123D2FA4FFC453C54216D46CDB9AB9B1DEE0B0ED03C7D",
-                                        "sizeBytes":  12377
+                                        "sha256":  "E40EA432323C1E51439907DA2A54687294AA542AC46EB052BD7E7308BC09A697",
+                                        "sizeBytes":  12098
                                     },
                                     {
                                         "path":  "sound.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/sound.js",
-                                        "sha256":  "FF7CD481217F59A375BCEF64350CE2760AA2164A8BD8CBE3E8E84BA1AEFD57F6",
-                                        "sizeBytes":  2101
+                                        "sha256":  "6F165D85D2E4046CBA50CFFE1DEC358ECCD0ED153CA89067E0CDDF3AF9302B11",
+                                        "sizeBytes":  3071
                                     },
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/style.css",
-                                        "sha256":  "DB38AA41E501B0BAC6A7B7968F9760C84609D87B5CA4C14793C694A4BE86336C",
-                                        "sizeBytes":  6564
+                                        "sha256":  "53784314CF67F9A541E0D23239F5F6F9058E713B40AFC55E81B9887BE23F076D",
+                                        "sizeBytes":  13200
                                     }
                                 ]
                   },
@@ -457,7 +457,7 @@
                                                "品读诗仙李白、诗圣杜甫等名家朝代归属、四季节令与古诗背后的历史文化典故"
                                            ],
                       "accentValue":  -4319139,
-                      "packVersion":  3,
+                      "packVersion":  4,
                       "questionCount":  115,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "首",
@@ -472,44 +472,44 @@
                                     {
                                         "path":  "ga-kernel.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/ga-kernel.js",
-                                        "sha256":  "5B46AE13B9F3CD990D05BF98BD75EB8DE70297C827D13DB7D1100A0BBF9F47E0",
-                                        "sizeBytes":  15198
+                                        "sha256":  "21D9698F2EC36CF22CB66BBD271059781DBF01FB3917FD4058FB92879CE5574B",
+                                        "sizeBytes":  14869
                                     },
                                     {
                                         "path":  "index.html",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/index.html",
-                                        "sha256":  "94DBFA6E8E4B7AC451F444758F9D484816057A5CC22693F66C1AA909923AAA03",
-                                        "sizeBytes":  6757
+                                        "sha256":  "7DA8BD4D35AEF5DF505EBE789CEA5CED708873DEEB056A6B567B3D6CDD631D6C",
+                                        "sizeBytes":  6637
                                     },
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/main.js",
-                                        "sha256":  "9A5CE2A2C9531D72E23C7A59C381A6B68EF074667B5B16C117BAC542F12FA068",
-                                        "sizeBytes":  14691
+                                        "sha256":  "B9E0D36A3FFAD521D066F7947DB8529C07AA95A8B6D8F5E2905897CD31A7B0B8",
+                                        "sizeBytes":  15455
                                     },
                                     {
                                         "path":  "packs.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/packs.js",
-                                        "sha256":  "E60CE2CECE4CDB5B5A430DF3B36C6DD54D2F76DC25A64CCB947667A1BB74EA27",
-                                        "sizeBytes":  29449
+                                        "sha256":  "AF5886C968709002B57CD7978CCB72335C1EBE086D9CEB61AB4FB818E5B81F51",
+                                        "sizeBytes":  29275
                                     },
                                     {
                                         "path":  "rules.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/rules.js",
-                                        "sha256":  "B10125EFB8358633E3930A74099D7567232505CE8F6E486E81A9AD1562E0CE5A",
-                                        "sizeBytes":  13229
+                                        "sha256":  "E03ABE92B6F0E81513502E9EFA325B83A275F5DEF559F22E9501F2D42565F017",
+                                        "sizeBytes":  12909
                                     },
                                     {
                                         "path":  "sound.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/sound.js",
-                                        "sha256":  "689A16F71CF06717407B33C7BC7BA418BB36B046D9DA0B984369C5F96251F19A",
-                                        "sizeBytes":  1493
+                                        "sha256":  "546D7B0B76E5E6889E977178EE3010238C6873A494B975F0E13640B4C4E10FA4",
+                                        "sizeBytes":  2463
                                     },
                                     {
                                         "path":  "style.css",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/style.css",
-                                        "sha256":  "53926DFBE6B9F3C876752DE76DEFE1D991B8C70D665EF9E6BDCCB5023B6DE0A1",
-                                        "sizeBytes":  6893
+                                        "sha256":  "AF03E843525E18417F50202ED26086F2B558982046101F0D312C306AF66010C4",
+                                        "sizeBytes":  13529
                                     }
                                 ]
                   }

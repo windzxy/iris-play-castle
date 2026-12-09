@@ -4,6 +4,8 @@
   window.__GA__ = kernel.api;
 
   const params = new URLSearchParams(window.location.search);
+  if (params.get('embedded') === '1') document.documentElement.dataset.embedded = '1';
+  if (params.get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
   let lang = params.get('lang') === 'en' ? 'en' : 'zh-CN';
   let uiState = 'ready';
   let selectedStartTier = Math.max(1, Math.min(3, Number(params.get('tier') || 1)));
@@ -137,6 +139,17 @@
     }
   }
 
+  function speakCurrentHanzi() {
+    if (window.HanziSound.muted) return;
+    const S = kernel.S;
+    const q = S.question;
+    if (!q) return;
+    const txt = S.tier === 3
+      ? `${q.before || ''}，空位，${q.after || ''}`
+      : `${q.clueZh || ''}`;
+    if (txt) window.IrisSpeak?.(txt, 'zh-CN', 0.86);
+  }
+
   function renderClueCard() {
     const S = kernel.S;
     const q = S.question;
@@ -151,7 +164,7 @@
             <small>${T(`拼音提示：${q.pinyin}（给「${q.base}」配对正确偏旁）`, `Pinyin: ${q.pinyin} (pair with base "${q.base}")`)}</small>
           </div>
         </div>
-        <span class="seal-pill">${T(`第 ${S.completed + 1} 印`, `Seal ${S.completed + 1}`)}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读线索">🔊 读一读</button>
       `;
     } else if (S.tier === 2) {
       box.innerHTML = `
@@ -162,7 +175,7 @@
             <small>${T(`${q.familyZh} · 读音 ${q.pinyin}`, `${q.familyEn} · ${q.pinyin}`)}</small>
           </div>
         </div>
-        <span class="seal-pill">${T(`声旁「${q.stem}」`, `Stem ${q.stem}`)}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读线索">🔊 读一读</button>
       `;
     } else {
       box.innerHTML = `
@@ -173,9 +186,10 @@
             <small>${T('注意形旁含义与词语搭配', q.enSentence)}</small>
           </div>
         </div>
-        <span class="seal-pill">${T(q.badgeZh, q.badgeEn)}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读句子">🔊 读一读</button>
       `;
     }
+    $('btnSpeakQ')?.addEventListener('click', () => speakCurrentHanzi());
   }
 
   function renderWorkbench() {

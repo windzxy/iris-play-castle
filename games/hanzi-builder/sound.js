@@ -48,3 +48,32 @@
     },
   };
 })();
+
+// Native Android TTS + Web Speech fallback for spoken pronunciation
+window.IrisSpeak = (text, locale = 'zh-CN', rate = 0.88) => {
+  const clean = String(text || '').trim();
+  if (!clean) return;
+  try {
+    if (window.IrisGameBridge && typeof window.IrisGameBridge.speak === 'function') {
+      window.IrisGameBridge.speak(clean, locale, rate);
+      return;
+    }
+    if (typeof window !== 'undefined' && window.speechSynthesis) {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(clean);
+      u.lang = locale;
+      u.rate = rate;
+      window.speechSynthesis.speak(u);
+    }
+  } catch (_) {}
+};
+window.IrisStopSpeak = () => {
+  try {
+    if (window.IrisGameBridge && typeof window.IrisGameBridge.stopSpeak === 'function') {
+      window.IrisGameBridge.stopSpeak();
+    }
+    if (typeof window !== 'undefined' && window.speechSynthesis) {
+      window.speechSynthesis.cancel();
+    }
+  } catch (_) {}
+};

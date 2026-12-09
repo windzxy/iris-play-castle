@@ -4,6 +4,8 @@
   window.__GA__ = kernel.api;
 
   const params = new URLSearchParams(window.location.search);
+  if (params.get('embedded') === '1') document.documentElement.dataset.embedded = '1';
+  if (params.get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
   let lang = params.get('lang') === 'en' ? 'en' : 'zh-CN';
   let uiState = 'ready';
   let selectedStartTier = Math.max(1, Math.min(3, Number(params.get('tier') || 1)));
@@ -114,6 +116,19 @@
     }
   }
 
+  function speakCurrentPhonics() {
+    if (window.PhonicsSound.muted) return;
+    const S = kernel.S;
+    const q = S.question;
+    if (!q) return;
+    const txt = S.tier === 1
+      ? q.word
+      : S.tier === 2
+        ? (q.options?.[q.answerIdx] || q.en || '')
+        : (q.promptEn || q.options?.[q.answerIdx] || '');
+    if (txt) window.IrisSpeak?.(txt, 'en-US', 0.85);
+  }
+
   function renderCard() {
     const S = kernel.S;
     const q = S.question;
@@ -128,7 +143,7 @@
             <small>${T(q.isLetterMode ? `按自然拼读顺序点出 ${q.chunks.length} 个字母` : `按音节拆解顺序拼出 ${q.chunks.length} 块词根音节`, `Build ${q.chunks.length} chunks in order`)}</small>
           </div>
         </div>
-        <span class="pill-tag">${q.topic || 'Phonics'}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读英文">🔊 听发音</button>
       `;
     } else if (S.tier === 2) {
       box.innerHTML = `
@@ -139,7 +154,7 @@
             <small>${T(`词族 / 组合灯塔：${q.family}`, `Phonics family: ${q.family}`)}</small>
           </div>
         </div>
-        <span class="pill-tag">${q.family}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读英文">🔊 ${q.family}</button>
       `;
     } else {
       box.innerHTML = `
@@ -150,9 +165,10 @@
             <small>${T('选出最贴合生活情景的英文词汇', 'Pick the best vocabulary word')}</small>
           </div>
         </div>
-        <span class="pill-tag">${T(q.themeZh, q.themeEn)}</span>
+        <button type="button" class="speak-btn" id="btnSpeakQ" title="朗读英文">🔊 朗读</button>
       `;
     }
+    $('btnSpeakQ')?.addEventListener('click', () => speakCurrentPhonics());
   }
 
   function renderWorkbench() {

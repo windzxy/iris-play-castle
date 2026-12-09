@@ -5,6 +5,8 @@
 
   const CAT = window.GEO_CATALOG;
   const params = new URLSearchParams(window.location.search);
+  if (params.get('embedded') === '1') document.documentElement.dataset.embedded = '1';
+  if (params.get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
   let lang = params.get('lang') === 'en' ? 'en' : 'zh-CN';
   let uiState = 'ready';
   let selectedStartTier = Math.max(1, Math.min(3, Number(params.get('tier') || 1)));
@@ -101,11 +103,14 @@
     renderModals();
   }
 
+  let hostMutedBeforePause = false;
   window.IrisHostPause = () => {
+    hostMutedBeforePause = window.GeoSound.muted;
     window.GeoSound.setMuted(true);
-    setPaused(true);
+    if (uiState === 'playing') setPaused(true);
   };
   window.IrisHostResume = () => {
+    window.GeoSound.setMuted(hostMutedBeforePause);
     renderAll();
   };
 
@@ -511,9 +516,10 @@
     const cx = ((ev.clientX - rect.left) / rect.width) * canvas.width;
     const cy = ((ev.clientY - rect.top) / rect.height) * canvas.height;
     const S = kernel.S;
+    const hitRadius = Math.max(36, 28 * (canvas.width / Math.max(1, rect.width)));
     if (S.tier === 1) {
       let best = null;
-      let bestD = 36;
+      let bestD = hitRadius;
       CAT.CITIES.forEach((c) => {
         const pt = mapToPx(c.mx, c.my);
         const d = Math.hypot(pt.x - cx, pt.y - cy);
@@ -523,7 +529,7 @@
     } else if (S.tier === 3) {
       const cur = CAT.cityById(S.caravan.cityId);
       let best = null;
-      let bestD = 36;
+      let bestD = hitRadius;
       cur.neighbors.forEach((nid) => {
         const c = CAT.cityById(nid);
         const pt = mapToPx(c.mx, c.my);

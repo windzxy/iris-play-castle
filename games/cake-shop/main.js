@@ -5,6 +5,8 @@
 
   const CAT = window.CAKE_CATALOG;
   const params = new URLSearchParams(window.location.search);
+  if (params.get('embedded') === '1') document.documentElement.dataset.embedded = '1';
+  if (params.get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
   let lang = params.get('lang') === 'en' ? 'en' : 'zh-CN';
   let uiState = 'ready'; // 'ready' | 'playing' | 'paused' | 'ended'
   let selectedStartTier = Math.max(1, Math.min(3, Number(params.get('tier') || 1)));
@@ -111,11 +113,14 @@
   }
 
   // Expose host pause/resume for Android ScreenTimeGuard
+  let hostMutedBeforePause = false;
   window.IrisHostPause = () => {
+    hostMutedBeforePause = window.CakeSound.muted;
     window.CakeSound.setMuted(true);
-    setPaused(true);
+    if (uiState === 'playing') setPaused(true);
   };
   window.IrisHostResume = () => {
+    window.CakeSound.setMuted(hostMutedBeforePause);
     renderAll();
   };
 

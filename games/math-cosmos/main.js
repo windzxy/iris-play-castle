@@ -4,6 +4,8 @@
   window.__GA__ = kernel.api;
 
   const params = new URLSearchParams(window.location.search);
+  if (params.get('embedded') === '1') document.documentElement.dataset.embedded = '1';
+  if (params.get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
   let lang = params.get('lang') === 'en' ? 'en' : 'zh-CN';
   let uiState = 'ready';
   let selectedStartTier = Math.max(1, Math.min(3, Number(params.get('tier') || 1)));
@@ -354,12 +356,34 @@
     requestAnimationFrame(drawFrame);
   }
 
+  function syncMathReadyCards() {
+    const lv3Card = document.querySelector('#readyTierCards .tier-card[data-pick-tier="3"]');
+    if (!lv3Card) return;
+    const badge = lv3Card.querySelector('.tier-badge');
+    const title = lv3Card.querySelector('strong');
+    const desc = lv3Card.querySelector('small');
+    if (selectedGrade === 4) {
+      if (badge) badge.textContent = '⭐⭐⭐ 7–9年级初中 · 18 题';
+      if (title) title.textContent = '初中代数、方程与勾股函数挑战';
+      if (desc) desc.textContent = '涵盖有理数、一元一次方程、勾股定理、平方根与一次函数综合推理';
+    } else if (selectedGrade === 3) {
+      if (badge) badge.textContent = '⭐⭐⭐ 5–6年级高阶 · 20 题';
+      if (title) title.textContent = '小数分数、百分数与简易方程';
+      if (desc) desc.textContent = '覆盖小数乘除、分数通分、圆周长面积、百分数与简易方程求解';
+    } else {
+      if (badge) badge.textContent = '⭐⭐⭐ Lv.3 精进 · 32 题';
+      if (title) title.textContent = '太空补给巧算与两步应用题';
+      if (desc) desc.textContent = '凑整巧算、平均分除法、几何周长、时间推算与倍数推理综合大挑战';
+    }
+  }
+
   document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((btn) => {
     btn.addEventListener('click', () => {
       selectedGrade = Number(btn.dataset.pickGrade);
       selectedStartTier = selectedGrade === 1 ? 1 : selectedGrade === 2 ? 2 : 3;
       document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((b) => b.classList.toggle('active', b === btn));
       document.querySelectorAll('#readyTierCards .tier-card').forEach((c) => c.classList.toggle('active', Number(c.dataset.pickTier) === selectedStartTier));
+      syncMathReadyCards();
       window.CosmosSound.pop();
     });
   });
@@ -369,6 +393,7 @@
       selectedGrade = selectedStartTier === 1 ? 1 : 2;
       document.querySelectorAll('#readyTierCards .tier-card').forEach((c) => c.classList.toggle('active', c === card));
       document.querySelectorAll('#readyGradeBar [data-pick-grade]').forEach((b) => b.classList.toggle('active', Number(b.dataset.pickGrade) === selectedGrade));
+      syncMathReadyCards();
       window.CosmosSound.pop();
     });
   });
