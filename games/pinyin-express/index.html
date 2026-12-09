@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN" data-pack="textured-wash" data-ga-flow="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>拼音魔法列车 · Pinyin Magic Express</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" data-ga-world data-ga-art-stage>
+    <header class="topbar" data-ga-hud="critical">
+      <div class="brand">
+        <span class="brand-icon">🚂</span>
+        <div>
+          <h1 id="gameTitle" data-ga-copy="title">拼音魔法列车</h1>
+          <div id="tierPills" class="tier-pills" role="tablist" aria-label="年级与难度选择">
+            <button type="button" class="tier-pill" data-tier="1">一年级上·声韵</button>
+            <button type="button" class="tier-pill" data-tier="2">一年级下·四声</button>
+            <button type="button" class="tier-pill" data-tier="3">二年级·易混辨音</button>
+          </div>
+        </div>
+      </div>
+      <div class="hud-stats">
+        <span class="stat-chip" id="statStations">🚉 0/5</span>
+        <span class="stat-chip" id="statScore">⭐ 0</span>
+        <span class="stat-chip" id="statEnergy">💨 100</span>
+        <span class="stat-chip combo-chip" id="statCombo" hidden>🔥 ×0</span>
+      </div>
+      <div class="hud-actions" data-ga-hud>
+        <button type="button" class="icon-btn" id="btnLang" data-ga-locale-switch title="中/EN">中/EN</button>
+        <button type="button" class="icon-btn" id="btnSound" title="音效">🔊</button>
+        <button type="button" class="icon-btn" id="btnPause" data-ga-ui="pause" title="暂停">⏸</button>
+      </div>
+    </header>
+
+    <main class="play-grid">
+      <section class="stage-pane">
+        <div class="station-banner" id="stationCard"></div>
+        <div class="canvas-wrap">
+          <canvas id="railCanvas" width="560" height="320"></canvas>
+        </div>
+        <div class="feedback-bar" id="feedbackBar" data-ga-feedback aria-live="polite"></div>
+      </section>
+
+      <section class="bench-pane" id="workbench"></section>
+    </main>
+
+    <section id="readyModal" class="modal-backdrop" data-ga-run-ready role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <img src="bg.webp" alt="拼音魔法列车水彩风景封面" style="width:100%;height:124px;object-fit:cover;border-radius:16px;margin-bottom:10px;border:1.5px solid var(--border)">
+        <h2 id="readyTitle" data-ga-copy="title">拼音魔法列车</h2>
+        <p id="readyGoal" class="modal-sub" data-ga-goal>开动水彩蒸汽小火车，边闯关边掌握声母韵母拼读、四声调旋律与平翘舌前后鼻音！</p>
+        <div class="tier-select-grid" id="readyTierCards">
+          <button type="button" class="tier-card active" data-pick-tier="1">
+            <span class="tier-badge lv1">⭐ 一年级上 · 40 题</span>
+            <strong>声母韵母拼读出发</strong>
+            <small>看图认字挂接「声母车头 + 韵母车厢」，鸣笛开往终点站</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="2">
+            <span class="tier-badge lv2">⭐⭐ 一年级下 · 36 题</span>
+            <strong>四声调过山车轨道</strong>
+            <small>试听一声平、二声扬、三声拐弯、四声降，为汉字铺上正确声调轨</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="3">
+            <span class="tier-badge lv3">⭐⭐⭐ 二年级 · 40 题</span>
+            <strong>易混辨音与整体认读扳道岔</strong>
+            <small>精准分辨平翘舌、鼻边音、前后鼻音与整体认读音节直通专轨</small>
+          </button>
+        </div>
+        <button type="button" class="primary-btn" id="btnStart" data-primary data-ga-ui="start">鸣笛发车</button>
+      </div>
+    </section>
+
+    <section id="pauseModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero">⏸️</div>
+        <h2 id="pauseTitle">列车靠站休息</h2>
+        <p id="pauseDesc" class="modal-sub">魔法列车已安全拉起手刹，随时回来继续拼读之旅！</p>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnResume" data-ga-ui="resume">继续旅程</button>
+          <button type="button" class="secondary-btn" id="btnResetPause" data-ga-ui="reset">重新发车</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="endModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero" id="endStars">⭐⭐⭐</div>
+        <h2 id="endTitle">拼音列车顺利到站！</h2>
+        <p id="endCause" class="modal-sub" data-ga-cause></p>
+        <div id="endTally" class="end-tally"></div>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnNextTier" hidden>挑战下一难度</button>
+          <button type="button" class="secondary-btn" id="btnRestart" data-primary data-ga-ui="restart">再开一趟</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="ga-kernel.js"></script>
+  <script src="packs.js"></script>
+  <script src="rules.js"></script>
+  <script src="sound.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

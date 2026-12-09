@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN" data-pack="textured-wash" data-ga-flow="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>英语自然拼读探险岛 · Phonics Adventure Island</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" data-ga-world data-ga-art-stage>
+    <header class="topbar" data-ga-hud="critical">
+      <div class="brand">
+        <span class="brand-icon">🔤</span>
+        <div>
+          <h1 id="gameTitle" data-ga-copy="title">英语自然拼读探险岛</h1>
+          <div id="tierPills" class="tier-pills" role="tablist" aria-label="难度与年级选择">
+            <button type="button" class="tier-pill" data-tier="1">Lv.1 音节拼词</button>
+            <button type="button" class="tier-pill" data-tier="2">Lv.2 音形辨词</button>
+            <button type="button" class="tier-pill" data-tier="3">Lv.3 情景释义</button>
+            <select id="gradeSelect" class="tier-pill" aria-label="年级词库" style="font-weight:900;background:#fff;">
+              <option value="1">1–2年级 (229词)</option>
+              <option value="2">3–4年级 (271词)</option>
+              <option value="3">5–6年级 (261词)</option>
+              <option value="4">7年级初一 (247词)</option>
+              <option value="5">8年级初二 (278词)</option>
+              <option value="6">9年级中考 (351词)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="hud-stats">
+        <span class="stat-chip" id="statDone">🏝️ 0/6</span>
+        <span class="stat-chip" id="statScore">⭐ 0</span>
+        <span class="stat-chip" id="statSails">⛵ 100</span>
+        <span class="stat-chip combo-chip" id="statCombo" hidden>🔥 ×0</span>
+      </div>
+      <div class="hud-actions" data-ga-hud>
+        <button type="button" class="icon-btn" id="btnLang" data-ga-locale-switch title="中/EN">中/EN</button>
+        <button type="button" class="icon-btn" id="btnSound" title="音效">🔊</button>
+        <button type="button" class="icon-btn" id="btnPause" data-ga-ui="pause" title="暂停">⏸</button>
+      </div>
+    </header>
+
+    <main class="play-grid">
+      <section class="stage-pane">
+        <div class="banner-card" id="islandCard"></div>
+        <div class="canvas-wrap">
+          <canvas id="islandCanvas" width="560" height="310"></canvas>
+        </div>
+        <div class="feedback-bar" id="feedbackBar" data-ga-feedback aria-live="polite"></div>
+      </section>
+      <section class="bench-pane" id="workbench"></section>
+    </main>
+
+    <section id="readyModal" class="modal-backdrop" data-ga-run-ready role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <img src="bg.webp" alt="英语自然拼读探险岛水彩海面封面" style="width:100%;height:124px;object-fit:cover;border-radius:16px;margin-bottom:10px;border:1.5px solid var(--border)">
+        <h2 id="readyTitle" data-ga-copy="title">英语自然拼读探险岛</h2>
+        <p id="readyGoal" class="modal-sub" data-ga-goal>完整收录中小学 1–9 年级 1,637 个课标核心词汇！先选孩子所在年级精准控难，再选三大互动模式扬帆闯关！</p>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:12px" id="readyGradeBar">
+          <button type="button" class="tier-pill active" data-pick-grade="1">1–2年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="2">3–4年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="3">5–6年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="4">7年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="5">8年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="6">9年级中考</button>
+        </div>
+        <div class="tier-select-grid" id="readyTierCards">
+          <button type="button" class="tier-card active" data-pick-tier="1">
+            <span class="tier-badge">⭐ Lv.1 拼词 · 1–9 年级全词库智能拆分</span>
+            <strong>自然拼读字母 / 音节积木拼词</strong>
+            <small>低年级按字母逐音拼读，高年级智能拆分为 3–4 音节词根块，轻松攻克长难词</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="2">
+            <span class="tier-badge">⭐⭐ Lv.2 辨词 · 押韵词族与全年级速配</span>
+            <strong>词族押韵与看义选词帆船</strong>
+            <small>低段融合 Phonics 押韵词族与字母组合，中高段专项强化同年级精确选词</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="3">
+            <span class="tier-badge">⭐⭐⭐ Lv.3 语境 · 情景对话与主题释义</span>
+            <strong>生活情景与全学段主题寻宝</strong>
+            <small>覆盖校园、自然、科技、历史、环保等主题，边航海边吃透 1,637 个课标词</small>
+          </button>
+        </div>
+        <button type="button" class="primary-btn" id="btnStart" data-primary data-ga-ui="start">扬帆起航</button>
+      </div>
+    </section>
+
+    <section id="pauseModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero">⏸️</div>
+        <h2>小帆船抛锚休息</h2>
+        <p class="modal-sub">随时回来继续你的英语拼读探险之旅！</p>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnResume" data-ga-ui="resume">继续航行</button>
+          <button type="button" class="secondary-btn" id="btnResetPause" data-ga-ui="reset">重新出发</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="endModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero" id="endStars">⭐⭐⭐</div>
+        <h2 id="endTitle">拼读海岛满载而归！</h2>
+        <p id="endCause" class="modal-sub" data-ga-cause></p>
+        <div id="endTally" class="end-tally"></div>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnNextTier" hidden>挑战下一难度</button>
+          <button type="button" class="secondary-btn" id="btnRestart" data-primary data-ga-ui="restart">再航一程</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="ga-kernel.js"></script>
+  <script src="packs.js"></script>
+  <script src="rules.js"></script>
+  <script src="sound.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

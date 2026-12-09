@@ -1,0 +1,517 @@
+{
+    "catalogVersion":  3,
+    "updatedAt":  "2026-12-09",
+    "games":  [
+                  {
+                      "id":  "cake-shop",
+                      "title":  "甜甜魔法蛋糕屋",
+                      "emoji":  "🧁",
+                      "hallKey":  "logic",
+                      "subtitle":  "水彩甜品工坊 · 1–2年级轻松点单 / 3–4年级 16 主题多层 / 5–6年级 18 套分数配比",
+                      "tierLabels":  [
+                                         "Lv.1 轻松点单",
+                                         "Lv.2 多层工坊",
+                                         "Lv.3 配比大师"
+                                     ],
+                      "tierDescriptions":  [
+                                               "1–2年级：看图选蛋糕胚、抹奶油、放水果，多食材组合限时连击出餐冲星",
+                                               "3–4年级：16 大节日与童话主题心愿拼搭 2–3 层蛋糕，色彩和谐度与配饰实时打分",
+                                               "5–6年级：18 套小学核心分数配料配方、金黄烤箱火候把控与收银找零心算"
+                                           ],
+                      "accentValue":  -1609903,
+                      "packVersion":  3,
+                      "questionCount":  46,
+                      "gradeRange":  "1–6年级",
+                      "countUnit":  "题",
+                      "releaseNote":  "全新水彩烘焙台插画 + 1–6年级三阶分级 + 16 主题与 18 套分数配方",
+                      "files":  [
+                                    {
+                                        "path":  "bg.webp",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/bg.webp",
+                                        "sha256":  "174A5111F051341A7791E6107A9BB8BEEAC2B9B80E3179306AD5052D46F96329",
+                                        "sizeBytes":  54020
+                                    },
+                                    {
+                                        "path":  "ga-kernel.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/ga-kernel.js",
+                                        "sha256":  "21D9698F2EC36CF22CB66BBD271059781DBF01FB3917FD4058FB92879CE5574B",
+                                        "sizeBytes":  14869
+                                    },
+                                    {
+                                        "path":  "index.html",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/index.html",
+                                        "sha256":  "943B59A17AE6AE3DA6222A8A865BA6AAAB8919248BF34BB744EDDC48C12F1B69",
+                                        "sizeBytes":  5838
+                                    },
+                                    {
+                                        "path":  "main.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/main.js",
+                                        "sha256":  "B26A248704E8594B27AC8EE6EA99F9B7793CEE24077986F39CBA646304B11FCE",
+                                        "sizeBytes":  28280
+                                    },
+                                    {
+                                        "path":  "packs.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/packs.js",
+                                        "sha256":  "E16E35DCCA4C41B80190BE56D5BFFB5B2FA45E25054F4FE75CB169A1BD132F4D",
+                                        "sizeBytes":  9648
+                                    },
+                                    {
+                                        "path":  "rules.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/rules.js",
+                                        "sha256":  "5F6D59FD851F2267342DA4DB69C71AA2D128D71C6563C938FAE2AC27BB1C0DD3",
+                                        "sizeBytes":  27375
+                                    },
+                                    {
+                                        "path":  "sound.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/sound.js",
+                                        "sha256":  "A9BF7D25F9921DD368CB9D89CA3165A2C68DC61783D762AFA609FA4822194B8A",
+                                        "sizeBytes":  1681
+                                    },
+                                    {
+                                        "path":  "style.css",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/cake-shop/style.css",
+                                        "sha256":  "C806685B768E146AFEAC8120EB7DD42A72A902E23D8199DC7491F64777E4A361",
+                                        "sizeBytes":  9822
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "geo-culture",
+                      "title":  "神州人文大冒险",
+                      "emoji":  "🧭",
+                      "hallKey":  "geography",
+                      "subtitle":  "真实中国地形图 · 1–3年级 18 项非遗 / 4–6年级 10 大水土规划 / 7–9年级丝路商队",
+                      "tierLabels":  [
+                                         "Lv.1 非遗侦探",
+                                         "Lv.2 古城规划",
+                                         "Lv.3 丝路商队"
+                                     ],
+                      "tierDescriptions":  [
+                                               "1–3年级：阅读气候与风物线索，在真实开源中国地形图上寻根 18 项国家级非遗",
+                                               "4–6年级：顺应江南水乡、青藏雪域、西北绿洲等 10 大气候因地制宜建城兴水利",
+                                               "7–9年级：带丝路商队穿行长安、敦煌、成都、杭州，规划戈壁水资源与区域贸易"
+                                           ],
+                      "accentValue":  -13800881,
+                      "packVersion":  3,
+                      "questionCount":  38,
+                      "gradeRange":  "1–9年级",
+                      "countUnit":  "题",
+                      "releaseNote":  "升级为真实开源中国地形与 34 省界地图 + 精确坐标标定 + 1–9年级分级",
+                      "files":  [
+                                    {
+                                        "path":  "china_map_real.webp",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/china_map_real.webp",
+                                        "sha256":  "68C04F6CC6389416B3206241EB21F761F91D091DDBD78DBEC62D4AE28930078B",
+                                        "sizeBytes":  164238
+                                    },
+                                    {
+                                        "path":  "ga-kernel.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/ga-kernel.js",
+                                        "sha256":  "21D9698F2EC36CF22CB66BBD271059781DBF01FB3917FD4058FB92879CE5574B",
+                                        "sizeBytes":  14869
+                                    },
+                                    {
+                                        "path":  "index.html",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/index.html",
+                                        "sha256":  "81E0A5CC6C3F0F2EF02F8AFF0458DF25237E1CA75583050B43FA6BC175836212",
+                                        "sizeBytes":  5587
+                                    },
+                                    {
+                                        "path":  "main.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/main.js",
+                                        "sha256":  "0538DB3CDCFC9986DF43DCA844CC101D925E005136BFD9DBD943632916172508",
+                                        "sizeBytes":  24092
+                                    },
+                                    {
+                                        "path":  "packs.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/packs.js",
+                                        "sha256":  "98A873115C0DB2066E5D04E636A388061FE0E78851D3D63C0062E6A33127824F",
+                                        "sizeBytes":  12927
+                                    },
+                                    {
+                                        "path":  "rules.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/rules.js",
+                                        "sha256":  "2C8F775595B563FF54D91960AEE9D3C4EFE1ECF97C30070FB11A08FC4A7AA25D",
+                                        "sizeBytes":  29165
+                                    },
+                                    {
+                                        "path":  "sound.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/sound.js",
+                                        "sha256":  "36A93EDE4E8E6DD9DD8A74FEF4A7C2BC4543EA7DCAB4BB537FAE05A2EA723138",
+                                        "sizeBytes":  1668
+                                    },
+                                    {
+                                        "path":  "style.css",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/geo-culture/style.css",
+                                        "sha256":  "6CC37771EBE77116F145C0D25700716A561931606F58105B25C1439AC0425853",
+                                        "sizeBytes":  8933
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "pinyin-express",
+                      "title":  "拼音魔法列车",
+                      "emoji":  "🚂",
+                      "hallKey":  "language",
+                      "subtitle":  "水彩蒸汽铁路 · 一年级上 40 题声韵 / 一年级下 36 题四声 / 二年级 40 题易混辨音",
+                      "tierLabels":  [
+                                         "Lv.1 声韵拼读",
+                                         "Lv.2 四声过山车",
+                                         "Lv.3 辨音扳道岔"
+                                     ],
+                      "tierDescriptions":  [
+                                               "一年级上：40 题覆盖 23 声母与常用韵母，挂接声母车头与韵母车厢鸣笛闯关",
+                                               "一年级下：36 题九大家族四声对比，内置五度标调音高试听铺设过山车轨道",
+                                               "二年级：40 题专项攻克平翘舌、鼻边音、前后鼻音与 16 个整体认读音节扳道岔"
+                                           ],
+                      "accentValue":  -16612153,
+                      "packVersion":  3,
+                      "questionCount":  116,
+                      "gradeRange":  "1–2年级",
+                      "countUnit":  "题",
+                      "releaseNote":  "全新水彩田野铁路风景插画 + 一二年级分学期 116 题拼音大题库",
+                      "files":  [
+                                    {
+                                        "path":  "bg.webp",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/bg.webp",
+                                        "sha256":  "35CFFF610B94304C8473D419F41D4721593FBF2C9A07AE118132A65A505E9085",
+                                        "sizeBytes":  48468
+                                    },
+                                    {
+                                        "path":  "ga-kernel.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/ga-kernel.js",
+                                        "sha256":  "5B46AE13B9F3CD990D05BF98BD75EB8DE70297C827D13DB7D1100A0BBF9F47E0",
+                                        "sizeBytes":  15198
+                                    },
+                                    {
+                                        "path":  "index.html",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/index.html",
+                                        "sha256":  "8A5F67928A91E237FE806DE4B4182BDD0663A4A5057AC0F475F2B62FB7F71D8C",
+                                        "sizeBytes":  5624
+                                    },
+                                    {
+                                        "path":  "main.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/main.js",
+                                        "sha256":  "8C05737D1F1218B3044021B5200E913DC665BA866F83C0ED15443E42744DC671",
+                                        "sizeBytes":  23634
+                                    },
+                                    {
+                                        "path":  "packs.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/packs.js",
+                                        "sha256":  "A7C671627092D4576478FF04A66F6425C4A6518A526663C858943883BA8FB26D",
+                                        "sizeBytes":  29861
+                                    },
+                                    {
+                                        "path":  "rules.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/rules.js",
+                                        "sha256":  "AB747D1C30EE8D37FB3D37231CF9B250747D86AF7AE1E907B87451394A7E5CA0",
+                                        "sizeBytes":  19751
+                                    },
+                                    {
+                                        "path":  "sound.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/sound.js",
+                                        "sha256":  "DE5B1BD1414A3E8F3FDC6590714E090E691E3E9380ABE8C9D6E93939742A650D",
+                                        "sizeBytes":  3322
+                                    },
+                                    {
+                                        "path":  "style.css",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/style.css",
+                                        "sha256":  "140069FFE310F0E615D99DC88C38777D30B1255D8AFBE1FBDC449BC7A8CDDABF",
+                                        "sizeBytes":  8715
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "hanzi-builder",
+                      "title":  "汉字积木工坊",
+                      "emoji":  "🧱",
+                      "hallKey":  "language",
+                      "subtitle":  "宣纸活字书案 · 1–2年级 36 题偏旁 / 3–4年级 32 题形声家族 / 5–9年级 52 题成语辨字",
+                      "tierLabels":  [
+                                         "Lv.1 偏旁拼字",
+                                         "Lv.2 形声家族",
+                                         "Lv.3 活字辨析"
+                                     ],
+                      "tierDescriptions":  [
+                                               "1–2年级：36 题覆盖 20 大常用偏旁部首，读字源故事把木块拼进独体字盖朱红印章",
+                                               "3–4年级：32 题展开青/包/巴/马/羊/方/皮/交八大形声家族，悟透形旁表意声旁表音",
+                                               "5–9年级：52 题活字排字盘辨析高频易错同音形近字与中小学必考经典成语"
+                                           ],
+                      "accentValue":  -4645860,
+                      "packVersion":  3,
+                      "questionCount":  120,
+                      "gradeRange":  "1–9年级",
+                      "countUnit":  "题",
+                      "releaseNote":  "全新宣纸书案水彩插画 + 扩充至 120 题覆盖 1–9 年级偏旁、形声与中考成语",
+                      "files":  [
+                                    {
+                                        "path":  "bg.webp",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/bg.webp",
+                                        "sha256":  "B11E6A8F4DBA2CED58233586ABC5A15C0F78493B964ED8A5C3EF40011B72B524",
+                                        "sizeBytes":  36068
+                                    },
+                                    {
+                                        "path":  "ga-kernel.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/ga-kernel.js",
+                                        "sha256":  "5B46AE13B9F3CD990D05BF98BD75EB8DE70297C827D13DB7D1100A0BBF9F47E0",
+                                        "sizeBytes":  15198
+                                    },
+                                    {
+                                        "path":  "index.html",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/index.html",
+                                        "sha256":  "9283CF67B9C74FDC5A912C90A2AC14C27AFCDD7CBB1AF87C63472ABA165C29DF",
+                                        "sizeBytes":  5622
+                                    },
+                                    {
+                                        "path":  "main.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/main.js",
+                                        "sha256":  "710A0E737B8791AC7760996882F0AD7E7D8ECD38CE611266FAAE24E83FC32EDE",
+                                        "sizeBytes":  18388
+                                    },
+                                    {
+                                        "path":  "packs.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/packs.js",
+                                        "sha256":  "328CD2089D743091AAC1261EE9C64EA45CA88D3126238EE8831B01FAEA6EBD4A",
+                                        "sizeBytes":  55984
+                                    },
+                                    {
+                                        "path":  "rules.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/rules.js",
+                                        "sha256":  "5D7F335FCA95DF1C08D4021065925D404CC59E5F0DA15C58D363390EC295E040",
+                                        "sizeBytes":  22973
+                                    },
+                                    {
+                                        "path":  "sound.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/sound.js",
+                                        "sha256":  "090939E67140B8BF2AFCD05F3627BCAE7B179E0A52C16EE706511EFF652D5E81",
+                                        "sizeBytes":  1783
+                                    },
+                                    {
+                                        "path":  "style.css",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/hanzi-builder/style.css",
+                                        "sha256":  "E19CCAFA346161D88337C6EA0658D8AB13426BDE728C1355965F53C7DD22F3BE",
+                                        "sizeBytes":  8050
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "phonics-island",
+                      "title":  "英语自然拼读探险岛",
+                      "emoji":  "🔤",
+                      "hallKey":  "language",
+                      "subtitle":  "中小学全 1–9 年级 1,637 词库 · 按 6 档年级精准控难 / Phonics 词族 / 情景英语",
+                      "tierLabels":  [
+                                         "Lv.1 字母拼词",
+                                         "Lv.2 押韵帆船",
+                                         "Lv.3 情景寻宝"
+                                     ],
+                      "tierDescriptions":  [
+                                               "1–9年级分 6 档切换，覆盖义务教育全 1,637 核心词汇，短词字母拼读、长词音节切分",
+                                               "掌握 -at/-an/-og/-ake/-ee/-oo 及 sh/ch/th 等自然拼读核心规律与词族辨音",
+                                               "校园、家庭、天气、饮食、自然科普与礼貌表达等实用生活情景英语选词闯关"
+                                           ],
+                      "accentValue":  -8635667,
+                      "packVersion":  3,
+                      "questionCount":  1637,
+                      "gradeRange":  "1–9年级",
+                      "countUnit":  "词",
+                      "releaseNote":  "全新海岛水彩插画 + 完整收录中小学 1–9 年级 1,637 核心词汇并按 6 档年级控难",
+                      "files":  [
+                                    {
+                                        "path":  "bg.webp",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/bg.webp",
+                                        "sha256":  "5587C6FF7BE676D737FEB0EF9AF0DE98E4EB5BE0FA4317E1B08053484B536F46",
+                                        "sizeBytes":  33218
+                                    },
+                                    {
+                                        "path":  "ga-kernel.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/ga-kernel.js",
+                                        "sha256":  "5B46AE13B9F3CD990D05BF98BD75EB8DE70297C827D13DB7D1100A0BBF9F47E0",
+                                        "sizeBytes":  15198
+                                    },
+                                    {
+                                        "path":  "index.html",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/index.html",
+                                        "sha256":  "C98ED72285B03A1547B2CBF626FE11A3CFBFA7670E29B7D319EC7EAD69D63F29",
+                                        "sizeBytes":  6985
+                                    },
+                                    {
+                                        "path":  "main.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/main.js",
+                                        "sha256":  "5DB3DCB8D0CAC476B8B983FD67BE566F46A24A192524702D8ED4179F22590F44",
+                                        "sizeBytes":  16059
+                                    },
+                                    {
+                                        "path":  "packs.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/packs.js",
+                                        "sha256":  "B7052D07BC454BFC4E2DC7BB7EBF176818AA476A89165A4B6FB0CED7E5C7461B",
+                                        "sizeBytes":  82900
+                                    },
+                                    {
+                                        "path":  "rules.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/rules.js",
+                                        "sha256":  "3F443817D501A2AC52F251CEE621AC92D14B0EC22373E5BD1DA4EE4AFE14BCA9",
+                                        "sizeBytes":  15732
+                                    },
+                                    {
+                                        "path":  "sound.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/sound.js",
+                                        "sha256":  "2031AC7A377E859E15E7C92BEC8E72CA2143CA45D13B3DBCF334D3D8F5C530F0",
+                                        "sizeBytes":  1670
+                                    },
+                                    {
+                                        "path":  "style.css",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/style.css",
+                                        "sha256":  "19117CBD2980DD839A14B7D2531FBEBF1B3FE14392D90D89E3CF30F09E7F9D1A",
+                                        "sizeBytes":  7544
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "math-cosmos",
+                      "title":  "乘法与数感太空站",
+                      "emoji":  "🚀",
+                      "hallKey":  "logic",
+                      "subtitle":  "星际数学 1–9 年级全分段 · 凑十法 / 九九星球阵 / 小数分数方程 / 初中勾股代数",
+                      "tierLabels":  [
+                                         "Lv.1 凑十燃料",
+                                         "Lv.2 乘法星阵",
+                                         "Lv.3 太空巧算"
+                                     ],
+                      "tierDescriptions":  [
+                                               "1–2年级：36 题十格阵可视化凑十法与 20 以内加减，告别掰手指建构数感",
+                                               "2–3年级：36 题彩色星球面积矩阵直观呈现 2–9 九九乘法口诀与逆向乘数填空",
+                                               "3–9年级：内设 3–4 年级巧算、5–6 年级小数分数方程、7–9 年级初中勾股函数分档"
+                                           ],
+                      "accentValue":  -15763858,
+                      "packVersion":  3,
+                      "questionCount":  142,
+                      "gradeRange":  "1–9年级",
+                      "countUnit":  "题",
+                      "releaseNote":  "全新星空水彩插画 + 扩充至 142 题覆盖 1–9 年级（新增 5–6 年级方程与 7–9 年级初中题）",
+                      "files":  [
+                                    {
+                                        "path":  "bg.webp",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/bg.webp",
+                                        "sha256":  "BC25A5DE01D22EFCFFD3B4D763BE6179C9B778019018621C624D69B7B1E5A731",
+                                        "sizeBytes":  50862
+                                    },
+                                    {
+                                        "path":  "ga-kernel.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/ga-kernel.js",
+                                        "sha256":  "5B46AE13B9F3CD990D05BF98BD75EB8DE70297C827D13DB7D1100A0BBF9F47E0",
+                                        "sizeBytes":  15198
+                                    },
+                                    {
+                                        "path":  "index.html",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/index.html",
+                                        "sha256":  "12F16A1CB071703B6710BAD2D58D8AA9427526F3E0FDFF81898CD31F246C2637",
+                                        "sizeBytes":  6618
+                                    },
+                                    {
+                                        "path":  "main.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/main.js",
+                                        "sha256":  "88BB413FB277F3F495C28A0F000E11314B3DC7E2686A48D5F5E2D56C9055BE0C",
+                                        "sizeBytes":  18904
+                                    },
+                                    {
+                                        "path":  "packs.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/packs.js",
+                                        "sha256":  "0754E6B8EE1ACAE889C5A6A569DE38C3B0474F7DFC5CAC6F19E18115E36DB26C",
+                                        "sizeBytes":  26985
+                                    },
+                                    {
+                                        "path":  "rules.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/rules.js",
+                                        "sha256":  "81429CA50DA0EC223D0123D2FA4FFC453C54216D46CDB9AB9B1DEE0B0ED03C7D",
+                                        "sizeBytes":  12377
+                                    },
+                                    {
+                                        "path":  "sound.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/sound.js",
+                                        "sha256":  "FF7CD481217F59A375BCEF64350CE2760AA2164A8BD8CBE3E8E84BA1AEFD57F6",
+                                        "sizeBytes":  2101
+                                    },
+                                    {
+                                        "path":  "style.css",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/math-cosmos/style.css",
+                                        "sha256":  "DB38AA41E501B0BAC6A7B7968F9760C84609D87B5CA4C14793C694A4BE86336C",
+                                        "sizeBytes":  6564
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "poetry-scroll",
+                      "title":  "古诗飞花令画卷",
+                      "emoji":  "🌸",
+                      "hallKey":  "language",
+                      "subtitle":  "义务教育全 115 首必背古诗词（小学 75 + 初中 40）· 5 档年级切换 / 12 令牌飞花令",
+                      "tierLabels":  [
+                                         "Lv.1 意象对句",
+                                         "Lv.2 飞花令台",
+                                         "Lv.3 诗仙典故"
+                                     ],
+                      "tierDescriptions":  [
+                                               "完整收录义务教育 1–9 年级全部 115 首必背古诗词，按年级分档水墨绘卷补全名句",
+                                               "围绕「春花月风山水雪鸟云江秋夜」12 大飞花令牌，从 115 首诗库动态出题甄选",
+                                               "品读诗仙李白、诗圣杜甫等名家朝代归属、四季节令与古诗背后的历史文化典故"
+                                           ],
+                      "accentValue":  -4319139,
+                      "packVersion":  3,
+                      "questionCount":  115,
+                      "gradeRange":  "1–9年级",
+                      "countUnit":  "首",
+                      "releaseNote":  "全新宋风山水桃花插画 + 完整收录义务教育全部 115 首必背古诗词并支持 5 档年级筛选",
+                      "files":  [
+                                    {
+                                        "path":  "bg.webp",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/bg.webp",
+                                        "sha256":  "8E79750EE455C3FB61684985BF20217FF90351730CD875CE80A115F484B881EA",
+                                        "sizeBytes":  24218
+                                    },
+                                    {
+                                        "path":  "ga-kernel.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/ga-kernel.js",
+                                        "sha256":  "5B46AE13B9F3CD990D05BF98BD75EB8DE70297C827D13DB7D1100A0BBF9F47E0",
+                                        "sizeBytes":  15198
+                                    },
+                                    {
+                                        "path":  "index.html",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/index.html",
+                                        "sha256":  "94DBFA6E8E4B7AC451F444758F9D484816057A5CC22693F66C1AA909923AAA03",
+                                        "sizeBytes":  6757
+                                    },
+                                    {
+                                        "path":  "main.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/main.js",
+                                        "sha256":  "9A5CE2A2C9531D72E23C7A59C381A6B68EF074667B5B16C117BAC542F12FA068",
+                                        "sizeBytes":  14691
+                                    },
+                                    {
+                                        "path":  "packs.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/packs.js",
+                                        "sha256":  "E60CE2CECE4CDB5B5A430DF3B36C6DD54D2F76DC25A64CCB947667A1BB74EA27",
+                                        "sizeBytes":  29449
+                                    },
+                                    {
+                                        "path":  "rules.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/rules.js",
+                                        "sha256":  "B10125EFB8358633E3930A74099D7567232505CE8F6E486E81A9AD1562E0CE5A",
+                                        "sizeBytes":  13229
+                                    },
+                                    {
+                                        "path":  "sound.js",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/sound.js",
+                                        "sha256":  "689A16F71CF06717407B33C7BC7BA418BB36B046D9DA0B984369C5F96251F19A",
+                                        "sizeBytes":  1493
+                                    },
+                                    {
+                                        "path":  "style.css",
+                                        "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/poetry-scroll/style.css",
+                                        "sha256":  "53926DFBE6B9F3C876752DE76DEFE1D991B8C70D665EF9E6BDCCB5023B6DE0A1",
+                                        "sizeBytes":  6893
+                                    }
+                                ]
+                  }
+              ]
+}

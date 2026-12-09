@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN" data-pack="textured-wash" data-ga-flow="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>古诗飞花令画卷 · Poetry Flying-Flower Scroll</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" data-ga-world data-ga-art-stage>
+    <header class="topbar" data-ga-hud="critical">
+      <div class="brand">
+        <span class="brand-icon">🌸</span>
+        <div>
+          <h1 id="gameTitle" data-ga-copy="title">古诗飞花令画卷</h1>
+          <div id="tierPills" class="tier-pills" role="tablist" aria-label="难度与年级选择">
+            <button type="button" class="tier-pill" data-tier="1">Lv.1 意象对句</button>
+            <button type="button" class="tier-pill" data-tier="2">Lv.2 飞花令台</button>
+            <button type="button" class="tier-pill" data-tier="3">Lv.3 诗仙典故</button>
+            <select id="gradeSelect" class="tier-pill" aria-label="学段年级" style="font-weight:900;background:#fff;">
+              <option value="0">全学段 (115首)</option>
+              <option value="1">1–2年级 (25首)</option>
+              <option value="2">3–4年级 (25首)</option>
+              <option value="3">5–6年级 (25首)</option>
+              <option value="4">7–9年级初中 (40首)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="hud-stats">
+        <span class="stat-chip" id="statDone">📜 0/6</span>
+        <span class="stat-chip" id="statScore">⭐ 0</span>
+        <span class="stat-chip" id="statPetals">🌸 100</span>
+        <span class="stat-chip combo-chip" id="statCombo" hidden>🔥 ×0</span>
+      </div>
+      <div class="hud-actions" data-ga-hud>
+        <button type="button" class="icon-btn" id="btnLang" data-ga-locale-switch title="中/EN">中/EN</button>
+        <button type="button" class="icon-btn" id="btnSound" title="音效">🔊</button>
+        <button type="button" class="icon-btn" id="btnPause" data-ga-ui="pause" title="暂停">⏸</button>
+      </div>
+    </header>
+
+    <main class="play-grid">
+      <section class="stage-pane">
+        <div class="scroll-banner" id="scrollCard"></div>
+        <div class="canvas-wrap">
+          <canvas id="scrollCanvas" width="560" height="310"></canvas>
+        </div>
+        <div class="feedback-bar" id="feedbackBar" data-ga-feedback aria-live="polite"></div>
+      </section>
+      <section class="bench-pane" id="workbench"></section>
+    </main>
+
+    <section id="readyModal" class="modal-backdrop" data-ga-run-ready role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <img src="bg.webp" alt="古诗飞花令水墨山水画卷封面" style="width:100%;height:124px;object-fit:cover;border-radius:16px;margin-bottom:10px;border:1.5px solid var(--border)">
+        <h2 id="readyTitle" data-ga-copy="title">古诗飞花令画卷</h2>
+        <p id="readyGoal" class="modal-sub" data-ga-goal>完整收录义务教育语文课标 115 首必背古诗词（小学 75 首 + 初中 40 首），支持按 1–2 / 3–4 / 5–6 / 7–9 年级精准切换！</p>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:12px" id="readyGradeBar">
+          <button type="button" class="tier-pill active" data-pick-grade="0">全学段 115首</button>
+          <button type="button" class="tier-pill" data-pick-grade="1">1–2年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="2">3–4年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="3">5–6年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="4">7–9年级初中</button>
+        </div>
+        <div class="tier-select-grid" id="readyTierCards">
+          <button type="button" class="tier-card active" data-pick-tier="1">
+            <span class="tier-badge">⭐ Lv.1 对句 · 义务教育全 115 首</span>
+            <strong>水墨意象对名句</strong>
+            <small>按所选年级精准抽考课标必背唐诗宋词，看画卷上句接下句读懂意境</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="2">
+            <span class="tier-badge">⭐⭐ Lv.2 飞花令 · 12 大令牌动态检索</span>
+            <strong>飞花令关键字擂台</strong>
+            <small>自动从 115 首真实诗句检索「春花月风山水雪日江云夜鸟」动态出题</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="3">
+            <span class="tier-badge">⭐⭐⭐ Lv.3 赏析 · 朝代典故全覆盖</span>
+            <strong>诗人朝代、节令与典故</strong>
+            <small>融合先秦《诗经》至清代名家朝代归属、传统节令与千古典故哲理</small>
+          </button>
+        </div>
+        <button type="button" class="primary-btn" id="btnStart" data-primary data-ga-ui="start">展卷对诗</button>
+      </div>
+    </section>
+
+    <section id="pauseModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero">⏸️</div>
+        <h2>画卷暂收小憩</h2>
+        <p class="modal-sub">雅集茶香犹暖，随时回来继续飞花对诗！</p>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnResume" data-ga-ui="resume">继续展卷</button>
+          <button type="button" class="secondary-btn" id="btnResetPause" data-ga-ui="reset">重开雅集</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="endModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero" id="endStars">⭐⭐⭐</div>
+        <h2 id="endTitle">诗画长卷大功告成！</h2>
+        <p id="endCause" class="modal-sub" data-ga-cause></p>
+        <div id="endTally" class="end-tally"></div>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnNextTier" hidden>挑战下一难度</button>
+          <button type="button" class="secondary-btn" id="btnRestart" data-primary data-ga-ui="restart">再吟一卷</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="ga-kernel.js"></script>
+  <script src="packs.js"></script>
+  <script src="rules.js"></script>
+  <script src="sound.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

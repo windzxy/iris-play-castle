@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN" data-pack="textured-wash" data-ga-flow="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>神州人文大冒险 · China Geo-Culture Adventure</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" data-ga-world data-ga-art-stage>
+    <header class="topbar" data-ga-hud="critical">
+      <div class="brand">
+        <span class="brand-icon">🧭</span>
+        <div>
+          <h1 id="gameTitle" data-ga-copy="title">神州人文大冒险</h1>
+          <div class="tier-pills" role="tablist" aria-label="年级与难度选择">
+            <button type="button" class="tier-pill" data-tier="1">1–3年级·非遗</button>
+            <button type="button" class="tier-pill" data-tier="2">4–6年级·水土</button>
+            <button type="button" class="tier-pill" data-tier="3">7–9年级·丝路</button>
+          </div>
+        </div>
+      </div>
+      <div class="hud-stats" id="hudStats"></div>
+      <div class="hud-actions" data-ga-hud>
+        <button type="button" class="icon-btn" id="btnLang" data-ga-locale-switch title="中/EN">中/EN</button>
+        <button type="button" class="icon-btn" id="btnSound" title="音效">🔊</button>
+        <button type="button" class="icon-btn" id="btnPause" data-ga-ui="pause" title="暂停">⏸</button>
+      </div>
+    </header>
+
+    <main class="play-grid">
+      <section class="map-pane">
+        <div class="banner-card" id="missionBanner"></div>
+        <div class="canvas-wrap">
+          <canvas id="mapCanvas" width="560" height="360"></canvas>
+          <div class="map-hint" id="mapHint">👆 可直接点击地图上的城市标记</div>
+        </div>
+        <div class="feedback-bar" id="feedbackBar" data-ga-feedback aria-live="polite"></div>
+      </section>
+
+      <section class="panel-pane" id="actionPanel"></section>
+    </main>
+
+    <!-- 开始弹窗（含三阶难度直选） -->
+    <section id="readyModal" class="modal-backdrop" data-ga-run-ready role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <img src="china_map_real.webp" alt="真实开源中国地形与 34 省界地图" style="width:100%;height:128px;object-fit:cover;border-radius:16px;margin-bottom:10px;border:1.5px solid var(--border)">
+        <h2 id="readyTitle" data-ga-copy="title">神州人文大冒险</h2>
+        <p id="readyGoal" class="modal-sub" data-ga-goal>三种地理人文玩法逐级进阶：在真实中国地形图上探索 18 项中华非遗、10 大水土民居规划与丝路贸易！</p>
+        <div class="tier-select-grid" id="readyTierCards">
+          <button type="button" class="tier-card active" data-pick-tier="1">
+            <span class="tier-badge lv1">⭐ 1–3年级 · 18 项非遗</span>
+            <strong>中华非遗小侦探</strong>
+            <small>读气候与风物线索 · 在真实中国地图上寻根 18 项国家级非遗宝物</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="2">
+            <span class="tier-badge lv2">⭐⭐ 4–6年级 · 10 大水土</span>
+            <strong>一方水土古城规划师</strong>
+            <small>江南/绿洲/岭南/黄土等 10 处名城 · 因地制宜修民居与水利</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="3">
+            <span class="tier-badge lv3">⭐⭐⭐ 7–9年级 · 历史经贸</span>
+            <strong>神州丝路商队大冒险</strong>
+            <small>穿行长安敦煌江南 · 戈壁水资源规划与区域特产差价贸易</small>
+          </button>
+        </div>
+        <button type="button" class="primary-btn" id="btnStart" data-primary data-ga-ui="start">开启神州之旅</button>
+      </div>
+    </section>
+
+    <!-- 暂停弹窗 -->
+    <section id="pauseModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero">⛺</div>
+        <h2 id="pauseTitle">驿站小憩</h2>
+        <p id="pauseDesc" class="modal-sub">商队与罗盘已暂歇，休息好随时继续探险！</p>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnResume" data-ga-ui="resume">继续探险</button>
+          <button type="button" class="secondary-btn" id="btnResetPause" data-ga-ui="reset">重新出发</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 结算弹窗 -->
+    <section id="endModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero" id="endStars">⭐⭐⭐</div>
+        <h2 id="endTitle">神州探险圆满成功！</h2>
+        <p id="endCause" class="modal-sub" data-ga-cause></p>
+        <div id="endTally" class="end-tally"></div>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnNextTier" hidden>挑战下一难度</button>
+          <button type="button" class="secondary-btn" id="btnRestart" data-primary data-ga-ui="restart">再来一局</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="ga-kernel.js"></script>
+  <script src="packs.js"></script>
+  <script src="rules.js"></script>
+  <script src="sound.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

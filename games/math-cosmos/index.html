@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN" data-pack="textured-wash" data-ga-flow="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>乘法与数感太空站 · Math Cosmos Station</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" data-ga-world data-ga-art-stage>
+    <header class="topbar" data-ga-hud="critical">
+      <div class="brand">
+        <span class="brand-icon">🚀</span>
+        <div>
+          <h1 id="gameTitle" data-ga-copy="title">乘法与数感太空站</h1>
+          <div id="tierPills" class="tier-pills" role="tablist" aria-label="年级与难度选择">
+            <button type="button" class="tier-pill" data-tier="1">1–2年级·凑十</button>
+            <button type="button" class="tier-pill" data-tier="2">2–3年级·九九乘</button>
+            <button type="button" class="tier-pill" data-tier="3">3–4年级·巧算</button>
+            <select id="gradeSelect" class="tier-pill" aria-label="学段年级" style="font-weight:900;background:#fff;">
+              <option value="1">1–2年级（数感启蒙）</option>
+              <option value="2">3–4年级（乘除巧算）</option>
+              <option value="3">5–6年级（小数分数方程）</option>
+              <option value="4">7–9年级（勾股代数函数）</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="hud-stats">
+        <span class="stat-chip" id="statDone">🪐 0/6</span>
+        <span class="stat-chip" id="statScore">⭐ 0</span>
+        <span class="stat-chip" id="statFuel">⚡ 100</span>
+        <span class="stat-chip combo-chip" id="statCombo" hidden>🔥 ×0</span>
+      </div>
+      <div class="hud-actions" data-ga-hud>
+        <button type="button" class="icon-btn" id="btnLang" data-ga-locale-switch title="中/EN">中/EN</button>
+        <button type="button" class="icon-btn" id="btnSound" title="音效">🔊</button>
+        <button type="button" class="icon-btn" id="btnPause" data-ga-ui="pause" title="暂停">⏸</button>
+      </div>
+    </header>
+
+    <main class="play-grid">
+      <section class="stage-pane">
+        <div class="mission-banner" id="missionCard"></div>
+        <div class="canvas-wrap">
+          <canvas id="spaceCanvas" width="560" height="310"></canvas>
+        </div>
+        <div class="feedback-bar" id="feedbackBar" data-ga-feedback aria-live="polite"></div>
+      </section>
+      <section class="bench-pane" id="workbench"></section>
+    </main>
+
+    <section id="readyModal" class="modal-backdrop" data-ga-run-ready role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <img src="bg.webp" alt="乘法与数感太空站水彩星空封面" style="width:100%;height:124px;object-fit:cover;border-radius:16px;margin-bottom:10px;border:1.5px solid var(--border)">
+        <h2 id="readyTitle" data-ga-copy="title">乘法与数感太空站</h2>
+        <p id="readyGoal" class="modal-sub" data-ga-goal>142 道按中小学 1–9 年级分层的星际数学闯关！涵盖凑十法、九九星球阵、小数分数方程与初中勾股定理！</p>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:10px" id="readyGradeBar">
+          <button type="button" class="tier-pill active" data-pick-grade="1">1–2年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="2">3–4年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="3">5–6年级</button>
+          <button type="button" class="tier-pill" data-pick-grade="4">7–9年级初中</button>
+        </div>
+        <div class="tier-select-grid" id="readyTierCards">
+          <button type="button" class="tier-card active" data-pick-tier="1">
+            <span class="tier-badge">⭐ Lv.1 启蒙 · 36 题</span>
+            <strong>凑十法与 20 以内燃料舱</strong>
+            <small>十格阵实时呈现拆数凑十与破十法，建立真正数感告别掰手指</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="2">
+            <span class="tier-badge">⭐⭐ Lv.2 进阶 · 36 题</span>
+            <strong>九九乘法能量星球阵</strong>
+            <small>画布实时绘出 a 行 × b 列星球方阵，覆盖 2–9 全口诀与逆向乘数填空</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="3">
+            <span class="tier-badge">⭐⭐⭐ Lv.3 精进 · 32 题</span>
+            <strong>太空补给巧算与两步应用题</strong>
+            <small>凑整巧算、平均分除法、几何周长、时间推算与倍数推理综合大挑战</small>
+          </button>
+        </div>
+        <button type="button" class="primary-btn" id="btnStart" data-primary data-ga-ui="start">点火升空</button>
+      </div>
+    </section>
+
+    <section id="pauseModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero">⏸️</div>
+        <h2>飞船进入轨道巡航</h2>
+        <p class="modal-sub">燃料舱已自动锁定，随时回来继续星际闯关！</p>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnResume" data-ga-ui="resume">继续航行</button>
+          <button type="button" class="secondary-btn" id="btnResetPause" data-ga-ui="reset">重新发射</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="endModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero" id="endStars">⭐⭐⭐</div>
+        <h2 id="endTitle">星际数学任务圆满达成！</h2>
+        <p id="endCause" class="modal-sub" data-ga-cause></p>
+        <div id="endTally" class="end-tally"></div>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnNextTier" hidden>挑战下一难度</button>
+          <button type="button" class="secondary-btn" id="btnRestart" data-primary data-ga-ui="restart">再飞一趟</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="ga-kernel.js"></script>
+  <script src="packs.js"></script>
+  <script src="rules.js"></script>
+  <script src="sound.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

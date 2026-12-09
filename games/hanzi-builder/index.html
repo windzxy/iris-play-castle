@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN" data-pack="textured-wash" data-ga-flow="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>汉字积木工坊 · Hanzi Block Workshop</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" data-ga-world data-ga-art-stage>
+    <header class="topbar" data-ga-hud="critical">
+      <div class="brand">
+        <span class="brand-icon">🧱</span>
+        <div>
+          <h1 id="gameTitle" data-ga-copy="title">汉字积木工坊</h1>
+          <div id="tierPills" class="tier-pills" role="tablist" aria-label="年级与难度选择">
+            <button type="button" class="tier-pill" data-tier="1">1–2年级·偏旁</button>
+            <button type="button" class="tier-pill" data-tier="2">3–4年级·形声</button>
+            <button type="button" class="tier-pill" data-tier="3">5–9年级·成语</button>
+          </div>
+        </div>
+      </div>
+      <div class="hud-stats">
+        <span class="stat-chip" id="statDone">💮 0/5</span>
+        <span class="stat-chip" id="statScore">⭐ 0</span>
+        <span class="stat-chip" id="statInk">🖋️ 100</span>
+        <span class="stat-chip combo-chip" id="statCombo" hidden>🔥 ×0</span>
+      </div>
+      <div class="hud-actions" data-ga-hud>
+        <button type="button" class="icon-btn" id="btnLang" data-ga-locale-switch title="中/EN">中/EN</button>
+        <button type="button" class="icon-btn" id="btnSound" title="音效">🔊</button>
+        <button type="button" class="icon-btn" id="btnPause" data-ga-ui="pause" title="暂停">⏸</button>
+      </div>
+    </header>
+
+    <main class="play-grid">
+      <section class="stage-pane">
+        <div class="clue-banner" id="clueCard"></div>
+        <div class="canvas-wrap">
+          <canvas id="woodCanvas" width="560" height="320"></canvas>
+        </div>
+        <div class="feedback-bar" id="feedbackBar" data-ga-feedback aria-live="polite"></div>
+      </section>
+
+      <section class="bench-pane" id="workbench"></section>
+    </main>
+
+    <section id="readyModal" class="modal-backdrop" data-ga-run-ready role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <img src="bg.webp" alt="汉字积木工坊书案水彩封面" style="width:100%;height:124px;object-fit:cover;border-radius:16px;margin-bottom:10px;border:1.5px solid var(--border)">
+        <h2 id="readyTitle" data-ga-copy="title">汉字积木工坊</h2>
+        <p id="readyGoal" class="modal-sub" data-ga-goal>走进古风活字木块工坊，亲手拼出象形偏旁、破解形声字魔方家族、巧辨同音字与成语！</p>
+        <div class="tier-select-grid" id="readyTierCards">
+          <button type="button" class="tier-card active" data-pick-tier="1">
+            <span class="tier-badge lv1">⭐ 1–2年级 · 36 题</span>
+            <strong>象形偏旁拼字寻宝</strong>
+            <small>读生活趣味线索，把「氵/日/木/亻/讠」木块拼进独体字变身新汉字</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="2">
+            <span class="tier-badge lv2">⭐⭐ 3–4年级 · 32 题</span>
+            <strong>形声字魔方家族</strong>
+            <small>围绕「青/包/马/羊/方」声旁母块，悟透「形旁表意、声旁表音」</small>
+          </button>
+          <button type="button" class="tier-card" data-pick-tier="3">
+            <span class="tier-badge lv3">⭐⭐⭐ 5–9年级 · 52 题</span>
+            <strong>活字印刷辨字与中考成语</strong>
+            <small>化身活字排字师，分辨易错同音字、形近字与中小学必考经典成语</small>
+          </button>
+        </div>
+        <button type="button" class="primary-btn" id="btnStart" data-primary data-ga-ui="start">开雕拼字</button>
+      </div>
+    </section>
+
+    <section id="pauseModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero">⏸️</div>
+        <h2 id="pauseTitle">工坊小憩</h2>
+        <p id="pauseDesc" class="modal-sub">活字木盘与朱红印泥已妥善盖好，随时回来继续拼字！</p>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnResume" data-ga-ui="resume">继续工坊</button>
+          <button type="button" class="secondary-btn" id="btnResetPause" data-ga-ui="reset">重新开始</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="endModal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+      <div class="modal-card compact">
+        <div class="modal-hero" id="endStars">⭐⭐⭐</div>
+        <h2 id="endTitle">汉字木盘大功告成！</h2>
+        <p id="endCause" class="modal-sub" data-ga-cause></p>
+        <div id="endTally" class="end-tally"></div>
+        <div class="modal-btn-row">
+          <button type="button" class="primary-btn" id="btnNextTier" hidden>挑战下一难度</button>
+          <button type="button" class="secondary-btn" id="btnRestart" data-primary data-ga-ui="restart">再拼一盘</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="ga-kernel.js"></script>
+  <script src="packs.js"></script>
+  <script src="rules.js"></script>
+  <script src="sound.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
