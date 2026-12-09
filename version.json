@@ -1,29 +1,29 @@
 {
-  "version": "3.1.1",
-  "buildNumber": 24,
+  "version": "3.2.0",
+  "buildNumber": 25,
   "releasedAt": "2026-12-09",
-  "title": "小游戏手机竖屏全新清爽排版、真人语音朗读与更顺手的在线更新",
+  "title": "幼儿园到九年级精准分阶、全馆视觉统一与全新学习闭环",
   "notes": [
-    "全面重构全部 7 款「学中玩」小游戏的手机竖屏排版，去掉重复顶栏与画面遮挡，大屏小屏都清爽顺手。",
-    "英语自然拼读、拼音魔法列车、古诗画卷与汉字积木工坊全部接入真人语音朗读，点按小喇叭即可听标准发音。",
-    "全部小游戏新增护眼深色模式，晚上玩不再刺眼；取消应用更新与语音包的繁琐弹窗拦截，点击更新立刻响应。",
-    "修复家庭完整备份导出童声录音与逻辑小游戏通关计数，孩子的每份朗读作品与成长记录都稳妥留存。"
+    "新增幼儿园至九年级精准年级设置，打开小游戏和同步课堂会自动匹配孩子当前年级，顶栏一点即可快速切换大宝小宝。",
+    "全面统一七大主题馆与趣味小游戏绘本卡片，实时展示三阶通关星星；首页「今天」新增接着上次继续闯关，手机点馆直达更顺手。",
+    "探索页新增快速搜玩法与题库更新提醒，地理人文馆升级绘本大头图，作品集按最新创作排序并在空页提供一键开画引导。",
+    "家长成长报告新增本周薄弱点与待复习清单，一点直达闪卡巩固；护眼锁屏解锁提示更清晰，家庭备份恢复一键直达更省心。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "2E22919F5188ABCFC795B9958189A086CE8FA1CA17FF1D13471F8A0143513DCE",
-      "sizeBytes": 12503564
+      "sha256": "D99E975647F2CF3D975DD83436753F3353D6E93FCDF2C327A86C3ADC10BBBA05",
+      "sizeBytes": 12527840
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "F7D32210EB3CD9EB300C8DD281E42E70A3654B23EB1FAA21B230B21A504F78B7",
-      "sizeBytes": 12164146
+      "sha256": "DA22A2C60FEF7C9BDF5DB8E80E6C5C299E4792DA32B0A97019BFBE797D0EB578",
+      "sizeBytes": 12185402
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "503B1BDCAF4BEE1240CCF6DDE2879E6B20B6D5CB3F093EC96BFBA283E484F979",
-      "sizeBytes": 12661979
+      "sha256": "E14A04EB6B77B745428294333640644CC6943206D51EA129CD914DBE1E3CB8CF",
+      "sizeBytes": 12683831
     }
   }
 }
