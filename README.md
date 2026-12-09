@@ -12,14 +12,14 @@
   · <a href="#主题馆">浏览主题馆</a>
 </p>
 
-<p align="center">v3.1.0 · 完全离线 · 无广告 · 无内购</p>
+<p align="center">v3.1.1 · 完全离线 · 无广告 · 无内购</p>
 
 ## 本次更新
 
-- 新增「拼音魔法列车」「汉字积木工坊」「英语自然拼读探险岛」「乘法与数感太空站」「古诗飞花令画卷」5 款趣味闯关游戏，全部支持离线畅玩。
-- 古诗收录义务教育全部 115 首必背诗词，英语收录中小学 1–9 年级 1,637 核心词汇，全部 7 款游戏均按年级精准控难，从一年级玩到初中。
-- 「神州人文大冒险」换上真实中国地形与 34 省界地图，全部小游戏配齐精美手绘水彩背景，并支持在探索页一键在线更新题库，不用重装就能常玩常新。
-- 探索页新增学科分类筛选，语言、逻辑、地理三大主题馆清晰分区，不再重名堆叠，找玩法更快更顺手。
+- 全面重构全部 7 款「学中玩」小游戏的手机竖屏排版，去掉重复顶栏与画面遮挡，大屏小屏都清爽顺手。
+- 英语自然拼读、拼音魔法列车、古诗画卷与汉字积木工坊全部接入真人语音朗读，点按小喇叭即可听标准发音。
+- 全部小游戏新增护眼深色模式，晚上玩不再刺眼；取消应用更新与语音包的繁琐弹窗拦截，点击更新立刻响应。
+- 修复家庭完整备份导出童声录音与逻辑小游戏通关计数，孩子的每份朗读作品与成长记录都稳妥留存。
 
 > **已安装旧版？** 打开 App 后，按新版提醒一键更新。更新完成会自动重启，并保留画作、录音、自创关卡和成长足迹。
 
@@ -49,20 +49,20 @@
 
 支持 Android 手机、平板双栏与折叠屏。大多数现代手机或平板可直接选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v3.1.0 |
+| 版本 | 适用设备 | 大小 | 下载 v3.1.1 |
 | --- | --- | ---: | --- |
 | **通用标准版（推荐）** | 64 位 Android 手机、平板 | 11.92 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
-| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 11.59 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
-| 电脑模拟器版 | x86_64 模拟器、平板 | 12.07 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
+| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 11.60 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
+| 电脑模拟器版 | x86_64 模拟器、平板 | 12.08 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
 
 <details>
 <summary>查看安装包 SHA-256 校验值</summary>
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `IrisPlayCastle-arm64-v8a-release.apk` | `4666898D8682ADA218335FEBCCDF0DD9EA8CF0F5E00BB56F95A32F494703CDDB` |
-| `IrisPlayCastle-armeabi-v7a-release.apk` | `E96822A90DF9EA7CF00F0A7400F209D7B8886795097C31BA9D4EDADA7651A43E` |
-| `IrisPlayCastle-x86_64-release.apk` | `587B72F5A1F5CAAD7A969B233B73008C6A38439961B3BD749B6D60FA5697B2C4` |
+| `IrisPlayCastle-arm64-v8a-release.apk` | `2E22919F5188ABCFC795B9958189A086CE8FA1CA17FF1D13471F8A0143513DCE` |
+| `IrisPlayCastle-armeabi-v7a-release.apk` | `F7D32210EB3CD9EB300C8DD281E42E70A3654B23EB1FAA21B230B21A504F78B7` |
+| `IrisPlayCastle-x86_64-release.apk` | `503B1BDCAF4BEE1240CCF6DDE2879E6B20B6D5CB3F093EC96BFBA283E484F979` |
 
 </details>
 
