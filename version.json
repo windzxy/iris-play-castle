@@ -1,29 +1,29 @@
 {
-  "version": "3.0.0",
-  "buildNumber": 22,
+  "version": "3.1.0",
+  "buildNumber": 23,
   "releasedAt": "2026-12-09",
-  "title": "新增甜甜魔法蛋糕屋、神州人文大冒险与更快的在线更新",
+  "title": "新增 5 款中小学分年级趣味游戏、真实中国地形图与水彩绘本画风",
   "notes": [
-    "新增两款纯离线「玩中学」互动小游戏：「甜甜魔法蛋糕屋」练算术与颜色搭配，「神州人文大冒险」玩遍中国各地名胜、诗词与风物，均提供三档难度随年龄切换。",
-    "全面打磨常识短片、棋类对弈、识字练笔与绘画工坊体验：短片支持点按章节切换与重看，围棋和象棋规则更严谨，深色模式与小屏操作更清晰顺手。",
-    "升级国内网络环境下的版本检测与下载线路，多通道自动加速，断网也会温和提示，家长检查更新更快更稳。",
-    "同步补齐 1,781 条离线童声朗读语音包，离线状态也能流畅听故事、练拼音与识汉字。"
+    "新增「拼音魔法列车」「汉字积木工坊」「英语自然拼读探险岛」「乘法与数感太空站」「古诗飞花令画卷」5 款趣味闯关游戏，全部支持离线畅玩。",
+    "古诗收录义务教育全部 115 首必背诗词，英语收录中小学 1–9 年级 1,637 核心词汇，全部 7 款游戏均按年级精准控难，从一年级玩到初中。",
+    "「神州人文大冒险」换上真实中国地形与 34 省界地图，全部小游戏配齐精美手绘水彩背景，并支持在探索页一键在线更新题库，不用重装就能常玩常新。",
+    "探索页新增学科分类筛选，语言、逻辑、地理三大主题馆清晰分区，不再重名堆叠，找玩法更快更顺手。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "40FC089D0B7197CF665A0F07654FD6BD4F34B8E5BE248C75A944C273ABD1EB1F",
-      "sizeBytes": 11868621
+      "sha256": "4666898D8682ADA218335FEBCCDF0DD9EA8CF0F5E00BB56F95A32F494703CDDB",
+      "sizeBytes": 12496168
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "9E989B0D519A9AD021D79E6122E1AC10DAA697E8A067139701132C303A16E9FC",
-      "sizeBytes": 11525927
+      "sha256": "E96822A90DF9EA7CF00F0A7400F209D7B8886795097C31BA9D4EDADA7651A43E",
+      "sizeBytes": 12155202
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "A6F8649C83EE23E37C4189CFD931FCAF942396AC2EAD0917735518AA7A63CB64",
-      "sizeBytes": 12027360
+      "sha256": "587B72F5A1F5CAAD7A969B233B73008C6A38439961B3BD749B6D60FA5697B2C4",
+      "sizeBytes": 12653543
     }
   }
 }
