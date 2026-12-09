@@ -1,28 +1,29 @@
 {
-  "version": "2.9.1",
-  "buildNumber": 21,
-  "releasedAt": "2026-12-07",
-  "title": "地理馆趣味地图大升级：神州专列、冷热雷达与环球小机长",
+  "version": "3.0.0",
+  "buildNumber": 22,
+  "releasedAt": "2026-12-09",
+  "title": "新增甜甜魔法蛋糕屋、神州人文大冒险与更快的在线更新",
   "notes": [
-    "中国 34 省市地图新增 5 条神州主题专列、神秘盲盒飞一飞、邻居跳一跳与冷热指南针雷达寻宝，边玩边记版图与方位。",
-    "中华 16 大山河人文新增实景奇观分布地图，轻点地标徽章乘热气球听故事、答对赢金色奖杯。",
-    "世界七大洲四大洋新增动画小飞机与小机长环球寻宝航线，大厅同步升级探险家护照与 4 阶成长头衔。"
+    "新增两款纯离线「玩中学」互动小游戏：「甜甜魔法蛋糕屋」练算术与颜色搭配，「神州人文大冒险」玩遍中国各地名胜、诗词与风物，均提供三档难度随年龄切换。",
+    "全面打磨常识短片、棋类对弈、识字练笔与绘画工坊体验：短片支持点按章节切换与重看，围棋和象棋规则更严谨，深色模式与小屏操作更清晰顺手。",
+    "升级国内网络环境下的版本检测与下载线路，多通道自动加速，断网也会温和提示，家长检查更新更快更稳。",
+    "同步补齐 1,781 条离线童声朗读语音包，离线状态也能流畅听故事、练拼音与识汉字。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "A87755587C894091C1CE7A25C94A253C834551277C73E92953696FC518A42C86",
-      "sizeBytes": 11761117
+      "sha256": "40FC089D0B7197CF665A0F07654FD6BD4F34B8E5BE248C75A944C273ABD1EB1F",
+      "sizeBytes": 11868621
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "09841FEF650FF78BD06B38F5B757C4EBCFC5C2D26B04EC530FC7DFF4F9EDDD67",
-      "sizeBytes": 11414303
+      "sha256": "9E989B0D519A9AD021D79E6122E1AC10DAA697E8A067139701132C303A16E9FC",
+      "sizeBytes": 11525927
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "F11A8E087F58EA24575B6B62763A8CC30DFA380586066A6C94379B734B18C055",
-      "sizeBytes": 11917460
+      "sha256": "A6F8649C83EE23E37C4189CFD931FCAF942396AC2EAD0917735518AA7A63CB64",
+      "sizeBytes": 12027360
     }
   }
 }
