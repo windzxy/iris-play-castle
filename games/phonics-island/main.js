@@ -121,6 +121,9 @@
     }
   }
 
+  let lastAutoSpokenKey = '';
+  let autoSpeakTimer = null;
+
   function speakCurrentPhonics() {
     if (window.PhonicsSound.muted) return;
     const S = kernel.S;
@@ -134,11 +137,25 @@
     if (txt) window.IrisSpeak?.(txt, 'en-US', 0.85);
   }
 
+  function scheduleAutoSpeakPhonics(S, q) {
+    const key = `${S.tier}|${S.completed}|${q.word || q.en || q.promptEn || ''}`;
+    if (key === lastAutoSpokenKey) return;
+    lastAutoSpokenKey = key;
+    if (autoSpeakTimer) clearTimeout(autoSpeakTimer);
+    if (uiState !== 'playing' || window.PhonicsSound.muted) return;
+    autoSpeakTimer = setTimeout(() => {
+      if (uiState === 'playing' && !window.PhonicsSound.muted) {
+        speakCurrentPhonics();
+      }
+    }, 280);
+  }
+
   function renderCard() {
     const S = kernel.S;
     const q = S.question;
     const box = $('islandCard');
     if (!q) return;
+    scheduleAutoSpeakPhonics(S, q);
     if (S.tier === 1) {
       box.innerHTML = `
         <div class="banner-left">

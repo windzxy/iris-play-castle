@@ -149,6 +149,9 @@
     }
   }
 
+  let lastAutoSpokenKey = '';
+  let autoSpeakTimer = null;
+
   function speakCurrentPinyin() {
     if (window.PinyinSound.muted) return;
     const q = kernel.S.question;
@@ -157,11 +160,25 @@
     if (spoken) window.IrisSpeak?.(`${q.hanzi}，${spoken}`, 'zh-CN', 0.85);
   }
 
+  function scheduleAutoSpeakPinyin(S, q) {
+    const key = `${S.tier}|${S.completed}|${q.hanzi || ''}|${q.wordZh || ''}`;
+    if (key === lastAutoSpokenKey) return;
+    lastAutoSpokenKey = key;
+    if (autoSpeakTimer) clearTimeout(autoSpeakTimer);
+    if (uiState !== 'playing' || window.PinyinSound.muted) return;
+    autoSpeakTimer = setTimeout(() => {
+      if (uiState === 'playing' && !window.PinyinSound.muted) {
+        speakCurrentPinyin();
+      }
+    }, 280);
+  }
+
   function renderStationCard() {
     const S = kernel.S;
     const q = S.question;
     const box = $('stationCard');
     if (!q) return;
+    scheduleAutoSpeakPinyin(S, q);
     if (S.tier === 1) {
       box.innerHTML = `
         <div class="station-char">

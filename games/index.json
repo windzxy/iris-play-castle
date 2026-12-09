@@ -1,5 +1,5 @@
 {
-    "catalogVersion":  5,
+    "catalogVersion":  6,
     "updatedAt":  "2026-12-09",
     "games":  [
                   {
@@ -19,7 +19,7 @@
                                                "5–6年级：18 套小学核心分数配料配方、金黄烤箱火候把控与收银找零心算"
                                            ],
                       "accentValue":  -1609903,
-                      "packVersion":  5,
+                      "packVersion":  6,
                       "questionCount":  46,
                       "gradeRange":  "1–6年级",
                       "countUnit":  "题",
@@ -92,7 +92,7 @@
                                                "7–9年级：带丝路商队穿行长安、敦煌、成都、杭州，规划戈壁水资源与区域贸易"
                                            ],
                       "accentValue":  -13800881,
-                      "packVersion":  5,
+                      "packVersion":  6,
                       "questionCount":  38,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "题",
@@ -165,7 +165,7 @@
                                                "二年级：40 题专项攻克平翘舌、鼻边音、前后鼻音与 16 个整体认读音节扳道岔"
                                            ],
                       "accentValue":  -16612153,
-                      "packVersion":  5,
+                      "packVersion":  6,
                       "questionCount":  116,
                       "gradeRange":  "1–2年级",
                       "countUnit":  "题",
@@ -192,8 +192,8 @@
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/pinyin-express/main.js",
-                                        "sha256":  "5D93B72AAC603F167CAC307A677453AFD30C6AEA00097635208656B9ED8D4205",
-                                        "sizeBytes":  24929
+                                        "sha256":  "56129424B5F90EC2739A63F96FD02B4F53F033F241885D8A25A2A6B3768044F0",
+                                        "sizeBytes":  25516
                                     },
                                     {
                                         "path":  "packs.js",
@@ -238,7 +238,7 @@
                                                "5–9年级：52 题活字排字盘辨析高频易错同音形近字与中小学必考经典成语"
                                            ],
                       "accentValue":  -4645860,
-                      "packVersion":  5,
+                      "packVersion":  6,
                       "questionCount":  120,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "题",
@@ -311,7 +311,7 @@
                                                "校园、家庭、天气、饮食、自然科普与礼貌表达等实用生活情景英语选词闯关"
                                            ],
                       "accentValue":  -8635667,
-                      "packVersion":  5,
+                      "packVersion":  6,
                       "questionCount":  1637,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "词",
@@ -338,8 +338,8 @@
                                     {
                                         "path":  "main.js",
                                         "url":  "https://github.com/windzxy/iris-play-castle/raw/main/games/phonics-island/main.js",
-                                        "sha256":  "D588C8481E5D8574FDEB2C82A081B7DC09409F3DCE816E55300F35458866C09F",
-                                        "sizeBytes":  17826
+                                        "sha256":  "E499E3EDB29FAC9B2C375D4D2782BF39316BCDB9369A8F3A00ED71127E5733E6",
+                                        "sizeBytes":  18421
                                     },
                                     {
                                         "path":  "packs.js",
@@ -384,7 +384,7 @@
                                                "3–9年级：内设 3–4 年级巧算、5–6 年级小数分数方程、7–9 年级初中勾股函数分档"
                                            ],
                       "accentValue":  -15763858,
-                      "packVersion":  5,
+                      "packVersion":  6,
                       "questionCount":  142,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "题",
@@ -457,7 +457,7 @@
                                                "品读诗仙李白、诗圣杜甫等名家朝代归属、四季节令与古诗背后的历史文化典故"
                                            ],
                       "accentValue":  -4319139,
-                      "packVersion":  5,
+                      "packVersion":  6,
                       "questionCount":  115,
                       "gradeRange":  "1–9年级",
                       "countUnit":  "首",
