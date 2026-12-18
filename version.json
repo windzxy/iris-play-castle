@@ -1,29 +1,29 @@
 {
-  "version": "3.6.0",
-  "buildNumber": 29,
+  "version": "3.7.0",
+  "buildNumber": 30,
   "releasedAt": "2026-12-18",
-  "title": "144 题全 6 学段跨学科百科、繁简两岸词汇桥与英语词根进阶工坊",
+  "title": "18 处世界文明与世界遗产真实地图探秘、粤港澳台与茶马古道专列",
   "notes": [
-    "百科十万个为什么升级至 144 题，舞台顶部新增幼儿园到成人六学段一键切换，涵盖现代物理、人工智能、经济与生活法律、医学睡眠及港澳台工程人文。",
-    "看图识汉字新增 40 字繁简演变字源故事，以及两岸三地词汇文化桥弹窗，收录 24 组中国大陆、港澳与台湾日常词汇对比与趣味猜词小测。",
-    "英语听音拼词本新增词根进阶工坊，面向初中、高中、大学与成人提供 36 个高频词根词缀拆解、慢速与标准发音、双语例句及词根快测。",
-    "同步配合全龄 30 部通识剧场与伴学专注时钟，从幼童启蒙到成人自我提升都能一站畅享。"
+    "地理与人文馆全新上线世界文明与联合国世界遗产探秘，在真实世界地形图上点亮 18 处跨五大洲与港澳台的文明地标，配语音导览与趣味问答印章。",
+    "收录北京中轴线与故宫、敦煌莫高窟、澳门历史城区、香港世界地质公园、台湾阿里山与太鲁阁、吴哥窟、雅典卫城、吉萨金字塔、马丘比丘与南极科考区等 18 处奇观。",
+    "中国 34 省市互动地图神州专列扩充至 7 条，新增粤港澳大湾区与海峡连心线以及诗画江南与茶马古道线，带全家漫游祖国山河与港澳台风物。",
+    "个人与家长探索足迹墙同步新增世界遗产打卡进度，完整珍藏每一次环球探索收获。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "04F25CACECBD2EDA16382751BE3C46430818F982441BD81151038C452F717327",
-      "sizeBytes": 12656540
+      "sha256": "95019EF30D4FEDF9643306CC3E2FFFC4EC74913CA290B13B99E2EF0F228A3DD5",
+      "sizeBytes": 12670784
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "F6146E17C9945A92F89489DB8B4D826D8AD682CABB611AFC13427292FAF3D47B",
-      "sizeBytes": 12336242
+      "sha256": "2D9EE2E699F22FC89A31CF1C898A227FFAE224205EB1331867203B29EED609D7",
+      "sizeBytes": 12357854
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "18D0079F736BCA039C73291DCF9B200A54E39D67FB685D84CDB11F5627155B0B",
-      "sizeBytes": 12813755
+      "sha256": "2129CFFA24896EA4CBC503B2E17FC4BD55454CAE9B2151DA1C432D7E8D02653F",
+      "sizeBytes": 12831699
     }
   }
 }
