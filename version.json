@@ -1,29 +1,29 @@
 {
-  "version": "8.4.0",
-  "buildNumber": 77,
+  "version": "8.5.0",
+  "buildNumber": 78,
   "releasedAt": "2026-12-22",
-  "title": "纸影奇书达 184 册、工坊达 256 座！新增《孟子》居里传记、版画年画与独立出行指南",
+  "title": "纸影奇书达 188 册、工坊达 262 座！新增《楚辞》《安妮》《蜡烛》与全家反诈护盾课",
   "notes": [
-    "纸影奇书馆扩充至 184 册！全新上线《孟子》正气长卷、玛丽·居里科学传记、《柳林风声》河岸生态绘本与塞万提斯《堂吉诃德》。",
-    "绘画与音乐双馆上新：用凸凹平漏四大版画台解锁中华木版年画与安全吹塑版画，用万能四和弦畅玩吉他与尤克里里弹唱。",
-    "语言与逻辑新增全龄好课：用汉堡包段落与地道升级器写好英语高分短文，在电磁波谱全景台一键看懂无线信号、红外线与彩虹奥秘。",
-    "地理与常识跨越 256 座工坊：漫游黄果树、壶口、十分瀑布与贝加尔湖名瀑大湖，掌握乘飞机、坐高铁与安检红绿灯的独立出行本领。"
+    "纸影奇书馆扩充至 188 册！全新上线屈原《楚辞·天问与离骚》、温暖名著《绿山墙的安妮》、法拉第《蜡烛的化学史》与《富兰克林自传》。",
+    "棋类与绘画双馆上新：用中华牌艺、拉密与多米诺感受纯益智组合数学，亲手用一张纸折出 8 页小绘本与弹跳立体书机关。",
+    "语言与逻辑新增全龄好课：用中英文标点诊所告别写作丢分坑，在零基础人工智能实验室看懂机器学习原理与全家防伪口令。",
+    "地理与常识跨越 262 座工坊：探访青海冷湖、台湾鹿林与智利阿塔卡马星空圣地，用全龄反诈与合同护盾课守护全家平安钱包。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "5DBDB1790CA606ED09E1CC448F57C58F50874B11EBB300E6D5AD4A3A175E6BCA",
-      "sizeBytes": 15830051
+      "sha256": "0D9A3C66013243638477F60F58E4790D4C045F3110A959C6E837128B3989C402",
+      "sizeBytes": 15886053
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "C7C29B551E3CCD85B38DBD4B651A7178B421461B86FB438A0738B33E33679065",
-      "sizeBytes": 15846421
+      "sha256": "DE47F5657C9C4AEED4A9044EC79B8F95404131DAC8F2BDF764EDEDFB729B7C93",
+      "sizeBytes": 15909263
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "F90225A7005799CCA6BD706A8561BB5BFF8520D49A387EE30ECC4BF693FEA193",
-      "sizeBytes": 15972942
+      "sha256": "5FDE2431F5B3EB4098596F6212F9198D991A1F8274E555C0EF67C0E1DF8DB902",
+      "sizeBytes": 16031188
     }
   }
 }
