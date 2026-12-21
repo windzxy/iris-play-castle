@@ -1,29 +1,29 @@
 {
-  "version": "8.0.0",
-  "buildNumber": 73,
+  "version": "8.1.0",
+  "buildNumber": 74,
   "releasedAt": "2026-12-22",
-  "title": "欢迎迈入 8.0 跨时代新城堡！纸影奇书达 168 册、专题工坊达 232 座，全新上线 8.0 星海宗师护照",
+  "title": "中华四大名著全集大团圆！纸影奇书达 172 册、跨龄工坊达 238 座，新增宋词双峰与 30 秒逃生演练",
   "notes": [
-    "欢迎迈入 8.0 跨时代新城堡！纸影奇书馆扩充至 168 册，重磅上新《三国演义》赤壁气象、《彼得·潘》星空光学、《史记》与 8.0 特献《诗经》长卷。",
-    "音乐与绘画双馆上新：用四大波形玩懂电子声学与电影拟音魔法，学美术馆挂画黄金视高与护画柔光亲手策展家庭小画展。",
-    "语言与逻辑新增全龄好课：像认汉字偏旁一样用英语词根一词变十词，动手拼装水分子、二氧化碳与小苏打气泡玩懂趣味化学。",
-    "地理与常识跨越 232 座工坊并上线「8.0 星海传奇宗师」护照段位：守护大熊猫、大湾区中华白海豚与朱鹮，开启数字助老与图书漂流微公益。"
+    "纸影奇书馆扩充至 172 册，中华古典四大名著全集大团圆！全新上线《红楼梦》园林茶韵、《水浒传》水泊地理与《小妇人》《黑骏马》互动奇书。",
+    "棋类与绘画双馆上新：用四角与危险位权重台玩转黑白棋与海克斯棋，走进文房四宝非遗馆鉴赏湖笔、徽墨、宣纸与端砚百年绝活。",
+    "语言与逻辑新增全龄好课：对照品读宋词豪放派与婉约派名家金句，用四大偏差检测仪一眼识破问卷与新闻里的误导陷阱。",
+    "地理与常识跨越 238 座工坊：漫游文昌酒泉西昌太原四大航天港与光伏海上风电地图，用 30 秒逃生模拟器练熟家庭防火防震本领。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "3AD6745049CF2A7BB318A22693AEF05E39186A8DCD16F6E9552C93E3859E4FA0",
-      "sizeBytes": 15552170
+      "sha256": "6C0A2B2AD4174EF5CF182472CCB271BB8155E54AE94887DF4D1A80ACAF46071A",
+      "sizeBytes": 15624911
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "B600D10137A93DDF4A338134979D62471FA988B8A27AA658032D866CD0634D5E",
-      "sizeBytes": 15541600
+      "sha256": "326E08B29EE3AC8775B8B010085221C647EA86D60E1D77655792FB0DEBE37E6B",
+      "sizeBytes": 15622385
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "F68675343F4ECC4EFB2FD9ECA73CBFE1D80B5C65A7DAFF05DAA4F6817C942AF2",
-      "sizeBytes": 15696549
+      "sha256": "FFD7BE7EE07665D0DDE9DB7ACE5C9692B7311AC7E921DBC01F0575CE2FFEC1AC",
+      "sizeBytes": 15767862
     }
   }
 }
