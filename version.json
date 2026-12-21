@@ -1,29 +1,29 @@
 {
-  "version": "6.1.0",
-  "buildNumber": 54,
+  "version": "6.2.0",
+  "buildNumber": 55,
   "releasedAt": "2026-12-21",
-  "title": "纸影奇书馆突破 92 册、中华歇后语、图论网络、家庭防灾应急包与民族华服",
+  "title": "纸影奇书馆突破 96 册、楹联灯谜、温标换算、名山大漠、科学养宠与水墨国画",
   "notes": [
-    "纸影奇书馆突破 92 册全学科互动书：新增自行车变速齿轮比实验台、蜜蜂 8 字摆尾舞与六边形蜂巢、望远镜与中国天眼，以及声音介质声速与 60-60 护耳法。",
-    "歇后智慧与图论网络双升级：语言馆上线《中华歇后语与谐音双关剧场 12 讲》，逻辑馆推出《图论、社交网络与最短路径算法启蒙馆 10 课》。",
-    "传奇岛屿与防灾应急共守护：地理馆上线《世界 10 大传奇岛屿与海洋奇观》，常识馆推出《地震台风雷电与家庭应急包实战营》（含 6 项应急包自检台）。",
-    "节日金曲与民族华服齐亮相：音乐厅上线《世界经典名曲与节日欢歌导赏厅》，绘画馆推出《中华汉服、民族霓裳与世界传统服饰美学馆》。"
+    "纸影奇书馆突破 96 册全学科互动书（距百书殿堂仅差 4 册！）：新增桥梁结构力学实验台、灯塔菲涅尔透镜光影秀、地磁极光与太阳风，以及大熊猫竹林生态保护故事。",
+    "楹联灯谜与计量估测双上新：语言馆上线《中华对联、平仄与元宵灯谜工坊 12 讲》，逻辑馆推出《计量单位、生活估测与温标换算实验室 10 课》（内置实时 ℃/℉/K 温标滑块）。",
+    "名山大漠与宠物科学齐陪伴：地理馆上线《世界 10 大传奇山脉与大漠地貌图鉴》，常识馆推出《科学养宠、动物信号与生命关怀站 10 课》。",
+    "水墨丹青与棋艺开局共进阶：绘画馆上线《中国水墨画笔墨五色与构图留白工坊 10 讲》，棋类馆推出《四大棋类黄金开局原理与阵型策略课 10 讲》。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "FDFF980BE96AE71E9A0A183D815032E64E3516431A4DA961EEE4921AE605F245",
-      "sizeBytes": 14151385
+      "sha256": "A55C6EF2ADC522B3CDED2DF2116D1D7612458EFA1960B8F2B5F4D2A4FE14A18E",
+      "sizeBytes": 14218517
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "B96F9AC4A5728D8068695CAB7A47445F64BF40319AB44BD3FBFC826FC4654C49",
-      "sizeBytes": 14009863
+      "sha256": "F7620D56DFE2B1295DC7840C9221715CACF357C135F3E4D402CB85770485B434",
+      "sizeBytes": 14082135
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "CAF3BAABB3E0F1060DA1930BBC77BA94453CB5AA07986C7A52A53688B29F38DD",
-      "sizeBytes": 14302784
+      "sha256": "9D172B1184218B2CD6DF358514F70FB9BFE4AFB41D5625D05783B255F41BE6AF",
+      "sizeBytes": 14369124
     }
   }
 }
