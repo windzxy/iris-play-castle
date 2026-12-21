@@ -7,19 +7,19 @@
 <p align="center">一座装进口袋的水彩绘本游艺城堡，陪 3–10 岁孩子与全家安心玩中学。</p>
 
 <p align="center">
-  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（13.56 MB）</strong></a>
+  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（13.63 MB）</strong></a>
   · <a href="#android-安装包">其他安装包</a>
   · <a href="#主题馆">浏览主题馆</a>
 </p>
 
-<p align="center">v6.2.0 · 完全离线 · 无广告 · 无内购</p>
+<p align="center">v6.3.0 · 完全离线 · 无广告 · 无内购</p>
 
 ## 本次更新
 
-- 纸影奇书馆突破 96 册全学科互动书（距百书殿堂仅差 4 册！）：新增桥梁结构力学实验台、灯塔菲涅尔透镜光影秀、地磁极光与太阳风，以及大熊猫竹林生态保护故事。
-- 楹联灯谜与计量估测双上新：语言馆上线《中华对联、平仄与元宵灯谜工坊 12 讲》，逻辑馆推出《计量单位、生活估测与温标换算实验室 10 课》（内置实时 ℃/℉/K 温标滑块）。
-- 名山大漠与宠物科学齐陪伴：地理馆上线《世界 10 大传奇山脉与大漠地貌图鉴》，常识馆推出《科学养宠、动物信号与生命关怀站 10 课》。
-- 水墨丹青与棋艺开局共进阶：绘画馆上线《中国水墨画笔墨五色与构图留白工坊 10 讲》，棋类馆推出《四大棋类黄金开局原理与阵型策略课 10 讲》。
+- 纸影奇书馆荣耀突破 100 册百书殿堂里程碑！新增风筝起飞空气动力、照相机光圈快门实验、酵母发酵面包房，以及第 100 册特献《我们的蓝色家园地球四大圈层》。
+- 神话史诗与数据思辨双升级：语言馆上线《中外神话史诗与文明原型殿堂 12 讲》，逻辑馆推出《统计学、图表识破与数据素养实验室》（含平均数 vs 中位数实时滑块）。
+- 古都文脉与科学好眠齐陪伴：地理馆上线《中国八大古都与世界文明名城图鉴 10 讲》，常识馆推出《睡眠科学、生物钟与全龄精力管理营》（内置睡前节律就寝计算器）。
+- 律吕音阶与名窑瓷艺共绽放：音乐厅上线《中华律吕、十二平均律与音阶实验室》（含弦长频率实时实验台），绘画馆推出《中国名窑瓷器与世界陶艺美学馆 10 讲》。
 
 > **已安装旧版？** 打开 App 后，按新版提醒一键更新。更新完成会自动重启，并保留画作、录音、自创关卡和成长足迹。
 
@@ -49,20 +49,20 @@
 
 支持 Android 手机、平板双栏与折叠屏。大多数现代手机或平板可直接选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v6.2.0 |
+| 版本 | 适用设备 | 大小 | 下载 v6.3.0 |
 | --- | --- | ---: | --- |
-| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 13.56 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
-| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 13.43 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
-| 电脑模拟器版 | x86_64 模拟器、平板 | 13.70 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
+| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 13.63 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
+| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 13.51 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
+| 电脑模拟器版 | x86_64 模拟器、平板 | 13.78 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
 
 <details>
 <summary>查看安装包 SHA-256 校验值</summary>
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `IrisPlayCastle-arm64-v8a-release.apk` | `A55C6EF2ADC522B3CDED2DF2116D1D7612458EFA1960B8F2B5F4D2A4FE14A18E` |
-| `IrisPlayCastle-armeabi-v7a-release.apk` | `F7620D56DFE2B1295DC7840C9221715CACF357C135F3E4D402CB85770485B434` |
-| `IrisPlayCastle-x86_64-release.apk` | `9D172B1184218B2CD6DF358514F70FB9BFE4AFB41D5625D05783B255F41BE6AF` |
+| `IrisPlayCastle-arm64-v8a-release.apk` | `AEA455C4286DB223E97FDAB6E1F8FB374CF9885ACE193321FE48B99E1B2C9AE3` |
+| `IrisPlayCastle-armeabi-v7a-release.apk` | `F3AAAA516C1737F24954C0169D9794E5E661307F51049A160E1A82E0663E26C5` |
+| `IrisPlayCastle-x86_64-release.apk` | `B6234747314E1589E2EB21D2D6065119DB3BC309AA481F78061D87B921C68A7E` |
 
 </details>
 
