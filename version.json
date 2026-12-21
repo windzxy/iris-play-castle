@@ -1,29 +1,29 @@
 {
-  "version": "7.1.0",
-  "buildNumber": 64,
+  "version": "7.2.0",
+  "buildNumber": 65,
   "releasedAt": "2026-12-21",
-  "title": "纸影奇书突破 132 册！捕蝇草、壁虎、投石机与珠峰气压计，以及六馆全龄新工坊上线",
+  "title": "修复音乐厅乐器敲击无声！首页与七大馆分类书架焕新升级，纸影奇书突破 136 册",
   "notes": [
-    "纸影奇书馆突破 132 册！全新上架捕蝇草计数密码、壁虎飞檐走壁、投石机抛物线与珠峰气压计 4 册动手实验奇书。",
-    "家书散文、黄金比例与农耕地理齐上新：新增中华名信名篇、1–10 份松饼厨房比例换算台与世界农作物餐桌丝路图鉴。",
-    "运动科学、世界舞乐与立体手工精彩登场：新增全家心率区测算台、华尔兹与醒狮鼓舞曲节奏台，以及黏土剪纸折纸创造馆。",
-    "首页探索足迹与全馆成长护照同步扩容 62 枚新印章，陪伴全家人每天发现一点新惊喜。"
+    "彻底修复音乐厅敲击彩虹木琴、钢琴琴键与打击乐无声问题，多指和弦与快速滑奏清脆响亮、一敲即响。",
+    "首页与七大主题馆全面换新：全部专题工坊升级为可搜索、可按分类筛选的精致书架，探索页与今天页更清爽好找。",
+    "纸影奇书馆突破 136 册！精选《天工开物》《几何原本》《战国策》《杜利特医生历险记》四大经典改编互动奇书。",
+    "六馆同步上新侦探推理、魔方立体几何、草原候鸟、人体免疫防线、世界摇篮曲与围棋死活礼仪等 62 讲新课。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "8F6BDA0BEC3F96B4F68F9633833E7E3C69D2FE7B6AAFD45181594BAA4F4A85D3",
-      "sizeBytes": 14927444
+      "sha256": "0D672F576618B835FA6493FEA4EF56866863B037FC0B1C12F2967579D46DAA91",
+      "sizeBytes": 15002220
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "114953C84C6D0B639D4DC119FE954AF9806D8079EF028005EF5249A7FACFF4BA",
-      "sizeBytes": 14862318
+      "sha256": "024786C8C321ADC2C47E9E7AE0BA8E95627B11924A4EA8E87F46FDCB2FEDABB3",
+      "sizeBytes": 14944882
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "72EDE4049D0E1E2F8A5F7580A5A98D1DC0AAF4A8B91A8692CAC608ECB4E28321",
-      "sizeBytes": 15072275
+      "sha256": "6C6C411CA6A26BE60451DB836DED73C91871E25EDAD775A9A19C8CEF0DCA9723",
+      "sizeBytes": 15144719
     }
   }
 }
