@@ -1,29 +1,29 @@
 {
-  "version": "7.7.0",
-  "buildNumber": 70,
+  "version": "7.8.0",
+  "buildNumber": 71,
   "releasedAt": "2026-12-22",
-  "title": "第 70 次里程碑版本上线！纸影奇书馆扩充至 156 册，新增交响乐、唐宋八大家、电路欧姆定律与青铜古玉等 6 大新课堂",
+  "title": "纸影奇书馆荣耀突破 160 册 + 全馆迈过 220 座工坊！新增书架主题快筛、围棋布局、诗词格律与科学记忆法",
   "notes": [
-    "纸影奇书馆扩充至 156 册！新添达尔文《物种起源》、航海罗盘《金银岛》、《福尔摩斯探案集》与第 156 册国学珍藏《礼记》互动长卷。",
-    "音乐厅与绘画工坊上新：看懂交响乐团四大声部排座与中华民乐交响，近距离鉴赏四羊方尊、何尊、良渚玉琮与三星堆青铜古玉。",
-    "语言与逻辑双馆加课：精读韩柳欧三苏王曾「唐宋八大家」名篇写作秘籍，动手调节双灯泡串并联电路玩懂欧姆定律与光纤科技。",
-    "地理与常识扩容至 214 座专题工坊：坐上五大洲罗盘巡礼长城敦煌港澳台与世界遗产，用显微镜辨认酸奶发酵益友与餐桌防霉红线。"
+    "纸影奇书馆荣耀突破 160 册并新增六大主题快捷筛选！重磅上新《九章算术》、《爱丽丝漫游奇境》、《八十天环游地球》与第 160 册珍藏《道德经》。",
+    "棋类与语言双馆加课：在星位小目对比台学懂围棋金角银边与 AI 时代布局，一秒掌握唐诗平仄对仗、贴春联口诀与粤闽古音韵味。",
+    "逻辑与音乐新增全龄好课：滑动水分子温度台亲眼看冰水蒸气三态变化与保温杯原理，纵览巴洛克到现代的中西音乐对照时间轴。",
+    "地理与常识跨越 220 座专题工坊大关：探索全球五大语系与一杯茶的丝路地图，掌握主动回忆、间隔复习与费曼讲解四大高效记忆法。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "FC5EC59AE48131F14B110BF150E1FD94AB8DBD6ED9062129B10D6209ED80C2FD",
-      "sizeBytes": 15346897
+      "sha256": "959199E7DF33F670C2F2C569FA5E4094986E6DBAF911257DC4664605A65860EA",
+      "sizeBytes": 15414548
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "20B568011D132F96943340CA2421A45E503AF8D03DF7A7E15C9A22EC4C071536",
-      "sizeBytes": 15320143
+      "sha256": "3F1CFBB112A7DC60EE73428E7CE4E0FB7EACE8A64621B381D0C298552C692CBA",
+      "sizeBytes": 15393582
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "1498194BCE1528F138FCC9E16C6F3F81EE3FF647873F01B79C56B886E1FF756C",
-      "sizeBytes": 15488972
+      "sha256": "B6E0E3527D2719992D5D514798EBB95387A305236D86B55995BC3F50261B2F2F",
+      "sizeBytes": 15561419
     }
   }
 }
