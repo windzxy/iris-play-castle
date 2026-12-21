@@ -7,19 +7,19 @@
 <p align="center">一座装进口袋的水彩绘本游艺城堡，陪 3–10 岁孩子与全家安心玩中学。</p>
 
 <p align="center">
-  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（14.31 MB）</strong></a>
+  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（14.37 MB）</strong></a>
   · <a href="#android-安装包">其他安装包</a>
   · <a href="#主题馆">浏览主题馆</a>
 </p>
 
-<p align="center">v7.2.0 · 完全离线 · 无广告 · 无内购</p>
+<p align="center">v7.3.0 · 完全离线 · 无广告 · 无内购</p>
 
 ## 本次更新
 
-- 彻底修复音乐厅敲击彩虹木琴、钢琴琴键与打击乐无声问题，多指和弦与快速滑奏清脆响亮、一敲即响。
-- 首页与七大主题馆全面换新：全部专题工坊升级为可搜索、可按分类筛选的精致书架，探索页与今天页更清爽好找。
-- 纸影奇书馆突破 136 册！精选《天工开物》《几何原本》《战国策》《杜利特医生历险记》四大经典改编互动奇书。
-- 六馆同步上新侦探推理、魔方立体几何、草原候鸟、人体免疫防线、世界摇篮曲与围棋死活礼仪等 62 讲新课。
+- 纸影奇书馆荣耀突破 140 册！新增《核磁共振成像》《万花筒对称几何》《听诊器声学奇迹》与第 140 册《虹吸与明代公道杯》四册互动奇书。
+- 语言与地理双馆上新：《世界经典童话殿堂》重温安徒生与小王子，《世界大河三角洲图鉴》饱览长三角、珠三角桑基鱼塘与人类水脉文明。
+- 逻辑与常识推出生活实用课：动手演算 1 万元复利雪球与商场折扣真相，跟着巴氏四象限 2 分钟刷牙引导守护全家牙齿与青春期健康成长。
+- 绘画与棋类馆双喜临门：用「借景/框景/对景/漏景」赏遍苏州、港澳台与世界园林，演练双车错、马后炮与铁门栓练就象棋中局大局观。
 
 > **已安装旧版？** 打开 App 后，按新版提醒一键更新。更新完成会自动重启，并保留画作、录音、自创关卡和成长足迹。
 
@@ -49,20 +49,20 @@
 
 支持 Android 手机、平板双栏与折叠屏。大多数现代手机或平板可直接选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v7.2.0 |
+| 版本 | 适用设备 | 大小 | 下载 v7.3.0 |
 | --- | --- | ---: | --- |
-| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 14.31 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
-| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 14.25 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
-| 电脑模拟器版 | x86_64 模拟器、平板 | 14.44 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
+| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 14.37 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
+| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 14.32 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
+| 电脑模拟器版 | x86_64 模拟器、平板 | 14.51 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
 
 <details>
 <summary>查看安装包 SHA-256 校验值</summary>
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `IrisPlayCastle-arm64-v8a-release.apk` | `0D672F576618B835FA6493FEA4EF56866863B037FC0B1C12F2967579D46DAA91` |
-| `IrisPlayCastle-armeabi-v7a-release.apk` | `024786C8C321ADC2C47E9E7AE0BA8E95627B11924A4EA8E87F46FDCB2FEDABB3` |
-| `IrisPlayCastle-x86_64-release.apk` | `6C6C411CA6A26BE60451DB836DED73C91871E25EDAD775A9A19C8CEF0DCA9723` |
+| `IrisPlayCastle-arm64-v8a-release.apk` | `71A0A70C1829F35790E7E37B74EB240052801580B2FF0092D4849568C02A8D2C` |
+| `IrisPlayCastle-armeabi-v7a-release.apk` | `D7C057E8BFC4AB2D1622717C74CA4BB089999C2A80D2F81BB967A4FB8A2F6CB0` |
+| `IrisPlayCastle-x86_64-release.apk` | `E0A1B050032015A4DFE5AD9883052D4DAC96E15C9122C900A7F77D57BCDCC1AF` |
 
 </details>
 
