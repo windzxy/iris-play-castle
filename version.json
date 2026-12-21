@@ -1,29 +1,29 @@
 {
-  "version": "4.6.0",
-  "buildNumber": 39,
+  "version": "4.7.0",
+  "buildNumber": 40,
   "releasedAt": "2026-12-21",
-  "title": "纸影奇书馆突破 32 册、世界建筑榫卯、高铁航道、非遗戏曲与费米演讲营",
+  "title": "纸影奇书馆突破 36 册、膳食营养标签、费曼时间管理、民族节日与名著名手馆",
   "notes": [
-    "纸影奇书馆突破 32 册离线互动书：新增地球火山岩浆压力实验、机翼升力与风洞试飞、向日葵斐波那契黄金角剧场，以及折纸几何飞向太空的长卷故事。",
-    "美育与超级工程联袂登场：绘画馆上线《世界经典建筑风格与中华榫卯图鉴》，地理馆新增《中国高铁、大湾区通道与全球海运航道图鉴》。",
-    "戏曲非遗与全球音乐流派齐聚：音乐厅新增《中华戏曲非遗与世界音乐流派导览》，京剧昆曲、粤剧南音、爵士与电影配乐均可一键试听主题动机。",
-    "科学方法与自信口才双向助力：逻辑馆上线《科学对照实验与费米估算魔法台》，语艺馆新增《演讲口才与一分钟即兴表达训练营》。"
+    "纸影奇书馆突破 36 册离线互动书：新增深海奋斗者号万米潜航长卷、艾宾浩斯遗忘曲线实验、中国农历十九年七闰剧场，以及司南地磁与绚丽极光课。",
+    "健康饮食与高效学习双双升级：常识馆上线《全龄科学膳食餐盘与营养标签解码器》，逻辑馆新增《四象限时间管理与费曼学习法工坊》。",
+    "多元文化与经典阅读更丰厚：地理馆新增《中华多元民族风情与世界节日图鉴》，语艺馆上线《中外经典名著导读与藏书票馆》（四大名著与世界必读名作）。",
+    "棋道榜样故事温暖相伴：棋类馆新增《古今棋坛传奇名手与名局故事馆》，走近吴清源、聂卫平、胡荣华、丁立人、侯逸凡与人机共创传奇。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "4D20B10A2BF09A50035ADA9744BDA32C13E2B7B6483C7EC6CED49616A09F7CDB",
-      "sizeBytes": 13194249
+      "sha256": "8730416DF7698EE1B9A2A18D9FC2E2DF580E9FF59606F8D26A3E913C8451EAD5",
+      "sizeBytes": 13234908
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "50AB66A50F371C9EC65667FAA7F3784F37122425FA32DD31B84366256CE1549A",
-      "sizeBytes": 12931207
+      "sha256": "708EED5FB98613B1CA56951839563A233D493AD4176A4432CEBD42508B6EEFDA",
+      "sizeBytes": 12975806
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "4A27CFB9B26E7EBE4D9C3E7762636AE30538D8CA44D4917D350DB1EE3097C6F1",
-      "sizeBytes": 13344584
+      "sha256": "BEA801755CDCA722E2AF8DF0B6A4F2F332C34F5492A652CA3B717F518ECEE5C5",
+      "sizeBytes": 13383283
     }
   }
 }
