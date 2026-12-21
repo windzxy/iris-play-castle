@@ -7,19 +7,19 @@
 <p align="center">一座装进口袋的水彩绘本游艺城堡，陪 3–10 岁孩子与全家安心玩中学。</p>
 
 <p align="center">
-  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（12.49 MB）</strong></a>
+  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（12.54 MB）</strong></a>
   · <a href="#android-安装包">其他安装包</a>
   · <a href="#主题馆">浏览主题馆</a>
 </p>
 
-<p align="center">v4.4.0 · 完全离线 · 无广告 · 无内购</p>
+<p align="center">v4.5.0 · 完全离线 · 无广告 · 无内购</p>
 
 ## 本次更新
 
-- 纸影奇书馆扩充至 24 册离线互动书：新增牛顿三棱镜彩虹光学台、地球温室效应与碳中和长卷、《孙子兵法》竹简纸影剧场、凯撒密码与现代加密实验室。
-- 语文表达与美育构图双升级：语艺馆上线《写作修辞与故事结构魔法盒》（8 大修辞润色对比 + 起承转合故事山），绘画馆新增《透视法与黄金构图实验室》（可拖动灭点 + 国画留白叠加）。
-- 打开全球视野与出行实战力：地理馆新增《全球 8 大气候带与自然奇观生态图鉴》，逻辑馆上线《全球旅行汇率、折扣与小费实战台》（陆港澳台及海外税费文化一键换算）。
-- 绿色环保与独立生活一起练：常识馆新增《垃圾精准分类与全龄生活技能闯关》，含 12 题四色垃圾分拣挑战与衣物水洗标、冰箱三温区保鲜等 6 大实用居家本领。
+- 纸影奇书馆扩充至 28 册离线互动书：新增阿基米德浮力杠杆实验台、日月食与农历三十天月相剧场、中华茶文化与海上丝路长卷，以及人体免疫城堡三道防线。
+- 音乐与人文跨界探索：音乐厅上线《世界民族乐器与交响乐团声音博物馆》（12 件中西乐器音域试听），语艺馆新增《中华神话与世界神话跨文化对比馆》。
+- 思辨与数据素养大进阶：棋类馆新增《经典博弈实验游乐场》（囚徒困境、公平分金与抢 21 倒推），逻辑馆上线《统计学与图表识破实验室》（平均数与中位数实时对比）。
+- 全龄数字安全温暖护航：常识馆新增《数字公民、防骗与隐私保护学院》，包含换脸拟声防骗演练、谣言核查习惯与纯本地密码强度体检仪。
 
 > **已安装旧版？** 打开 App 后，按新版提醒一键更新。更新完成会自动重启，并保留画作、录音、自创关卡和成长足迹。
 
@@ -49,20 +49,20 @@
 
 支持 Android 手机、平板双栏与折叠屏。大多数现代手机或平板可直接选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v4.4.0 |
+| 版本 | 适用设备 | 大小 | 下载 v4.5.0 |
 | --- | --- | ---: | --- |
-| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 12.49 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
-| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 12.23 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
-| 电脑模拟器版 | x86_64 模拟器、平板 | 12.63 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
+| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 12.54 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
+| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 12.29 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
+| 电脑模拟器版 | x86_64 模拟器、平板 | 12.69 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
 
 <details>
 <summary>查看安装包 SHA-256 校验值</summary>
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `IrisPlayCastle-arm64-v8a-release.apk` | `5803D1007A49F4E0DD586A56E173E3E9F48A9BA768C1615D0FCBF483260EB467` |
-| `IrisPlayCastle-armeabi-v7a-release.apk` | `594A457528C8FC2E3ACDB097B2D3CFA82BF66139A7E6A78981118631C63BCEFE` |
-| `IrisPlayCastle-x86_64-release.apk` | `4D7C76F30F58DD8C49F095B0359F94B9BF1FC982821188C29C59696883431F13` |
+| `IrisPlayCastle-arm64-v8a-release.apk` | `CBDD6410048436C323FE230605FF184F7FD386EA33D3E8DCC5EBDEB30B2525B0` |
+| `IrisPlayCastle-armeabi-v7a-release.apk` | `33AD49D0E8C44AE89F79F5F6ADA5B5968D56A230B682A5B5118ADE28AFB14B63` |
+| `IrisPlayCastle-x86_64-release.apk` | `729224329808E62518C9536452CF1D8F7D3EAA6E3D4A6FEC5BA099CED5CDD201` |
 
 </details>
 
