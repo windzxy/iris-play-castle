@@ -1,29 +1,29 @@
 {
-  "version": "5.1.0",
-  "buildNumber": 44,
+  "version": "5.2.0",
+  "buildNumber": 45,
   "releasedAt": "2026-12-21",
-  "title": "纸影奇书馆突破 52 册、历代古文 12 篇、人工智能思辨、动画分镜与居家急救手册",
+  "title": "纸影奇书馆突破 56 册、蒙学四宝 16 篇、家庭经济学、中外民谣与传统吉祥纹样",
   "notes": [
-    "纸影奇书馆荣耀突破 52 册离线互动书：新增江南园林花窗借景、眼睛对焦与科学护眼、都江堰到三峡水电实验，以及高铁大飞机风洞实验。",
-    "语言馆全新上线《中华历代古文名篇精读阁》12 篇千古美文：含岳阳楼记、桃花源记、陋室铭、爱莲说、出师表、兰亭集序、赤壁赋与少年中国说，全注音译解朗诵。",
-    "科技思辨与动画美育双线开启：逻辑馆上线《人工智能原理、防幻觉与好提问工坊》，绘画馆推出《电影动画原理与三格分镜故事板工坊》。",
-    "居家守护与丝路名城齐登场：常识馆新增《家庭急救箱与居家健康科学应对手册》（烫伤、流鼻血、鱼刺与七步洗手法），地理馆上线《丝绸之路 8 大历史名城漫游》。"
+    "纸影奇书馆荣耀突破 56 册离线互动书：新增锂电池充放电实验、食物消化五站工厂、海洋洋流传送带，以及 1 倍到 10 万倍显微镜变倍实验。",
+    "语言馆全新上线《三字经·千字文·弟子规·声律启蒙》蒙学四宝精读阁（16 篇）：全注音原文、韵律朗读、白话讲堂与趣味对韵接句闯关。",
+    "财商与民谣温暖同行：常识馆推出《家庭经济学》（含通胀购买力滑块与防消费陷阱），音乐厅上线《中国民歌与世界民谣听唱地图》（含茉莉花、狮子山下与望春风）。",
+    "航海视野与东方纹样齐进阶：地理馆新增《世界 8 大海峡与海洋洋流航行指南》，绘画馆上线《中国传统吉祥纹样与东方符号设计馆》。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "939618162BE01B89CA524D08731912C718B0CBA8DBBBFB3F033A509B932EC351",
-      "sizeBytes": 13538441
+      "sha256": "CEE8A7032EE41B76AC7B49B70A2E01B439DCC989E23EAB6B050644FAE4A0A213",
+      "sizeBytes": 13589914
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "0725B3EAC302450EA7BEC602009BAC943487C2F469E0CB2284380D566D0C7175",
-      "sizeBytes": 13318675
+      "sha256": "B30BF183188CADAE0CDBAEE291759ECB7E1B4B9D2B4A77B587F032BAB626AD98",
+      "sizeBytes": 13382468
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "E44CEDA0EB9E851076EF04E63FF2B862CA6347D9BDC4B59BA75A49F09C8FED7E",
-      "sizeBytes": 13690152
+      "sha256": "CD4CDE17B3B2B028B840347D28671C2B021641800F98D7EFBFBCA1D5508298D1",
+      "sizeBytes": 13743969
     }
   }
 }
