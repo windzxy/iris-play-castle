@@ -1,29 +1,29 @@
 {
-  "version": "7.5.0",
-  "buildNumber": 68,
+  "version": "7.6.0",
+  "buildNumber": 69,
   "releasedAt": "2026-12-22",
-  "title": "7.5 旗舰版：专题工坊突破 202 座！纸影奇书馆支持搜书与随机盲盒并突破 148 册",
+  "title": "纸影奇书馆跨越 150 册超级里程碑至 152 册！新增剪纸折纸、世说新语、简单机械与城市规划等 6 大新课堂",
   "notes": [
-    "纸影奇书馆阅读书架全面升级：支持按书名学科即时搜书、筛选未读与最新上新，点右上角「随机奇书」一键开启惊喜阅读，全馆突破 148 册。",
-    "新增《本草纲目》《山海经》《格列佛游记》与《绿野仙踪》四册公版名著互动奇书，涵盖博物分类、上古神话、物理缩放与黄砖路心灵成长。",
-    "全馆专题工坊正式突破 202 座大关！棋类、语言与逻辑新增五子棋绝杀禁手、新闻事实核查与组合数学排列计数三大互动新课。",
-    "地理、常识与音乐同步上新：畅游泉州广州港澳海上丝路，用四罐预算规划全家零花钱与职场必备课，赏鉴古琴古筝琵琶中华弹拨国乐。"
+    "纸影奇书馆荣耀突破 150 册大关至 152 册！重磅上新《齐民要术》、第 150 册《资治通鉴》、《水经注》与《鲁滨逊漂流记》四大经典互动奇书。",
+    "绘画与棋类双馆上新：学非遗窗花剪纸与折纸厚度实验，在四大国象开局沙盘演练意大利开局、王车易位与残局对王。",
+    "语言与逻辑新增全龄好课：精读《世说新语》咏雪与王戎识李等课本名篇，在 120 公斤宝箱滑轮实验台玩懂六大简单机械与齿轮。",
+    "地理与常识同步扩容至 208 座专题工坊：纵览北京中轴线、香港地铁与深圳公园城规划，实测家庭日常用水量守护珍贵水土生态。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "8A0E9A25802845DCC3F97E70412FF1A1159421ABF8B266183A2AFA2CD2C2541D",
-      "sizeBytes": 15207475
+      "sha256": "35034A56EA11F026F5863FF94836E95910B751B56488039E06BB2548669B1E78",
+      "sizeBytes": 15273478
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "8F8576D40DC43E5BAB3E8434A9734B63A1EBA17F57E55EB80D8A05AEFE03768D",
-      "sizeBytes": 15168761
+      "sha256": "C06EB6765A6C3718545386602AD8DB5CBA08477C2E56DB4482A1789A5B12AB98",
+      "sizeBytes": 15240464
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "446F8A4AB87B4AF98D787951D585C6963FEF80A85210F69CCC6C83E710F81CA6",
-      "sizeBytes": 15353746
+      "sha256": "4C1006D9B0BD4C9C7F2DF50889A283E1EF85CDE9D220645B528F1FBFFBFCF32E",
+      "sizeBytes": 15418117
     }
   }
 }
