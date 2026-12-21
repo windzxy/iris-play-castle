@@ -1,29 +1,29 @@
 {
-  "version": "7.4.0",
-  "buildNumber": 67,
+  "version": "7.5.0",
+  "buildNumber": 68,
   "releasedAt": "2026-12-22",
-  "title": "纸影奇书馆突破 144 册公版经典满贯！新增配乐密码、演说辩论、塑料安全解码与非遗篆刻等 6 大新课堂",
+  "title": "7.5 旗舰版：专题工坊突破 202 座！纸影奇书馆支持搜书与随机盲盒并突破 148 册",
   "notes": [
-    "纸影奇书馆突破 144 册满贯里程碑！精选《梦溪笔谈》《徐霞客游记》《昆虫记》与第 144 册《海底两万里》四大经典改编互动奇书。",
-    "音乐与绘画双馆上新：解码影视游戏五大情绪配乐与大闹天宫锣鼓，亲手体验中国非遗篆刻朱文白文钤印与藏书票艺术。",
-    "语言与逻辑推出思辨表达课：精读《少年中国说》与校园辩论四步速搭法，在韦恩图实时体验交集、并集与搜索筛选魔法。",
-    "地理与常识打造实用科普：潜览西沙蓝洞、马里亚纳与地球五大洋，一秒查懂 1–7 号塑料瓶底安全与居家清洁化学常识。"
+    "纸影奇书馆阅读书架全面升级：支持按书名学科即时搜书、筛选未读与最新上新，点右上角「随机奇书」一键开启惊喜阅读，全馆突破 148 册。",
+    "新增《本草纲目》《山海经》《格列佛游记》与《绿野仙踪》四册公版名著互动奇书，涵盖博物分类、上古神话、物理缩放与黄砖路心灵成长。",
+    "全馆专题工坊正式突破 202 座大关！棋类、语言与逻辑新增五子棋绝杀禁手、新闻事实核查与组合数学排列计数三大互动新课。",
+    "地理、常识与音乐同步上新：畅游泉州广州港澳海上丝路，用四罐预算规划全家零花钱与职场必备课，赏鉴古琴古筝琵琶中华弹拨国乐。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "4110F6FF14C97BE6BE4D468569EEAD03D22C3B8C10CAE53DDCB583C3FEF0D7CC",
-      "sizeBytes": 15139668
+      "sha256": "8A0E9A25802845DCC3F97E70412FF1A1159421ABF8B266183A2AFA2CD2C2541D",
+      "sizeBytes": 15207475
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "6346C5964C963A0E46AF6A816F9C8BD2B72096296228F4AB310B1BA18CF8CFA0",
-      "sizeBytes": 15100954
+      "sha256": "8F8576D40DC43E5BAB3E8434A9734B63A1EBA17F57E55EB80D8A05AEFE03768D",
+      "sizeBytes": 15168761
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "528E852FB31B50E60A512BF39C977940A3DE91B599EBD9B6087C495CAB82EEEC",
-      "sizeBytes": 15287899
+      "sha256": "446F8A4AB87B4AF98D787951D585C6963FEF80A85210F69CCC6C83E710F81CA6",
+      "sizeBytes": 15353746
     }
   }
 }
