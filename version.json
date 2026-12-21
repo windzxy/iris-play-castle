@@ -1,29 +1,29 @@
 {
-  "version": "5.5.0",
-  "buildNumber": 48,
+  "version": "5.6.0",
+  "buildNumber": 49,
   "releasedAt": "2026-12-21",
-  "title": "纸影奇书馆突破 68 册、音乐巨匠殿堂、双遗产名城、密码学轮盘与体态护脊",
+  "title": "纸影奇书馆突破 72 册、英汉习语桥、几何拓扑、中国江河与戏曲歌剧",
   "notes": [
-    "纸影奇书馆突破 68 册全学科互动书：新增蝴蝶完全变态四幕舞台、景德镇 1300℃ 烧瓷滑块、心脏泵血心率模拟，以及中华六大茶类发酵滑块。",
-    "音乐与中华名城齐绽放：音乐厅上线《世界 12 位中西音乐巨匠故事殿堂》，地理馆推出《中国 12 座世界双遗产与陆港澳台历史名城深度游》。",
-    "语数硬核素养再升级：语言馆上线《高频易混成语 24 词精准辨析营》，逻辑馆推出《密码学奇妙之旅》（内置凯撒密码实时移位加解密轮盘）。",
-    "全家健康与实用美育新伙伴：常识馆新增《体态护脊、防近视与科学健身 10 课》，绘画馆上线《平面排版与手抄报海报视觉设计指南》。"
+    "纸影奇书馆荣耀突破 72 册全学科互动书：新增航天第一宇宙速度轨道滑块、森林菌丝网络与野菇安全、北宋交子五千年货币史，以及光纤全反射实验台。",
+    "双语与几何思维齐进阶：语言馆上线《英汉地道习语与词源跨文化桥 12 组》，逻辑馆推出《几何与拓扑魔法台》（内置欧拉公式实时验算与莫比乌斯环）。",
+    "江河名湖与阳台生命课：地理馆上线《中国 12 条大江大河与名湖水系图鉴》，常识馆推出《家庭园艺、阳台种菜与绿植科学养护营 10 课》。",
+    "戏曲歌剧与棋类战术再扩容：音乐厅上线《中国戏曲名段与世界歌剧 10 讲》（含粤剧帝女花与台湾歌仔戏），棋类馆推出《国际象棋 10 大经典战术精讲》。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "9A2A0C1095410F19E97CC209D55E5ADA06F8895DF248E002D756FF0353AF206C",
-      "sizeBytes": 13761866
+      "sha256": "EB87E8628DB8136FDEA22EDA7DE5B8C95DEF78E42D8DFF2C6345CBD05FB8F04B",
+      "sizeBytes": 13836173
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "2ADA1129416AADC27AE24C1A8834314161F34B0D737795F5B868CEBD30EB4563",
-      "sizeBytes": 13574316
+      "sha256": "3E6583636EAD18BF5290767EF577105CE99FF1DC68963F554A8DC521CBBACD68",
+      "sizeBytes": 13650979
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "69593AB1B5022A89A0750E79F9688287BD0889B814BCE4DB22DD7E7660D3F51F",
-      "sizeBytes": 13914237
+      "sha256": "9F1E0C61367FF3B87B2A8808882BE4DDAAE90728C95B69275B328C5C8E53E9B3",
+      "sizeBytes": 13984084
     }
   }
 }
