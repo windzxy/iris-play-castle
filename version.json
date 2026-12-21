@@ -1,29 +1,29 @@
 {
-  "version": "8.2.0",
-  "buildNumber": 75,
+  "version": "8.3.0",
+  "buildNumber": 76,
   "releasedAt": "2026-12-22",
-  "title": "纸影奇书达 176 册、工坊达 244 座！新增《墨经》《茶经》《奥德赛》与微积分灯塔好课",
+  "title": "双重超级里程碑！纸影奇书突破 180 册、跨龄工坊达 250 座，新增东坡特献与独立下厨好课",
   "notes": [
-    "纸影奇书馆扩充至 176 册！全新上线《墨经》光学力学、《茶经》六大茶类、《奥德赛》地中海归乡与《野性的呼唤》极地保温绘本。",
-    "音乐与绘画双馆上新：用摇摆三连音与即兴问答玩转爵士蓝调，走进满洲窗、剪瓷雕与玫瑰花窗馆探索阳光变颜料的奇迹。",
-    "语言与逻辑新增全龄好课：精读韩非子、列子与战国策十二则思辨寓言，用速度与路程面积一眼看懂零门槛微积分直觉。",
-    "地理与常识跨越 244 座工坊：打卡澳门东望洋、香港鹤咀、台湾鹅銮鼻与舟山花鸟四大灯塔，开启全家护眼、睡眠与防沉迷数字平衡课。"
+    "纸影奇书馆突破 180 册大关！全新上线《论语》杏坛对话、《达·芬奇笔记》、《白鲸记》与 180 册特献《东坡旷达录》互动奇书。",
+    "棋类与音乐双馆上新：用四大拼图求解台玩转七巧板、五连方与 81 步华容道，走进《音乐之声》《狮子王》与粤语《大状王》音乐剧场。",
+    "语言与逻辑新增全龄好课：一秒直译破解文言文「之而以于其」五大虚词，用浴缸存量与反馈回路掌握受用一生的系统思维。",
+    "地理与常识突破 250 座专题工坊！探秘桂林溶洞、重庆天坑与海蚀熔岩洞，学猫爪护手切菜与零失败番茄炒蛋变身家庭小小主厨。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "6F83C3BA44D281D4CA4FB0C33C747BAFB5A7F3163327A56FA494C7EEBD6603F6",
-      "sizeBytes": 15688992
+      "sha256": "8CD6932AD6EC2C80AFC410A42A713E690D32A52C9ECFFB11599ABD632C30DEB2",
+      "sizeBytes": 15756846
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "B8C0E1C25AAB65E2412787E73639C8D5EBE0A3B22D1E8BAEDFBC498AEA3D23EC",
-      "sizeBytes": 15697226
+      "sha256": "6B921DAAC666E64512951096EEE0F04A9979E1E734BDB16126503FE4206CF571",
+      "sizeBytes": 15771452
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "96466B90E321B7C1C6C1A1FD4A0C2D23B139B6BC805D359BA926DAD7CE394F4C",
-      "sizeBytes": 15836275
+      "sha256": "C64E0B19F011A4C0B97159AC18DA21EB62B20F8FEB72EEEBE05BBD97C4B85E6D",
+      "sizeBytes": 15904593
     }
   }
 }
