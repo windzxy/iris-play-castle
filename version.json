@@ -1,29 +1,29 @@
 {
-  "version": "9.1.0",
-  "buildNumber": 82,
+  "version": "9.2.0",
+  "buildNumber": 83,
   "releasedAt": "2026-12-22",
-  "title": "纸影奇书馆突破 204 册、工坊达 286 座！新增《世说新语》钢琴青花瓷与户外急救课",
+  "title": "纸影奇书突破 208 册、工坊达 292 座！新增《儒林外史》《汤姆·索亚》与航天时间管理课",
   "notes": [
-    "纸影奇书馆新增 4 册世界经典达 204 册：上线《世说新语》魏晋机锋、科洛迪《木偶奇遇记》、麦克斯韦电磁波与狄更斯《圣诞颂歌》。",
-    "音乐与绘画双馆上新：用握鸡蛋手型解锁钢琴键位指法与踏板表情，细赏景德镇青花瓷、五大名窑、故宫景泰蓝与台湾莺歌陶艺。",
-    "语言与逻辑新增全龄好课：用朗诵声韵与停连重音练就闪耀舞台表达，在密码安全实验室学会三词口令、两步验证与家庭数字防护。",
-    "全馆专题工坊达 286 座：新增热带雨林、针叶林与海岸红树林生态课，以及家庭户外看云识天气、扭伤急救与无痕露营安全指南。"
+    "纸影奇书馆突破 208 册：重磅上线吴敬梓《儒林外史》、马克·吐温《汤姆·索亚历险记》、特斯拉《交流电与旋转磁场》与《聊斋志异》正向寓言。",
+    "棋类与绘画双馆上新：一张纸玩转点格棋、尼姆石子与四子棋攻防，探索故宫榫卯斗拱、苏州博物馆光影与岭南骑楼建筑美学。",
+    "语言与逻辑新增全龄好课：用善意幽默与相声三翻四抖练就高情商表达，在航空航天实验室看懂机翼升力、多级火箭与嫦娥鹊桥轨道。",
+    "全馆专题工坊达 292 座：新增季风洋流台风极光地理图鉴，以及全家 2 分钟启动破冰、乐高拆解与不吼不催的高效时间专注课。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "600445147862E3E8A6E18C45C91DD0882A255899385AFE204A7D4FCA5120CCA7",
-      "sizeBytes": 16182184
+      "sha256": "33A2DFC1657D003B80D31282522B1AD510B6125770BAD6A0F1D8923D5C2C9FF4",
+      "sizeBytes": 16253408
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "AC7EC5B46C36CF46CBC18E97A3E5E708D5533D829A175F28B349436D39965507",
-      "sizeBytes": 16231238
+      "sha256": "B0AC77B5CB112968F31BA63E861549E5F1D963A96BEDD75D2D7FE87A76B7DB20",
+      "sizeBytes": 16309238
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "AE35A01000753FFDA206A90D7AF66B685363F4F48EB8B182C7C8B937C388842B",
-      "sizeBytes": 16330207
+      "sha256": "D9E11A401DF0925E1BD60E1CFB60F5CE5CE138E3A798EF1B9C27A2C6D5ED9AD0",
+      "sizeBytes": 16398763
     }
   }
 }
