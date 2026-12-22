@@ -1,29 +1,29 @@
 {
-  "version": "9.3.0",
-  "buildNumber": 84,
+  "version": "9.4.0",
+  "buildNumber": 85,
   "releasedAt": "2026-12-22",
-  "title": "纸影奇书达 212 册、常识馆突破 50 座工坊！全七馆上线一键随机探索与重置筛选",
+  "title": "历史突破 300 座跨龄工坊！全馆 304 座工坊 + 216 册奇书，新增《木兰诗》与极地科考课",
   "notes": [
-    "纸影奇书馆突破 212 册：重磅上线李白杜甫《盛唐诗星双璧》、《瑞士家庭鲁滨逊》、祖冲之《圆周率 3.1415926》与雨果《悲惨世界·银烛台》。",
-    "全七馆工坊书架贴心升级：新增「随机探索一座工坊」一键盲盒按钮与空搜索一键重置筛选，每次进馆都能轻松发现新惊喜。",
-    "音乐绘画与语言三馆上新：听懂竹笛笛膜、二胡滑音与唢呐声学，玩转水彩撒盐留白植物写生，用偏旁部首密码秒杀易错汉字。",
-    "常识馆达成 50 座里程碑（全馆 298 座）：新增桥梁力学造桥赛、世界珍稀动物避难所与全龄科学阅读家庭书香计划。"
+    "全馆专题工坊历史性突破 300 座大关达 304 座！连同纸影奇书馆已为全家汇聚 520 座离线互动好课与故事。",
+    "纸影奇书馆突破 216 册：上线《汉乐府与木兰诗》《辛巴达七次航海》、欧拉《哥尼斯堡七桥图论》与马克·吐温《王子与贫儿》。",
+    "棋类、音乐与语言三馆上新：对比亚洲四大象棋家族，听懂提琴四重奏与《梁祝》，细赏《兰亭集序》并掌握硬笔 3 天速美三诀。",
+    "逻辑、地理与常识上新：揭秘彩色像素与二维码纠错魔术，云游珊瑚环礁、冰岛与南极秦岭站，解锁全家零浪费厨房保鲜妙招。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "7E1163F59F0A3329FDEE6D81B448960A516FDA9B7C57EF98288083D9704A6803",
-      "sizeBytes": 16322202
+      "sha256": "46E520E397C46D53F24018443567D2540CFCF192748EB06079FC7257EA2C925A",
+      "sizeBytes": 16394134
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "498E18302792B74B7EB65F30F5611FE686E5A4240D098DB1B516F71A2214EFCE",
-      "sizeBytes": 16387920
+      "sha256": "574E25DE5A2AECAE693016E519AB82E6B7457D944CE399059E48E38A38320AE1",
+      "sizeBytes": 16464612
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "F8149473E159CB49278261D9F835D79AC5AC0BD0B6D3FC23C1B45DB528C4C1B1",
-      "sizeBytes": 16469049
+      "sha256": "702481DD132094C7C7CAF29C0336AA0B136732BBEDBC5489CA4299CB52C900A6",
+      "sizeBytes": 16540477
     }
   }
 }
