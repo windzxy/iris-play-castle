@@ -1,29 +1,29 @@
 {
-  "version": "9.6.0",
-  "buildNumber": 87,
-  "releasedAt": "2026-12-22",
-  "title": "全馆突破 540 项离线体验！新增成长护照三大宗师段位、《韩非子》与自信演讲好课",
+  "version": "9.7.0",
+  "buildNumber": 88,
+  "releasedAt": "2026-12-26",
+  "title": "重磅上线 7 款 30 关经典益智街机（210 关学中玩+防沉迷）与全馆 550 项离线体验！",
   "notes": [
-    "全馆离线体验突破 540 项（224 册纸影奇书 + 316 座跨龄工坊）！成长护照重磅新增三大高阶宗师新段位，总印章达 3,115 枚。",
-    "纸影奇书馆突破 224 册：上线先秦《韩非子》防骗思辨、海伦·凯勒《我的人生故事》、胡克列文虎克《微观细胞》与凡尔纳《地心游记》。",
-    "棋类、绘画与音乐三馆上新：合作桌游破除输棋焦虑并自制家庭小桌游，学画萌趣 Q 版头身比与生动表情，听懂长笛萨克斯小号发声秘密。",
-    "语言、逻辑与地理三馆上新：克服上台紧张的自信演讲与即兴表达课，探索凸透镜成像与高锟光纤，云游茶马古道、京杭大运河与万里茶道。"
+    "重磅上新 7 款经典离线益智街机：见缝插针、倒水解谜、射击与闪躲、弹球经典版、平衡下落、贪吃蛇、俄罗斯方块，每款 30 关共 210 关，融合数理几何知识、护眼远眺防沉迷、通关赞赏音乐与失败暖心鼓舞。",
+    "全馆离线体验突破 550 项（228 册纸影奇书 + 322 座跨龄工坊 + 14 款离线小游戏），棋类馆达成 30 馆、绘画馆达成 40 馆里程碑。",
+    "纸影奇书馆突破 228 册：上线李白《蜀道难与行路难》、格林童话《不来梅的音乐家》、瓦特《蒸汽机与功率》与《马可·波罗游记》。",
+    "六大主题馆再添 6 座好课：棋赛计时礼仪、皮影与纸艺剧场、节拍循环创意、理性说服力写作、石墨烯新材料与居家急救自护。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "AA68D51C3503703A7E95FD9021D263D939E859D4845C6FEB132B8921FE916419",
-      "sizeBytes": 16547363
+      "sha256": "292A26A9B0B95493812C6CF7F2C0EC2A1007825EA27DD89CAE3B009DD1D5CD50",
+      "sizeBytes": 16682765
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "A11A4E031F3BC67823A1B15CE0A7D1C044266CC64E721D46F55A13C5B025B9F3",
-      "sizeBytes": 16632373
+      "sha256": "EB57CD54D7D3F0D90F58C6307CFCCA8E187364470F763B0893C083626BF07AED",
+      "sizeBytes": 16778747
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "86E0F016DCF001A6601FB1ADB604A7C3FC4580B054CFC13313EDD37793695F74",
-      "sizeBytes": 16691966
+      "sha256": "0978D985A28CF78F792FED9C0604A5E5CAF5BD24ABA7EE38B97BBC19DF141D94",
+      "sizeBytes": 16827708
     }
   }
 }
