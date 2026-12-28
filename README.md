@@ -7,19 +7,19 @@
 <p align="center">一座装进口袋的水彩绘本游艺城堡，陪 3–10 岁孩子与全家安心玩中学。</p>
 
 <p align="center">
-  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（16.07 MB）</strong></a>
+  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（16.18 MB）</strong></a>
   · <a href="#android-安装包">其他安装包</a>
   · <a href="#主题馆">浏览主题馆</a>
 </p>
 
-<p align="center">v26.12.1 · 完全离线 · 无广告 · 无内购</p>
+<p align="center">v26.12.2 · 完全离线 · 无广告 · 无内购</p>
 
 ## 本次更新
 
-- 重磅上新「全球动物世界博物馆」：涵盖海洋水族馆、淡水江河、草原、中华森林、热带雨林、南极、北极、飞鸟、荒漠两栖与昆虫活化石 10 大展馆、84 种代表生灵。
-- 支持 16 类动物叫声即时听与动物学家语音讲解，每份档案详列起源分布、饮食习性、科学喂养、文明观兽守则及珍稀保护等级。
-- 新增「易混动物侦探台」（企鹅与北极熊、鲸豚与鲨鱼等 12 组对比）与「听声辨兽」互动闯关，答对点亮专属物种图鉴印章。
-- 上线地球已知 150 万+ 物种分类全景树与「小小自然守护者」6 项环保打卡，并启用更直观的日历短版本号（年.月.序号），旧版可直接在线无缝更新。
+- 动物馆扩容至 12 大展馆 150 种生灵：全新开放「史前恐龙与古生代」（18 种）与「冰河巨兽与灭绝警钟」（14 种，含猛犸象、剑齿虎、渡渡鸟与白鱀豚）。
+- 全部 150 种动物配备真实高清摄影与化石图册，支持多图滑动、双指放大细看，还可在 Wi-Fi 下预缓存整座展馆方便离线翻阅。
+- 新增「纪录片影院」，精选 10 大主题专场并支持搜任意动物直接在应用内小窗或全屏观看央视《动物世界》与高清科普视频。
+- 升级 6 段式沉浸语音导览与 20 类动物叫声（新增霸王龙低吼、副栉龙号角与猛犸长鸣），并上线「看图识兽」闯关与 5.4 亿年生命演化时间轴。
 
 > **已安装旧版？** 打开 App 后，按新版提醒一键更新。更新完成会自动重启，并保留画作、录音、自创关卡和成长足迹。
 
@@ -49,20 +49,20 @@
 
 支持 Android 手机、平板双栏与折叠屏。大多数现代手机或平板可直接选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v26.12.1 |
+| 版本 | 适用设备 | 大小 | 下载 v26.12.2 |
 | --- | --- | ---: | --- |
-| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 16.07 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
-| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 16.18 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
-| 电脑模拟器版 | x86_64 模拟器、平板 | 16.21 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
+| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 16.18 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
+| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 16.31 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
+| 电脑模拟器版 | x86_64 模拟器、平板 | 16.32 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
 
 <details>
 <summary>查看安装包 SHA-256 校验值</summary>
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `IrisPlayCastle-arm64-v8a-release.apk` | `82A4ED1E6947AB452609AD888F9967E9A5C309ACF8A8F774059009A152A2E172` |
-| `IrisPlayCastle-armeabi-v7a-release.apk` | `15723F33F1E69DE7A1B9F68A3D20C9B0E896025745D8CC99DA698B9FD2CFBD12` |
-| `IrisPlayCastle-x86_64-release.apk` | `931696B527986D32213A74FC4738FB8632C137AF85908858FEF402453F40E1DF` |
+| `IrisPlayCastle-arm64-v8a-release.apk` | `4B78F4680BA17A3EF55C66D10B2C2701F94253B5D3EBAC36E704928EA944B5AC` |
+| `IrisPlayCastle-armeabi-v7a-release.apk` | `7204999D416B562125D3F41733842B0360F765886B72978331C9013DEACD0E5A` |
+| `IrisPlayCastle-x86_64-release.apk` | `9BF7F2DC13EF5C64360E688300DC7342E9DA5655DC0392BD6E31BCF222E8123C` |
 
 </details>
 
