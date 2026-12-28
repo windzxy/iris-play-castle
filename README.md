@@ -7,19 +7,19 @@
 <p align="center">一座装进口袋的水彩绘本游艺城堡，陪 3–10 岁孩子与全家安心玩中学。</p>
 
 <p align="center">
-  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（16.00 MB）</strong></a>
+  <a href="IrisPlayCastle-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版（16.07 MB）</strong></a>
   · <a href="#android-安装包">其他安装包</a>
   · <a href="#主题馆">浏览主题馆</a>
 </p>
 
-<p align="center">v9.8.0 · 完全离线 · 无广告 · 无内购</p>
+<p align="center">v26.12.1 · 完全离线 · 无广告 · 无内购</p>
 
 ## 本次更新
 
-- 重磅上新 3 款经典离线益智街机：泡泡龙、2048 星空合成、扫雷逻辑局，街机家族扩至 10 款 300 关、内置游戏达 17 款，全部支持一键真全屏护眼与低年级拼音语音复活答题。
-- 全馆离线体验突破 560 项（232 册纸影奇书 + 328 座跨龄工坊 + 17 款离线小游戏），语言馆达成第 60 座工坊里程碑，成长印章达 3,239 枚。
-- 纸影奇书馆突破 232 册：上线先秦《山海经》奇兽地理、安徒生《丑小鸭》暖心成长、伽利略《自由落体与望远镜》与沈括《梦溪笔谈》。
-- 六大主题馆再添 6 座好课：微型小说与反转创作、中国五声音阶与世界调式、七桥图论寻路、世界运河海港、极简海报排版与理性消费防坑课。
+- 重磅上新「全球动物世界博物馆」：涵盖海洋水族馆、淡水江河、草原、中华森林、热带雨林、南极、北极、飞鸟、荒漠两栖与昆虫活化石 10 大展馆、84 种代表生灵。
+- 支持 16 类动物叫声即时听与动物学家语音讲解，每份档案详列起源分布、饮食习性、科学喂养、文明观兽守则及珍稀保护等级。
+- 新增「易混动物侦探台」（企鹅与北极熊、鲸豚与鲨鱼等 12 组对比）与「听声辨兽」互动闯关，答对点亮专属物种图鉴印章。
+- 上线地球已知 150 万+ 物种分类全景树与「小小自然守护者」6 项环保打卡，并启用更直观的日历短版本号（年.月.序号），旧版可直接在线无缝更新。
 
 > **已安装旧版？** 打开 App 后，按新版提醒一键更新。更新完成会自动重启，并保留画作、录音、自创关卡和成长足迹。
 
@@ -49,20 +49,20 @@
 
 支持 Android 手机、平板双栏与折叠屏。大多数现代手机或平板可直接选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v9.8.0 |
+| 版本 | 适用设备 | 大小 | 下载 v26.12.1 |
 | --- | --- | ---: | --- |
-| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 16.00 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
-| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 16.10 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
-| 电脑模拟器版 | x86_64 模拟器、平板 | 16.14 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
+| **通用标准版（推荐）** | 64 位 Android 手机、平板 | 16.07 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
+| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 16.18 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
+| 电脑模拟器版 | x86_64 模拟器、平板 | 16.21 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
 
 <details>
 <summary>查看安装包 SHA-256 校验值</summary>
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `IrisPlayCastle-arm64-v8a-release.apk` | `8A4A3A50E704E9DB70C05AE5B1703DA3FCF87B1F487D679C10E2F98E9FF35CC9` |
-| `IrisPlayCastle-armeabi-v7a-release.apk` | `8C54AEF2DA5BCA00B397AAC35493EDD1FB7A00B97245699328001FEEB7344C39` |
-| `IrisPlayCastle-x86_64-release.apk` | `885E11FF6A5D7B3F92F5B76A1B2BF946EA1EF6F519128ED680DA6EAFD870D787` |
+| `IrisPlayCastle-arm64-v8a-release.apk` | `82A4ED1E6947AB452609AD888F9967E9A5C309ACF8A8F774059009A152A2E172` |
+| `IrisPlayCastle-armeabi-v7a-release.apk` | `15723F33F1E69DE7A1B9F68A3D20C9B0E896025745D8CC99DA698B9FD2CFBD12` |
+| `IrisPlayCastle-x86_64-release.apk` | `931696B527986D32213A74FC4738FB8632C137AF85908858FEF402453F40E1DF` |
 
 </details>
 
