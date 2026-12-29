@@ -1,29 +1,29 @@
 {
-  "version": "26.12.5",
-  "buildNumber": 95,
+  "version": "26.12.6",
+  "buildNumber": 96,
   "releasedAt": "2026-12-29",
-  "title": "全新「宇宙与地球奇观馆」上线：60 项实拍奇观、引力体重实验室与游戏排版精修！",
+  "title": "动物世界升级「真实野生原声」+ 宇宙馆新增 NASA 与地球实录！",
   "notes": [
-    "全新上线「宇宙与地球奇观馆」：8 大展区 60 项真实高清太空与地球摄影，涵盖太阳系、黑洞、天宫/嫦娥/祝融、珠峰与极光。",
-    "新增「宇宙体重与跳跃高度实验室」：拖动滑块实时换算你在月球、火星、木星、太阳上的体重与跳高！",
-    "配备 8 类纯离线宇宙与自然声效、6 段式宇航员语音导览、8 部航天地球纪录片影院与三模式「天体侦探闯关」。",
-    "优化拼音魔法列车等 7 款互动小游戏的手机竖屏排版，消除选项按钮被上方场景图遮挡问题，点击更顺手。"
+    "动物世界重磅收录 30 种真实野生动物原声，含狮吼、虎啸、蓝鲸、座头鲸、虎鲸、狼嚎、狐狸、猎豹、黑猩猩、长颈鹿、小熊猫与金雕等。",
+    "宇宙与地球奇观馆新增 5 项真实实录：阿波罗 11 号登月原声、旅行者一号金唱片问候、毅力号火星尘卷风、脉冲星信号与火山喷发实录。",
+    "界面诚实区分音源：真实录音标明「播放真实原声」并附出处；恐龙等灭绝物种标注「古声学模拟推演」；暂未收录物种标注「合成声效参考」。",
+    "真实录音采用轻量化独立音频包，首次点击联网缓存后即可永久离线播放，安装包依旧小巧流畅。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "7DAC1DE19478498B974ADFA53DF32A543C82E140D6BDD6E49FDF897D4C2C476B",
-      "sizeBytes": 17506271
+      "sha256": "FBFAA246DAF2A27DBB88A864974CC0BB21231EDA194232E1D717A69A59E8A666",
+      "sizeBytes": 17516295
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "678DE0E17A4A683859CCAA1B996A301E2957F874A39ACE9623A81B5F7290A928",
-      "sizeBytes": 17670165
+      "sha256": "1E7186B5191640B9BE78F9F4DE46E8A8C5F63E840BC633BDD61008D47F9DFB08",
+      "sizeBytes": 17679853
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "63CBFFEAF47A4F61F10D531F460BA10E0127BDF49E31159C778545F94815DA0D",
-      "sizeBytes": 17647290
+      "sha256": "7E3C65C4F5C919489E42D1443BEE1E1C8EC0CF645927930DBC875B7732AF59B3",
+      "sizeBytes": 17656742
     }
   }
 }

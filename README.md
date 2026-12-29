@@ -12,14 +12,14 @@
   · <a href="#主题馆">浏览主题馆</a>
 </p>
 
-<p align="center">v26.12.5 · 完全离线 · 无广告 · 无内购</p>
+<p align="center">v26.12.6 · 完全离线 · 无广告 · 无内购</p>
 
 ## 本次更新
 
-- 全新上线「宇宙与地球奇观馆」：8 大展区 60 项真实高清太空与地球摄影，涵盖太阳系、黑洞、天宫/嫦娥/祝融、珠峰与极光。
-- 新增「宇宙体重与跳跃高度实验室」：拖动滑块实时换算你在月球、火星、木星、太阳上的体重与跳高！
-- 配备 8 类纯离线宇宙与自然声效、6 段式宇航员语音导览、8 部航天地球纪录片影院与三模式「天体侦探闯关」。
-- 优化拼音魔法列车等 7 款互动小游戏的手机竖屏排版，消除选项按钮被上方场景图遮挡问题，点击更顺手。
+- 动物世界重磅收录 30 种真实野生动物原声，含狮吼、虎啸、蓝鲸、座头鲸、虎鲸、狼嚎、狐狸、猎豹、黑猩猩、长颈鹿、小熊猫与金雕等。
+- 宇宙与地球奇观馆新增 5 项真实实录：阿波罗 11 号登月原声、旅行者一号金唱片问候、毅力号火星尘卷风、脉冲星信号与火山喷发实录。
+- 界面诚实区分音源：真实录音标明「播放真实原声」并附出处；恐龙等灭绝物种标注「古声学模拟推演」；暂未收录物种标注「合成声效参考」。
+- 真实录音采用轻量化独立音频包，首次点击联网缓存后即可永久离线播放，安装包依旧小巧流畅。
 
 > **已安装旧版？** 打开 App 后，按新版提醒一键更新。更新完成会自动重启，并保留画作、录音、自创关卡和成长足迹。
 
@@ -49,20 +49,20 @@
 
 支持 Android 手机、平板双栏与折叠屏。大多数现代手机或平板可直接选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v26.12.5 |
+| 版本 | 适用设备 | 大小 | 下载 v26.12.6 |
 | --- | --- | ---: | --- |
 | **通用标准版（推荐）** | 64 位 Android 手机、平板 | 16.70 MB | [下载 arm64-v8a](IrisPlayCastle-arm64-v8a-release.apk?raw=true) |
-| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 16.85 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
-| 电脑模拟器版 | x86_64 模拟器、平板 | 16.83 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
+| 老旧设备兼容版 | 较早期的 32 位 Android 设备 | 16.86 MB | [下载 armeabi-v7a](IrisPlayCastle-armeabi-v7a-release.apk?raw=true) |
+| 电脑模拟器版 | x86_64 模拟器、平板 | 16.84 MB | [下载 x86_64](IrisPlayCastle-x86_64-release.apk?raw=true) |
 
 <details>
 <summary>查看安装包 SHA-256 校验值</summary>
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `IrisPlayCastle-arm64-v8a-release.apk` | `7DAC1DE19478498B974ADFA53DF32A543C82E140D6BDD6E49FDF897D4C2C476B` |
-| `IrisPlayCastle-armeabi-v7a-release.apk` | `678DE0E17A4A683859CCAA1B996A301E2957F874A39ACE9623A81B5F7290A928` |
-| `IrisPlayCastle-x86_64-release.apk` | `63CBFFEAF47A4F61F10D531F460BA10E0127BDF49E31159C778545F94815DA0D` |
+| `IrisPlayCastle-arm64-v8a-release.apk` | `FBFAA246DAF2A27DBB88A864974CC0BB21231EDA194232E1D717A69A59E8A666` |
+| `IrisPlayCastle-armeabi-v7a-release.apk` | `1E7186B5191640B9BE78F9F4DE46E8A8C5F63E840BC633BDD61008D47F9DFB08` |
+| `IrisPlayCastle-x86_64-release.apk` | `7E3C65C4F5C919489E42D1443BEE1E1C8EC0CF645927930DBC875B7732AF59B3` |
 
 </details>
 
