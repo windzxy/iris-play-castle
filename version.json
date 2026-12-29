@@ -1,29 +1,29 @@
 {
-  "version": "26.12.10",
-  "buildNumber": 100,
+  "version": "26.12.11",
+  "buildNumber": 101,
   "releasedAt": "2026-12-29",
-  "title": "第 100 版里程碑！全新「世界名曲与音乐大师馆」及真实古典原声上线！",
+  "title": "全新「改变世界的科学发明与大师馆」上线：48 项里程碑发明与家庭小实验！",
   "notes": [
-    "全新上线「世界名曲与音乐大师馆」：6 大展厅 48 首东西方传世杰作，涵盖高山流水、梁祝、茉莉花、命运交响曲、致爱丽丝、四季与天鹅湖。",
-    "精选 12 首真实公版古典录音试听，支持一键预先下载离线播放，并推出「听原声辨名曲」闯关。",
-    "新增「音乐史时间轴」与 4 段式语音导览，并可一键观看高清完整交响演奏。",
-    "全面提升动物、宇宙、植物、文明、名画与音乐全馆高清图册打开速度，首屏更加顺滑。"
+    "全新上线「改变世界的科学发明与大师馆」：6 大展厅 48 项改变人类的伟大发明，涵盖四大发明、杂交水稻、青蒿素、蒸汽机、光纤、火箭与二维码。",
+    "每项发明均配有「背后的科学原理」与「亲子家庭小实验」，在家就能用纸杯、磁铁与气球亲手探索科学。",
+    "新增「5000 年科技史时间轴」与 4 段式语音导览，并可一键观看高清科普原理视频。",
+    "推出两模式「发明侦探闯关」，全站搜索直达「袁隆平/屠呦呦/高锟/爱迪生/光纤/火箭」。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "7BF4591F1B9D07381FDD208CD589218379CBD46336A56DD49611425A3A77AC2D",
-      "sizeBytes": 17667203
+      "sha256": "11A0C7DCDC9A45820C421C8BEB40157D1802F9A0074D17D20873F8CDF82C87B3",
+      "sizeBytes": 17710883
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "A74012A33487A6FB0B2B65EC5B06CD05FEC7019B322B47814AF168E1FF7ABBAB",
-      "sizeBytes": 17858905
+      "sha256": "CCDC2A2C63EBA643CF21DDE3E5D009EC04DBD19439073AD62516705579DE0CC0",
+      "sizeBytes": 17905985
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "6E2E54FCE7E6CEBF9509CB96C6E298135C277C4D4B21865AB9EF15EEF42D898F",
-      "sizeBytes": 17808482
+      "sha256": "5185348728CB260D15B787E80B692D85A2C5224B1F9781AB15703F7EF4D2DF02",
+      "sizeBytes": 17850282
     }
   }
 }
