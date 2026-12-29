@@ -1,29 +1,29 @@
 {
-  "version": "26.12.11",
-  "buildNumber": 101,
+  "version": "26.12.12",
+  "buildNumber": 102,
   "releasedAt": "2026-12-29",
-  "title": "全新「改变世界的科学发明与大师馆」上线：48 项里程碑发明与家庭小实验！",
+  "title": "全新「中华非遗与世界民俗馆」上线：48 项非遗瑰宝 + 拼音列车竖屏精修！",
   "notes": [
-    "全新上线「改变世界的科学发明与大师馆」：6 大展厅 48 项改变人类的伟大发明，涵盖四大发明、杂交水稻、青蒿素、蒸汽机、光纤、火箭与二维码。",
-    "每项发明均配有「背后的科学原理」与「亲子家庭小实验」，在家就能用纸杯、磁铁与气球亲手探索科学。",
-    "新增「5000 年科技史时间轴」与 4 段式语音导览，并可一键观看高清科普原理视频。",
-    "推出两模式「发明侦探闯关」，全站搜索直达「袁隆平/屠呦呦/高锟/爱迪生/光纤/火箭」。"
+    "全新上线「中华非遗与世界民俗馆」：6 大展厅 48 项人文非遗瑰宝，涵盖春节端午二十四节气、剪纸皮影青花瓷、京剧昆曲粤剧英歌舞、早茶火锅与世界庆典。",
+    "专设「港澳台与岭南」及「世界多元民俗」展厅，从天星小轮、长洲抢包山、葡式蛋挞、布袋戏到折纸、排灯节与水拓画。",
+    "配备 4 段式非遗传承人语音导览、纪录片直连、亲子动手小体验与两模式「非遗民俗闯关」。",
+    "精修「拼音魔法列车」手机竖屏排版，题目、火车舞台与四个选项同屏清晰更好点。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "11A0C7DCDC9A45820C421C8BEB40157D1802F9A0074D17D20873F8CDF82C87B3",
-      "sizeBytes": 17710883
+      "sha256": "C6404AC4C9ADF42CAAD8A38B94B1DABECCD6CD88B4380EAA715DC92CD83EEED5",
+      "sizeBytes": 17730691
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "CCDC2A2C63EBA643CF21DDE3E5D009EC04DBD19439073AD62516705579DE0CC0",
-      "sizeBytes": 17905985
+      "sha256": "431E2CF9562C1152B6F367811F7828D8EB8B7B06C236D39D301DB27FE4429353",
+      "sizeBytes": 17929729
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "5185348728CB260D15B787E80B692D85A2C5224B1F9781AB15703F7EF4D2DF02",
-      "sizeBytes": 17850282
+      "sha256": "AD232214D5B4D15CF14363FCA54A4F8F72839A527F71B8C06ADC90D21BED6ADA",
+      "sizeBytes": 17873274
     }
   }
 }
