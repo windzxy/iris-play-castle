@@ -1,29 +1,29 @@
 {
-  "version": "26.12.4",
-  "buildNumber": 94,
-  "releasedAt": "2026-12-28",
-  "title": "定格动画扩充至 40 部短片 + 动物百科全书升级至 182 种真实图册物种！",
+  "version": "26.12.5",
+  "buildNumber": 95,
+  "releasedAt": "2026-12-29",
+  "title": "全新「宇宙与地球奇观馆」上线：60 项实拍奇观、引力体重实验室与游戏排版精修！",
   "notes": [
-    "定格动画剧场新增 16 部短片（共 40 部、240 幕），覆盖数学思维、中国伟大发明历史、生命安全自护与双语英语绘本。",
-    "动物百科体验馆新增 32 种真实高清图册物种（共 182 种），包含马门溪龙、中华龙鸟等中华明星恐龙与史前奇兽。",
-    "新增抹香鲸、大王乌贼、小飞象章鱼、水滴鱼等 10 种神秘深海与珊瑚精灵，探索幽蓝海底世界。",
-    "新增金毛犬、中华田园犬、狸花猫、布偶猫等 10 种温暖伴侣动物，传递科学喂养、领养代替购买与不盲目放生理念。"
+    "全新上线「宇宙与地球奇观馆」：8 大展区 60 项真实高清太空与地球摄影，涵盖太阳系、黑洞、天宫/嫦娥/祝融、珠峰与极光。",
+    "新增「宇宙体重与跳跃高度实验室」：拖动滑块实时换算你在月球、火星、木星、太阳上的体重与跳高！",
+    "配备 8 类纯离线宇宙与自然声效、6 段式宇航员语音导览、8 部航天地球纪录片影院与三模式「天体侦探闯关」。",
+    "优化拼音魔法列车等 7 款互动小游戏的手机竖屏排版，消除选项按钮被上方场景图遮挡问题，点击更顺手。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "FB9421CDE5903139AECF9D4B629F2924BDC11543B4DA3C068A5A953F4FD2D190",
-      "sizeBytes": 17421727
+      "sha256": "7DAC1DE19478498B974ADFA53DF32A543C82E140D6BDD6E49FDF897D4C2C476B",
+      "sizeBytes": 17506271
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "FE394030886D519FE1305AD30A5C55A768B9C12BF792E2359B29AB3D404B5ED4",
-      "sizeBytes": 17577461
+      "sha256": "678DE0E17A4A683859CCAA1B996A301E2957F874A39ACE9623A81B5F7290A928",
+      "sizeBytes": 17670165
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "AF480CF4563764AE0A88A969ABB7F51932FD6EB74E35D994F00BC5D12CE12763",
-      "sizeBytes": 17570782
+      "sha256": "63CBFFEAF47A4F61F10D531F460BA10E0127BDF49E31159C778545F94815DA0D",
+      "sizeBytes": 17647290
     }
   }
 }
