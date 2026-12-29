@@ -1,29 +1,29 @@
 {
-  "version": "26.12.8",
-  "buildNumber": 98,
+  "version": "26.12.9",
+  "buildNumber": 99,
   "releasedAt": "2026-12-29",
-  "title": "全新「世界文明与人类奇观馆」上线：48 座实拍奇迹与 5000 年时间轴！",
+  "title": "全新「世界名画与艺术大师馆」上线：48 件真迹原画与大师调色盘！",
   "notes": [
-    "全新上线「世界文明与人类奇观馆」：6 大展区 48 座真实高清实拍奇迹，涵盖长城故宫、敦煌、金字塔、吴哥窟、马丘比丘、卢浮宫与港珠澳大桥。",
-    "新增「5000 年世界文明时间轴」：从公元前 3000 年良渚古城一路漫步至现代超级工程，直观串起东西方文明共辉。",
-    "配备 4 段式历史建筑师语音导览、全屏双指缩放实拍图册、央视历史纪录片直连及两模式「文明侦探闯关」。",
-    "全站搜索即搜即达「故宫/金字塔/泰姬陵/圣家堂/港珠澳」，安装包依旧轻量流畅。"
+    "全新上线「世界名画与艺术大师馆」：6 大展厅 48 件东西方传世杰作，涵盖清明上河图、千里江山图、蒙娜丽莎、星月夜、神奈川冲浪里与翠玉白菜。",
+    "每件杰作配备专属「四色调色盘色卡展」，支持全屏双指放大 5 倍细看大师每一道笔触肌理。",
+    "内置 4 段式策展人语音导览与两模式「名画侦探闯关」，边听幕后故事边猜画家、辨名画。",
+    "全站搜索直达「梵高/莫奈/达芬奇/星月夜/千里江山图/翠玉白菜」，安装包依旧轻巧流畅。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "3C7DF87E68F0C461C746C02A97DF5A5122CF85F15AF32D25DAB270D590AEEC8F",
-      "sizeBytes": 17595067
+      "sha256": "9474D42AB57A3E0860688E29E8DB1B2F94F94675B8EBC4BC06741F582DEED683",
+      "sizeBytes": 17628023
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "FB5448C541EA9EA64F9FBFDAF2D3D980CC8C84D656131CD07F8DDED17AA67415",
-      "sizeBytes": 17777069
+      "sha256": "C728D7C67660A9A75C7C404EE960EF9B768E1796E4B5266D5D2BE49FD92ADB2A",
+      "sizeBytes": 17803577
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "D32528D9793D4397F0B89B9F395F4B98AEF419E6D41696080C9573921FB14B64",
-      "sizeBytes": 17736546
+      "sha256": "2BBB182B2D62D89901E87C294C8185D4D3FEEC297C15655057488C0E74F87E97",
+      "sizeBytes": 17769926
     }
   }
 }
