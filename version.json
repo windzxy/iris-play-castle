@@ -1,29 +1,29 @@
 {
-  "version": "26.12.13",
-  "buildNumber": 103,
+  "version": "26.12.14",
+  "buildNumber": 104,
   "releasedAt": "2026-12-29",
-  "title": "全新「经典思维模型与终身成长馆」上线：纯离线 48 个思考工具 + 9 馆聚合！",
+  "title": "十馆齐聚！全新「人体奥秘与健康安全馆」纯离线 48 项重磅上线！",
   "notes": [
-    "全新上线「经典思维模型与终身成长馆」：纯离线零流量，收录 6 大展厅 48 件受用一生的思考工具（费曼学习法、番茄工作法、第一性原理、复利效应、非暴力沟通、反脆弱等）。",
-    "每个模型均配有「一句话读懂 + 核心原理 + 生活实例 + 今天就用小行动」及 4 段式语音精讲。",
-    "新增「决策情景闯关」：看真实生活、学习与消费情景猜思维模型，练出清醒头脑与财商思维。",
-    "升级「探索」页顶部分类为「百科博物 (9馆)」与「奇书与艺文」，一键直达全部 9 座百科体验馆。"
+    "全新上线「人体奥秘与健康安全馆」：纯离线零流量，涵盖 6 大展厅 48 项生命科学、营养急救与安全知识。",
+    "内置「烫伤冲脱泡盖送、海姆立克急救、流鼻血正确止血、扭伤冷敷、火场逃生与地震避险」全家必学口诀。",
+    "贴心加入「身体边界、反欺凌、情绪温度计、防诈骗与三件好事感恩日记」，守护孩子身心安全成长。",
+    "探索页升级为「百科博物 (10馆)」一站直达，配备 4 段式语音精讲与「健康卫士闯关」。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "B59E4078AECEA4B80E53252002CFE659C3FB6A4F2BB37BE2C9A9BC0FF3AFF9E3",
-      "sizeBytes": 17764391
+      "sha256": "CB8E61026F2EBAC73C826C113A792C1EBF1E5DD3D782A17D93C71D0BC5ED6A5D",
+      "sizeBytes": 17791007
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "B5EF147847C6AB0C5C22B99F435940ABB9B6C97D641F8900B3A9D1EA835137A0",
-      "sizeBytes": 17966373
+      "sha256": "4398CA8B01860F0B89D9F6267403CE7A8101AAA1562C2FABC1429DDF7C7B371D",
+      "sizeBytes": 18000757
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "8D0D9327C3A0A383227D5A81A8F5BC1178A69CC3D973DDAB9BD2194930E79C3B",
-      "sizeBytes": 17907974
+      "sha256": "F47FBEEA2A28527AB4108FFF78B079647561AB4C8CBB2DE78DCE4979D3BBACF2",
+      "sizeBytes": 17935454
     }
   }
 }
