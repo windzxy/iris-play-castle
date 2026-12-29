@@ -1,29 +1,29 @@
 {
-  "version": "26.12.14",
-  "buildNumber": 104,
+  "version": "26.12.15",
+  "buildNumber": 105,
   "releasedAt": "2026-12-29",
-  "title": "十馆齐聚！全新「人体奥秘与健康安全馆」纯离线 48 项重磅上线！",
+  "title": "真实原声扩充至 66 段！新增 10 首古典名曲 + 5 种动物原声 + 探索随机漫步",
   "notes": [
-    "全新上线「人体奥秘与健康安全馆」：纯离线零流量，涵盖 6 大展厅 48 项生命科学、营养急救与安全知识。",
-    "内置「烫伤冲脱泡盖送、海姆立克急救、流鼻血正确止血、扭伤冷敷、火场逃生与地震避险」全家必学口诀。",
-    "贴心加入「身体边界、反欺凌、情绪温度计、防诈骗与三件好事感恩日记」，守护孩子身心安全成长。",
-    "探索页升级为「百科博物 (10馆)」一站直达，配备 4 段式语音精讲与「健康卫士闯关」。"
+    "世界名曲馆新增 10 首真实试听录音（卡农、哈利路亚、肖邦夜曲、糖梅仙子、冬之乐章、自新大陆等），共 22 首高清试听。",
+    "动物世界馆新增亚洲象、绯红金刚鹦鹉、狐獴、非洲野犬、双角犀鸟真实原声，全馆真实原声总计达 66 段。",
+    "探索页新增「今日百科漫步」卡片，每天推荐或一键随机抽中十大博物馆与 40 部定格动画中的宝藏知识。",
+    "全面优化 7 款学科互动小游戏（蛋糕店、地理人文、汉字、数学、拼读、拼音、古诗）的手机竖屏排版，一屏操作更顺手。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "CB8E61026F2EBAC73C826C113A792C1EBF1E5DD3D782A17D93C71D0BC5ED6A5D",
-      "sizeBytes": 17791007
+      "sha256": "13A798F9592AEA2FCD164D7C50E7400A0D27D343DF3E935699FE09FD649251BA",
+      "sizeBytes": 17789031
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "4398CA8B01860F0B89D9F6267403CE7A8101AAA1562C2FABC1429DDF7C7B371D",
-      "sizeBytes": 18000757
+      "sha256": "37E7AE9B320E05F06295AC1E04B38EF1774CAFC5762EBC1A99A1C81D923FCAB1",
+      "sizeBytes": 17995377
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "F47FBEEA2A28527AB4108FFF78B079647561AB4C8CBB2DE78DCE4979D3BBACF2",
-      "sizeBytes": 17935454
+      "sha256": "80033B7A4C9BB21C73984E3F7635D31FD3E9DD31433687C855E8F8A755667ECB",
+      "sizeBytes": 17931318
     }
   }
 }
