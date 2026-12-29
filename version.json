@@ -1,29 +1,29 @@
 {
-  "version": "26.12.12",
-  "buildNumber": 102,
+  "version": "26.12.13",
+  "buildNumber": 103,
   "releasedAt": "2026-12-29",
-  "title": "全新「中华非遗与世界民俗馆」上线：48 项非遗瑰宝 + 拼音列车竖屏精修！",
+  "title": "全新「经典思维模型与终身成长馆」上线：纯离线 48 个思考工具 + 9 馆聚合！",
   "notes": [
-    "全新上线「中华非遗与世界民俗馆」：6 大展厅 48 项人文非遗瑰宝，涵盖春节端午二十四节气、剪纸皮影青花瓷、京剧昆曲粤剧英歌舞、早茶火锅与世界庆典。",
-    "专设「港澳台与岭南」及「世界多元民俗」展厅，从天星小轮、长洲抢包山、葡式蛋挞、布袋戏到折纸、排灯节与水拓画。",
-    "配备 4 段式非遗传承人语音导览、纪录片直连、亲子动手小体验与两模式「非遗民俗闯关」。",
-    "精修「拼音魔法列车」手机竖屏排版，题目、火车舞台与四个选项同屏清晰更好点。"
+    "全新上线「经典思维模型与终身成长馆」：纯离线零流量，收录 6 大展厅 48 件受用一生的思考工具（费曼学习法、番茄工作法、第一性原理、复利效应、非暴力沟通、反脆弱等）。",
+    "每个模型均配有「一句话读懂 + 核心原理 + 生活实例 + 今天就用小行动」及 4 段式语音精讲。",
+    "新增「决策情景闯关」：看真实生活、学习与消费情景猜思维模型，练出清醒头脑与财商思维。",
+    "升级「探索」页顶部分类为「百科博物 (9馆)」与「奇书与艺文」，一键直达全部 9 座百科体验馆。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "C6404AC4C9ADF42CAAD8A38B94B1DABECCD6CD88B4380EAA715DC92CD83EEED5",
-      "sizeBytes": 17730691
+      "sha256": "B59E4078AECEA4B80E53252002CFE659C3FB6A4F2BB37BE2C9A9BC0FF3AFF9E3",
+      "sizeBytes": 17764391
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "431E2CF9562C1152B6F367811F7828D8EB8B7B06C236D39D301DB27FE4429353",
-      "sizeBytes": 17929729
+      "sha256": "B5EF147847C6AB0C5C22B99F435940ABB9B6C97D641F8900B3A9D1EA835137A0",
+      "sizeBytes": 17966373
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "AD232214D5B4D15CF14363FCA54A4F8F72839A527F71B8C06ADC90D21BED6ADA",
-      "sizeBytes": 17873274
+      "sha256": "8D0D9327C3A0A383227D5A81A8F5BC1178A69CC3D973DDAB9BD2194930E79C3B",
+      "sizeBytes": 17907974
     }
   }
 }
