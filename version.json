@@ -1,29 +1,29 @@
 {
-  "version": "26.12.16",
-  "buildNumber": 106,
-  "releasedAt": "2026-12-30",
-  "title": "十一馆齐聚！全新「化学元素周期表 (118)」+ 推箱子/翻牌/消消乐 + 五子棋修复",
+  "version": "26.12.17",
+  "buildNumber": 107,
+  "releasedAt": "2026-12-31",
+  "title": "「平衡下落」重做为六角几何消塔！雪山晴空画风 + 消除两层 + 无尽冲高分",
   "notes": [
-    "全新上线「趣味化学元素周期表互动馆」：纯离线完整收录 1–118 号元素（氢→鿫），可滑动查看 18 列标准周期表、听科学家精讲并挑战元素侦探闯关。",
-    "新增推箱子、记忆翻牌、宝石消消乐 3 款 30 关经典益智游戏（共 20 款），全部配有年级匹配答题复活、护眼防沉迷、赞赏音乐与温暖鼓舞。",
-    "全面修复五子棋与电脑对弈中的禁手卡死、死走廊误判、终局悔棋错位及高难度卡顿等问题，对弈更流畅公平。",
-    "优化 2048 撤销步数与触控手感，通关后新增「继续冲高分」无尽冲刺模式。"
+    "「平衡下落」按参考风格全面重做为「六角几何消塔」：蓝天雪山与星光微云画风，搭配金黄至嫩绿交错几何积木与发光六角宝石。",
+    "点击下方任意积木即可消除并带动宝石随重心滚落，保持左右平衡稳稳下降，滑出塔外可答题托回中央复活。",
+    "新增无广告「消除两层」悬浮圆钮技能（每关免费 1 次，答题可再领一次），通关后可开启「无尽冲高分」挑战历史纪录。",
+    "内置「先消哪块稳？」重心提示框、深浅色雪山护眼主题、高阶微滑冰砖与 20 秒护眼防沉迷休息站。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-      "sha256": "D75142852E5E3EC183F281C9EC01A9F8D074B591A919ED30DF18DB6B42568BB2",
-      "sizeBytes": 17868530
+      "sha256": "60156C178C2124205ADF6315FD43D7D1BED831EB16BB101C31AC095BC7555C95",
+      "sizeBytes": 17873590
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-      "sha256": "7759DC2A7A7DF690334754FD06BF7A4AFD8FDB095C46B41BA6CAEC5D26C44E31",
-      "sizeBytes": 18090360
+      "sha256": "13ADEAE250016571B5059029E2D4872FAC48CBCE0D6000D2EDE24AD1486098E6",
+      "sizeBytes": 18095292
     },
     "x86_64": {
       "url": "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-      "sha256": "5F255A7B8F23AB64C3D65F323D8523629FA17533E5F04522539814C5F9EFFBD5",
-      "sizeBytes": 18010505
+      "sha256": "AD48BBAAD483F82ED59ACCEECA1CA1786B8B5BA19104780D1EDC3F81AEAE7E1E",
+      "sizeBytes": 18015437
     }
   }
 }
