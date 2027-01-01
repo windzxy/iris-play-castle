@@ -1,29 +1,29 @@
 {
-    "version":  "26.12.21",
-    "buildNumber":  111,
+    "version":  "26.12.22",
+    "buildNumber":  112,
     "releasedAt":  "2027-01-01",
-    "title":  "「疾速赛车改装战」扩充至 16 款战车 + 公路机甲 BOSS 战！",
+    "title":  "14 款 AI 精绘 3D 战车实装 + 通关直领新车与零件宝箱！",
     "notes":  [
-                  "新增 6 款精美战车：消防重卡、赤电光轮摩托、达喀尔拉力怪兽、苍穹凤羽、极寒冰晶、星耀霸王龙。",
-                  "每 5 关（第 5/10/15/20/25/30 关）登场「公路机甲 BOSS」，击破豪取 +250 悬赏积分。",
-                  "赛道新增「神秘问号盲盒」，拾取随机爆出积分大奖、涡轮冲刺、狂暴弹药或双层护盾。",
-                  "车库商店新增「每日试驾 +80 积分」签到奖励与战车收集进度条。"
+                  "14 款战车全面换装超清 3D 精绘实车贴图（警车、黄金 F1、机甲龙、凤羽、磁浮、星穹方舟、霸王龙等），画质大幅飞跃。",
+                  "新增第 17 款全新 3D 战车「翠影毒蛇超跑」，全部 14 张透明贴图离线秒开不占空间。",
+                  "第 3/6/10/15/20/25/30 关通关免费直领全新 3D 战车并自动换装，体验主机级赛车解锁快感。",
+                  "每关通关额外掉落强化零件（核心/护甲/炮管/引擎），集齐 2 个即可免费升级属性，并有概率爆出补给包。"
               ],
     "apks":  {
                  "arm64-v8a":  {
                                    "url":  "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-arm64-v8a-release.apk",
-                                   "sha256":  "529EE91DB2B1E9382B2BEE611A371A053120F0CA8E846EB1C995746ADB10EFD8",
-                                   "sizeBytes":  17911135
+                                   "sha256":  "945671ADEEAF33E3C49463E64C9D38C8AE334947B39916BB52BC45D7DD0017B7",
+                                   "sizeBytes":  18057099
                                },
                  "armeabi-v7a":  {
                                      "url":  "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-armeabi-v7a-release.apk",
-                                     "sha256":  "3DDEE7B48932140167580A1513A5D306616D73831558A21B84AEA6921963EFCC",
-                                     "sizeBytes":  18131821
+                                     "sha256":  "94357925A36DB4D8C06E08ED09CDEDECD32ED8AA1618D9EE1DC826FA3F84AD2B",
+                                     "sizeBytes":  18277693
                                  },
                  "x86_64":  {
                                 "url":  "https://github.com/windzxy/iris-play-castle/raw/main/IrisPlayCastle-x86_64-release.apk",
-                                "sha256":  "E3D4F6BD93348630569A7AD10576238C58493F58E3E68CA014E0650DAF7E532F",
-                                "sizeBytes":  18053982
+                                "sha256":  "5086EA1540A938960273835FCA1AE4F0B7EA62B2545070946A9AFC5BEF8BBC1D",
+                                "sizeBytes":  18199802
                             }
              }
 }
